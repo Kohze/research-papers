@@ -83,6 +83,11 @@ footer p a,.byline a{text-decoration:underline;text-decoration-thickness:1px}
 .textblock h2,.empty h2{font-size:32px;margin:32px 0 10px}
 .textblock p{line-height:1.7;overflow-wrap:anywhere}
 .textblock .abstract{font:400 22px/1.55 var(--serif)}
+.report a{text-decoration:underline;text-decoration-thickness:1px}
+.report ul{padding-left:1.15em;margin:0;line-height:1.6}
+.report li+li{margin-top:5px}
+.report p+p{margin-top:8px}
+.report sup,.report sub{line-height:0}
 @media(max-width:1060px){
 .wrap{width:89%}.hero h1{font-size:7.45vw}.hero p{max-width:96%}
 .entry{grid-template-columns:1fr auto;row-gap:11px;padding:26px 0}
