@@ -1,5 +1,39 @@
 [
   {
+    "id": "clonal-methylation-neighbours",
+    "title": "Predicting clonal methylation from neighbouring CpGs in fibroblasts and reprogrammed cells",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2027-01-01",
+    "venue": "Publication",
+    "url": "https://research.gounder.com/clonal-methylation-neighbours/",
+    "doi": "10.5281/zenodo.25866970",
+    "keywords": "Publication 2027-01-01 clonal-methylation-neighbours 10.5281/zenodo.25866970 DNA methylation clonal expansion fibroblasts CpG spacing reprogramming epigenetics clonal expansion induced pluripotent stem cells iPSC covariance fibroblasts CpGs",
+    "links": {
+      "PDF": "https://research.gounder.com/clonal-methylation-neighbours/clonal-methylation-neighbours.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25866970",
+      "GitHub": "https://github.com/Kohze/clonal-methylation-neighbours/releases/tag/v1.0.0"
+    },
+    "pages": "13 pages"
+  },
+  {
+    "id": "methylation-drift-sampling",
+    "title": "Baseline sampling can mimic fixed points in DNA methylation drift",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2027-01-01",
+    "venue": "Publication",
+    "url": "https://research.gounder.com/methylation-drift-sampling/",
+    "doi": "10.5281/zenodo.25866962",
+    "keywords": "Publication 2027-01-01 methylation-drift-sampling 10.5281/zenodo.25866962 DNA methylation clonal inheritance regression to the mean ageing bisulphite sequencing epigenetic ageing aging sampling sequencing regression to the mean mouse blood CpGs",
+    "links": {
+      "PDF": "https://research.gounder.com/methylation-drift-sampling/methylation-drift-sampling.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25866962",
+      "GitHub": "https://github.com/Kohze/methylation-drift-sampling/releases/tag/v1.0.0"
+    },
+    "pages": "14 pages"
+  },
+  {
     "id": "keratinocyte-rna-wound-response",
     "title": "Keratinocyte RNA fractions shape single-cell estimates of human wound responses",
     "field": "Biology",

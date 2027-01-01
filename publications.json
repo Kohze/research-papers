@@ -1,5 +1,477 @@
 [
   {
+    "title": "Predicting clonal methylation from neighbouring CpGs in fibroblasts and reprogrammed cells",
+    "url": "https://research.gounder.com/clonal-methylation-neighbours/",
+    "field": "Biology",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Robin Gounder",
+        "url": "https://research.gounder.com/authors/robin-gounder/",
+        "sameAs": [
+          "https://orcid.org/0009-0008-7755-7081",
+          "https://scholar.google.com/citations?user=jFUaxcwAAAAJ&hl=en"
+        ]
+      },
+      {
+        "@type": "Person",
+        "name": "Samuel Schmidt",
+        "url": "https://research.gounder.com/authors/samuel-schmidt/",
+        "sameAs": [
+          "https://orcid.org/0000-0001-9001-7970"
+        ]
+      }
+    ],
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "doi": "10.5281/zenodo.25866970",
+    "pdf": "https://research.gounder.com/clonal-methylation-neighbours/clonal-methylation-neighbours.pdf",
+    "abstract": "Two CpGs can differ in average methylation yet vary together among clones. We asked whether a measured neighbour predicts how far a clone departs from the mean of its peers. Across seven expanded clones in each of two mouse fibroblast lines, correlations at 2–10 bases were 0.111 and 0.170 when the sites were measured on separate reads. At 1–2 kilobases the corresponding correlations were 0.004 and 0.007. Within regions spanning at most 200 bases, close neighbours covaried more strongly than the same sites paired farther apart. In human fibroblasts, a coefficient estimated in another strain reduced mean squared error by 17–28% across four groups. Error fell on average in 91 of 92 clones, although only 55–61% of individual predictions improved. In eight reprogrammed clones from three donors, the common predictor reduced mean squared error by 50% at 180 shared pairs. Giving extra weight to pairs that covaried strongly in fibroblasts increased error by 15% relative to this predictor. Local variation helped predict methylation across studies, but the ranking of individual pairs transferred poorly.",
+    "abstractSource": "https://zenodo.org/records/25866970/files/ClonalMethylation.pdf?download=1",
+    "plainLanguage": {
+      "question": "Can one DNA site help predict the marks on its neighbour?",
+      "answer": "Two nearby sites can carry different amounts of a chemical mark and still rise or fall together across groups of cells. Knowing the level at one site reduced average prediction error in 91 of 92 human fibroblast clones. Across the four groups, 55–61% of individual predictions improved."
+    },
+    "method": "The researchers measured neighbouring sites using separate DNA reads in mouse cells. In human cells they estimated how far a clone differed from the other clones at each site. They used one fibroblast strain to predict these differences in another, then tested the rule in reprogrammed cells.",
+    "references": [
+      {
+        "text": "Hay, A. D. et al. Epigenetic inheritance is unfaithful at intermediately methylated CpG sites. Nat. Commun. 14, 5336 (2023). 10.1038/s41467-023-40845-2.",
+        "page": 12,
+        "links": [
+          "https://doi.org/10.1038/s41467-023-40845-2"
+        ]
+      },
+      {
+        "text": "Sun, L. & Sun, S. Within-sample co-methylation patterns in normal tissues. BioData Min. 12, 9 (2019). 10.1186/s13040-019-0198-8.",
+        "page": 12,
+        "links": [
+          "https://doi.org/10.1186/s13040-019-0198-8"
+        ]
+      },
+      {
+        "text": "Ren, H., Taylor, R. B., Downing, T. L. & Read, E. L. Locally correlated kinetics of post-replication DNA methylation reveals processivity and region specificity in DNA methylation maintenance. J. R. Soc. Interface 19, 20220415 (2022). 10.1098/rsif.2022.0415.",
+        "page": 12,
+        "links": [
+          "https://doi.org/10.1098/rsif.2022.0415"
+        ]
+      },
+      {
+        "text": "Ciarchi, M., Simons, B. D. & Rulands, S. A temporal hierarchy determines epigenetic aging. Nat. Aging 6, 2806–2821 (2026). 10.1038/s43587-026-01268-y.",
+        "page": 12,
+        "links": [
+          "https://doi.org/10.1038/s43587-026-01268-y"
+        ]
+      },
+      {
+        "text": "Zhang, W., Spector, T. D., Deloukas, P., Bell, J. T. & Engelhardt, B. E. Predicting genome-wide DNA methylation using methylation marks, genomic position, and DNA regulatory elements. Genome Biol. 16, 14 (2015). 10.1186/s13059-015-0581-9.",
+        "page": 12,
+        "links": [
+          "https://doi.org/10.1186/s13059-015-0581-9"
+        ]
+      },
+      {
+        "text": "Angermueller, C., Lee, H. J., Reik, W. & Stegle, O. DeepCpG: accurate prediction of single-cell DNA methylation states using deep learning. Genome Biol. 18, 67 (2017). 10.1186/s13059-017-1189-z.",
+        "page": 12,
+        "links": [
+          "https://doi.org/10.1186/s13059-017-1189-z"
+        ]
+      },
+      {
+        "text": "Flunkert, J. et al. Genetic and epigenetic changes in clonal descendants of irradiated human fibroblasts. Exp. Cell Res. 370, 322–332 (2018). 10.1016/j.yexcr.2018.06.034.",
+        "page": 12,
+        "links": [
+          "https://doi.org/10.1016/j.yexcr.2018.06.034"
+        ]
+      },
+      {
+        "text": "Shao, K. et al. Induced pluripotent mesenchymal stromal cell clones retain donor-derived differences in DNA methylation profiles. Mol. Ther. 21, 240–250 (2013). 10.1038/mt.2012.207.",
+        "page": 12,
+        "links": [
+          "https://doi.org/10.1038/mt.2012.207"
+        ]
+      },
+      {
+        "text": "Teschendorff, A. E. et al. A beta-mixture quantile normalization method for correcting probe design bias in Illumina Infinium 450 k DNA methylation data. Bioinformatics 29, 189–196 (2013). 10.1093/bioinformatics/bts680.",
+        "page": 12,
+        "links": [
+          "https://doi.org/10.1093/bioinformatics/bts680"
+        ]
+      },
+      {
+        "text": "Meir, Z., Mukamel, Z., Chomsky, E., Lifshitz, A. & Tanay, A. Single-cell analysis of clonal maintenance of transcriptional and epigenetic states in cancer cells. Nat. Genet. 52, 709–718 (2020). 10.1038/s41588-020-0645-y.",
+        "page": 12,
+        "links": [
+          "https://doi.org/10.1038/s41588-020-0645-y"
+        ]
+      },
+      {
+        "text": "Zhang, G. et al. Across-Platform Imputation of DNA Methylation Levels Incorporating Nonlocal Information Using Penalized Functional Regression. Genet. Epidemiol. 40, 333–340 (2016). 10.1002/gepi.21969.",
+        "page": 12,
+        "links": [
+          "https://doi.org/10.1002/gepi.21969"
+        ]
+      },
+      {
+        "text": "Chen, Y. A. et al. Discovery of cross-reactive probes and polymorphic CpGs in the Illumina Infinium HumanMethylation450 microarray. Epigenetics 8, 203–209 (2013). 10.4161/epi.23470.",
+        "page": 12,
+        "links": [
+          "https://doi.org/10.4161/epi.23470"
+        ]
+      },
+      {
+        "text": "Zhou, W., Laird, P. W. & Shen, H. Comprehensive characterization, annotation and innovative use of Infinium DNA methylation BeadChip probes. Nucleic Acids Res. 45, e22 (2017). 10.1093/nar/gkw967.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1093/nar/gkw967"
+        ]
+      },
+      {
+        "text": "Costabile, D. et al. DNA methylation patterns re-establish during clonal expansion restoring cell-to-cell epialleles heterogeneity. Biol. Direct 21, 143 (2026). 10.1186/s13062-026-00844-x.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1186/s13062-026-00844-x"
+        ]
+      },
+      {
+        "text": "Haerter, J. O., Lövkvist, C., Dodd, I. B. & Sneppen, K. Collaboration between CpG sites is needed for stable somatic inheritance of DNA methylation states. Nucleic Acids Res. 42, 2235–2244 (2014). 10.1093/nar/gkt1235.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1093/nar/gkt1235"
+        ]
+      },
+      {
+        "text": "Vilkaitis, G., Suetake, I., Klimasauskas, S. & Tajima, S. Processive methylation of hemimethylated CpG sites by mouse Dnmt1 DNA methyltransferase. J. Biol. Chem. 280, 64–72 (2005). 10.1074/jbc.m411126200.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1074/jbc.m411126200"
+        ]
+      },
+      {
+        "text": "Charlton, J. et al. Global delay in nascent strand DNA methylation. Nat. Struct. Mol. Biol. 25, 327–332 (2018). 10.1038/s41594-018-0046-4.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1038/s41594-018-0046-4"
+        ]
+      },
+      {
+        "text": "Ming, X. et al. Kinetics and mechanisms of mitotic inheritance of DNA methylation and their roles in aging-associated methylome deterioration. Cell Res. 30, 980–996 (2020). 10.1038/s41422-020-0359-9.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1038/s41422-020-0359-9"
+        ]
+      },
+      {
+        "text": "Busto-Moner, L. et al. Stochastic modeling reveals kinetic heterogeneity in post-replication DNA methylation. PLoS Comput. Biol. 16, e1007195 (2020). 10.1371/journal.pcbi.1007195.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1371/journal.pcbi.1007195"
+        ]
+      },
+      {
+        "text": "Kim, K. et al. Epigenetic memory in induced pluripotent stem cells. Nature 467, 285–290 (2010). 10.1038/nature09342.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1038/nature09342"
+        ]
+      },
+      {
+        "text": "Panopoulos, A. D. et al. Aberrant DNA Methylation in Human iPSCs Associates with MYC-Binding Motifs in a Clone-Specific Manner Independent of Genetics. Cell Stem Cell 20, 505–517.e6 (2017). 10.1016/j.stem.2017.03.010.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1016/j.stem.2017.03.010"
+        ]
+      },
+      {
+        "text": "Krueger, F. & Andrews, S. R. Bismark: a flexible aligner and methylation caller for Bisulfite-Seq applications. Bioinformatics 27, 1571–1572 (2011). 10.1093/bioinformatics/btr167.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1093/bioinformatics/btr167"
+        ]
+      },
+      {
+        "text": "Miner, B. E., Stöger, R. J., Burden, A. F., Laird, C. D. & Hansen, R. S. Molecular barcodes detect redundancy and contamination in hairpin-bisulfite PCR. Nucleic Acids Res. 32, e135 (2004). 10.1093/nar/gnh132.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1093/nar/gnh132"
+        ]
+      },
+      {
+        "text": "Laird, C. D. et al. Hairpin-bisulfite PCR: assessing epigenetic methylation patterns on complementary strands of individual DNA molecules. Proc. Natl Acad. Sci. USA 101, 204–209 (2004). 10.1073/pnas.2536758100.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1073/pnas.2536758100"
+        ]
+      },
+      {
+        "text": "Gounder, R. & Schmidt, S. Baseline sampling can mimic fixed points in DNA methylation drift. Zenodo (2027). 10.5281/zenodo.25866962.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.5281/zenodo.25866962"
+        ]
+      }
+    ],
+    "related": [
+      "https://research.gounder.com/methylation-drift-sampling/"
+    ]
+  },
+  {
+    "title": "Baseline sampling can mimic fixed points in DNA methylation drift",
+    "url": "https://research.gounder.com/methylation-drift-sampling/",
+    "field": "Biology",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Robin Gounder",
+        "url": "https://research.gounder.com/authors/robin-gounder/",
+        "sameAs": [
+          "https://orcid.org/0009-0008-7755-7081",
+          "https://scholar.google.com/citations?user=jFUaxcwAAAAJ&hl=en"
+        ]
+      },
+      {
+        "@type": "Person",
+        "name": "Samuel Schmidt",
+        "url": "https://research.gounder.com/authors/samuel-schmidt/",
+        "sameAs": [
+          "https://orcid.org/0000-0001-9001-7970"
+        ]
+      }
+    ],
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "doi": "10.5281/zenodo.25866962",
+    "pdf": "https://research.gounder.com/methylation-drift-sampling/methylation-drift-sampling.pdf",
+    "abstract": "When mean DNA methylation change reverses direction at a particular starting level, that level may appear to be a stable or unstable state. We asked whether such reversals require a change in the cells. Across 1,203,687 CpGs in two immortalised mouse fibroblast lines, comparisons between reads from the same parental library produced five reversals in each line. Parental counts from other chromosomes predicted the direction of the mean shift in 93% and 89% of chromosome–bin comparisons with 14 derived clones. In two intermediate bands, sampling within each parent reproduced 69% and 72% of the inward shift. Differences among clones remained detectable in separate sets of reads. At matched sites and sampling depth, four primary fibroblast populations showed three reversals. In blood, we defined the bands in 18 young mice. The gap narrowed by 1.48 percentage points per year in 117 other mice (95% confidence interval 1.17–1.79). A second blood study was inconclusive. The shape of a drift curve alone cannot establish the dynamics of methylation inheritance.",
+    "abstractSource": "https://zenodo.org/records/25866962/files/MethylationDrift.pdf?download=1",
+    "plainLanguage": {
+      "question": "Can DNA methylation appear to change in a single sample?",
+      "answer": "A DNA test estimates how often a chemical mark appears at each site. A small sample of DNA can put a site in the wrong starting group. When the researchers compared readings from the same sample, the apparent direction of change switched five times in each of two mouse cell lines. Those switches alone cannot tell us whether cells move towards stable methylation levels."
+    },
+    "method": "The researchers grouped DNA sites by their initial methylation levels. They then held out one reading at a time from the same sample to see how much apparent change sampling alone could produce. Counts from other chromosomes helped them predict which way the measurements would shift in cells grown from a single cell.",
+    "references": [
+      {
+        "text": "Fraga, M. F. et al. Epigenetic differences arise during the lifetime of monozygotic twins. Proc. Natl Acad. Sci. USA 102, 10604–10609 (2005). 10.1073/pnas.0500398102.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1073/pnas.0500398102"
+        ]
+      },
+      {
+        "text": "Bertucci-Richter, E. M., Shealy, E. P. & Parrott, B. B. Epigenetic drift underlies epigenetic clock signals, but displays distinct responses to lifespan interventions, development, and cellular dedifferentiation. Aging (Albany NY) 16, 1002–1020 (2024). 10.18632/aging.205503.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.18632/aging.205503"
+        ]
+      },
+      {
+        "text": "Hay, A. D. et al. Epigenetic inheritance is unfaithful at intermediately methylated CpG sites. Nat. Commun. 14, 5336 (2023). 10.1038/s41467-023-40845-2.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1038/s41467-023-40845-2"
+        ]
+      },
+      {
+        "text": "Ciarchi, M., Simons, B. D. & Rulands, S. A temporal hierarchy determines epigenetic aging. Nat. Aging 6, 2806–2821 (2026). 10.1038/s43587-026-01268-y.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1038/s43587-026-01268-y"
+        ]
+      },
+      {
+        "text": "Barnett, A. G., van der Pols, J. C. & Dobson, A. J. Regression to the mean: what it is and how to deal with it. Int. J. Epidemiol. 34, 215–220 (2005). 10.1093/ije/dyh299.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1093/ije/dyh299"
+        ]
+      },
+      {
+        "text": "Tu, Y. K. & Gilthorpe, M. S. Revisiting the relation between change and initial value: a review and evaluation. Stat. Med. 26, 443–457 (2007). 10.1002/sim.2538.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1002/sim.2538"
+        ]
+      },
+      {
+        "text": "Stubbs, T. M. et al. Multi-tissue DNA methylation age predictor in mouse. Genome Biol. 18, 68 (2017). 10.1186/s13059-017-1203-5.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1186/s13059-017-1203-5"
+        ]
+      },
+      {
+        "text": "Sziráki, A., Tyshkovskiy, A. & Gladyshev, V. N. Global remodeling of the mouse DNA methylome during aging and in response to calorie restriction. Aging Cell 17, e12738 (2018). 10.1111/acel.12738.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1111/acel.12738"
+        ]
+      },
+      {
+        "text": "Petkovich, D. A. et al. Using DNA Methylation Profiling to Evaluate Biological Age and Longevity Interventions. Cell Metab. 25, 954–960.e6 (2017). 10.1016/j.cmet.2017.03.016.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1016/j.cmet.2017.03.016"
+        ]
+      },
+      {
+        "text": "Bonder, M. J. et al. scEpiAge: an age predictor highlighting single-cell ageing heterogeneity in mouse blood. Nat. Commun. 15, 7567 (2024). 10.1038/s41467-024-51833-5.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1038/s41467-024-51833-5"
+        ]
+      },
+      {
+        "text": "Meissner, A. et al. Reduced representation bisulfite sequencing for comparative high-resolution DNA methylation analysis. Nucleic Acids Res. 33, 5868–5877 (2005). 10.1093/nar/gki901.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1093/nar/gki901"
+        ]
+      },
+      {
+        "text": "Baheti, S. et al. Targeted alignment and end repair elimination increase alignment and methylation measure accuracy for reduced representation bisulfite sequencing data. BMC Genomics 17, 149 (2016). 10.1186/s12864-016-2494-8.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1186/s12864-016-2494-8"
+        ]
+      },
+      {
+        "text": "Fóthi, Á., Liu, H., Susztak, K. & Aranyi, T. Improve-RRBS: a novel tool to correct the 3′ trimming of reduced representation sequencing reads. Bioinform. Adv. 4, vbae076 (2024). 10.1093/bioadv/vbae076.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1093/bioadv/vbae076"
+        ]
+      },
+      {
+        "text": "Vaidya, H. et al. DNA methylation entropy as a measure of stem cell replication and aging. Genome Biol. 24, 27 (2023). 10.1186/s13059-023-02866-4.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1186/s13059-023-02866-4"
+        ]
+      },
+      {
+        "text": "Haerter, J. O., Lövkvist, C., Dodd, I. B. & Sneppen, K. Collaboration between CpG sites is needed for stable somatic inheritance of DNA methylation states. Nucleic Acids Res. 42, 2235–2244 (2014). 10.1093/nar/gkt1235.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1093/nar/gkt1235"
+        ]
+      },
+      {
+        "text": "Ming, X. et al. Kinetics and mechanisms of mitotic inheritance of DNA methylation and their roles in aging-associated methylome deterioration. Cell Res. 30, 980–996 (2020). 10.1038/s41422-020-0359-9.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1038/s41422-020-0359-9"
+        ]
+      },
+      {
+        "text": "Busto-Moner, L. et al. Stochastic modeling reveals kinetic heterogeneity in post-replication DNA methylation. PLoS Comput. Biol. 16, e1007195 (2020). 10.1371/journal.pcbi.1007195.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1371/journal.pcbi.1007195"
+        ]
+      },
+      {
+        "text": "Tong, H. et al. Quantifying the stochastic component of epigenetic aging. Nat. Aging 4, 886–901 (2024). 10.1038/s43587-024-00600-8.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1038/s43587-024-00600-8"
+        ]
+      },
+      {
+        "text": "Tarkhov, A. E. et al. Nature of epigenetic aging from a single-cell perspective. Nat. Aging 4, 854–870 (2024). 10.1038/s43587-024-00616-0.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1038/s43587-024-00616-0"
+        ]
+      },
+      {
+        "text": "Kinney, S. M. et al. Tissue-specific distribution and dynamic changes of 5-hydroxymethylcytosine in mammalian genomes. J. Biol. Chem. 286, 24685–24693 (2011). 10.1074/jbc.M110.217083.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1074/jbc.M110.217083"
+        ]
+      },
+      {
+        "text": "Szulwach, K. E. et al. 5-hmC-mediated epigenetic dynamics during postnatal neurodevelopment and aging. Nat. Neurosci. 14, 1607–1616 (2011). 10.1038/nn.2959.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1038/nn.2959"
+        ]
+      },
+      {
+        "text": "Zhou, W. et al. DNA methylation loss in late-replicating domains is linked to mitotic cell division. Nat. Genet. 50, 591–602 (2018). 10.1038/s41588-018-0073-4.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1038/s41588-018-0073-4"
+        ]
+      },
+      {
+        "text": "Endicott, J. L., Nolte, P. A., Shen, H. & Laird, P. W. Cell division drives DNA methylation loss in late-replicating domains in primary human cells. Nat. Commun. 13, 6659 (2022). 10.1038/s41467-022-34268-8.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1038/s41467-022-34268-8"
+        ]
+      },
+      {
+        "text": "Jaffe, A. E. & Irizarry, R. A. Accounting for cellular heterogeneity is critical in epigenome-wide association studies. Genome Biol. 15, R31 (2014). 10.1186/gb-2014-15-2-r31.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1186/gb-2014-15-2-r31"
+        ]
+      },
+      {
+        "text": "Zhang, Z. et al. Deciphering the role of immune cell composition in epigenetic age acceleration: Insights from cell-type deconvolution applied to human blood epigenetic clocks. Aging Cell 23, e14071 (2024). 10.1111/acel.14071.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1111/acel.14071"
+        ]
+      },
+      {
+        "text": "Houseman, E. A. et al. DNA methylation arrays as surrogate measures of cell mixture distribution. BMC Bioinformatics 13, 86 (2012). 10.1186/1471-2105-13-86.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1186/1471-2105-13-86"
+        ]
+      },
+      {
+        "text": "Meer, M. V., Podolskiy, D. I., Tyshkovskiy, A. & Gladyshev, V. N. A whole lifespan mouse multi-tissue DNA methylation clock. eLife 7, e40675 (2018). 10.7554/elife.40675.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.7554/elife.40675"
+        ]
+      },
+      {
+        "text": "Miner, B. E., Stöger, R. J., Burden, A. F., Laird, C. D. & Hansen, R. S. Molecular barcodes detect redundancy and contamination in hairpin-bisulfite PCR. Nucleic Acids Res. 32, e135 (2004). 10.1093/nar/gnh132.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1093/nar/gnh132"
+        ]
+      },
+      {
+        "text": "Ziller, M. J., Hansen, K. D., Meissner, A. & Aryee, M. J. Coverage recommendations for methylation analysis by whole-genome bisulfite sequencing. Nat. Methods 12, 230–232 (2015). 10.1038/nmeth.3152.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1038/nmeth.3152"
+        ]
+      },
+      {
+        "text": "Laird, C. D. et al. Hairpin-bisulfite PCR: assessing epigenetic methylation patterns on complementary strands of individual DNA molecules. Proc. Natl Acad. Sci. USA 101, 204–209 (2004). 10.1073/pnas.2536758100.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1073/pnas.2536758100"
+        ]
+      },
+      {
+        "text": "Gounder, R. & Schmidt, S. Predicting clonal methylation from neighbouring CpGs in fibroblasts and reprogrammed cells. Zenodo (2027). 10.5281/zenodo.25866970.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.5281/zenodo.25866970"
+        ]
+      }
+    ],
+    "related": [
+      "https://research.gounder.com/clonal-methylation-neighbours/"
+    ]
+  },
+  {
     "title": "Keratinocyte RNA fractions shape single-cell estimates of human wound responses",
     "url": "https://research.gounder.com/keratinocyte-rna-wound-response/",
     "field": "Biology",
@@ -13079,7 +13551,7 @@
     "related": [
       "https://research.gounder.com/scalar-transport-spectrum/",
       "https://research.gounder.com/two-scale-vector-transport/",
-      "https://research.gounder.com/transport-extremes/"
+      "https://research.gounder.com/independent-array-transport/"
     ]
   },
   {
@@ -15273,9 +15745,9 @@
       }
     ],
     "related": [
+      "https://research.gounder.com/dph5-rna-surveillance/",
       "https://research.gounder.com/epic-v2-probe-coverage/",
-      "https://research.gounder.com/mouse-skin-spatial-averaging/",
-      "https://research.gounder.com/dph5-rna-surveillance/"
+      "https://research.gounder.com/dtu-first-exon-and-cassette-phase/"
     ]
   },
   {
