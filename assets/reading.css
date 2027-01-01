@@ -1,0 +1,265 @@
+.guide-nav[aria-current],
+.reading li a:hover,
+.pathway li a:hover {
+  text-decoration: underline;
+}
+.guide-cta,
+.all-papers,
+.jump {
+  display: inline-flex;
+  align-items: center;
+  color: var(--pine);
+  font-weight: 620;
+  font-size: 15px;
+  gap: 12px;
+}
+.guide-cta {
+  margin-top: 19px;
+  border-bottom: 1px solid #9faf9e;
+  padding-bottom: 2px;
+}
+.guide-cta span {
+  font-size: 20px;
+  line-height: 1;
+}
+.jump {
+  margin-left: 10px;
+  font-size: 13px;
+  border-left: 1px solid var(--rule);
+  padding-left: 12px;
+}
+.guide-intro {
+  padding: clamp(38px, 5vw, 75px) 0 32px;
+}
+.guide-intro h1 {
+  font-size: clamp(46px, 6.6vw, 90px);
+  line-height: 1.04;
+  margin: 22px 0 12px;
+}
+.guide-intro p {
+  font-size: clamp(17px, 1.4vw, 20px);
+  color: var(--muted);
+  max-width: 39em;
+}
+.all-papers {
+  margin-top: 18px;
+}
+.topic-nav {
+  gap: 4px 26px;
+  flex-wrap: wrap;
+  padding: 14px 0;
+  border-top: 1px solid #acb8ac;
+  color: var(--pine);
+}
+.topic-nav a {
+  min-height: 32px;
+  text-decoration: underline;
+  text-decoration-color: #b3beb1;
+}
+.pathway,
+.visual {
+  display: grid;
+  grid-template-columns: 1.18fr 1fr;
+  align-items: center;
+  gap: 6%;
+}
+.pathway {
+  padding: clamp(36px, 5vw, 70px) 0;
+  border-top: 1px solid var(--rule);
+}
+.pathway h2 {
+  font-size: clamp(32px, 3.3vw, 46px);
+  margin: 18px 0 14px;
+  text-wrap: pretty;
+}
+.reading-text {
+  font-size: 17px;
+  line-height: 1.65;
+}
+.pathway ol,
+.reading ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 0;
+}
+.pathway li,
+.reading li {
+  border-top: 1px solid var(--rule);
+}
+.pathway li a,
+.reading li a {
+  display: block;
+  color: var(--pine);
+  font-weight: 550;
+  padding: 12px 26px 12px 0;
+  position: relative;
+  text-wrap: pretty;
+}
+.pathway li a:after,
+.reading li a:after {
+  content: "→";
+  position: absolute;
+  right: 2px;
+  color: var(--gold);
+}
+.pathway figure,
+.visual {
+  margin: 0;
+  min-width: 0;
+}
+.pathway img,
+.visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+.pathway figcaption,
+.note,
+.visual small,
+.chart p {
+  display: block;
+  font:
+    400 14px/1.5 DM,
+    Arial,
+    sans-serif;
+  color: var(--muted);
+  margin: 12px 0 0;
+}
+.note {
+  padding: 0 0 38px;
+  max-width: 60em;
+}
+.chart {
+  padding: clamp(18px, 2.4vw, 36px);
+  background: #edf1e8;
+  border-radius: 5px;
+}
+.chart figcaption {
+  font: 500 24px/1.2 var(--serif);
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin: 0 0 25px;
+}
+.measure {
+  display: grid;
+  grid-template-columns: 7.7em 1fr 3.8em;
+  gap: 10px;
+  align-items: center;
+  font-size: 14px;
+  margin: 16px 0;
+}
+.track {
+  height: 12px;
+  background: #d9e1d3;
+}
+.track i {
+  display: block;
+  height: 100%;
+  background: #297663;
+}
+.measure:last-of-type i {
+  background: var(--gold);
+}
+.measure b {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.chart p {
+  border-top: 1px solid #c8d2c2;
+  margin-top: 22px;
+  padding-top: 16px;
+}
+.visual,
+.explanation,
+.reading {
+  border-top: 1px solid var(--rule);
+  margin-top: 32px;
+  padding: 28px 0 4px;
+  scroll-margin-top: 28px;
+}
+.visual {
+  gap: 4%;
+  grid-template-columns: 1.28fr 1fr;
+}
+.visual figcaption {
+  font: 430 20px/1.4 var(--serif);
+}
+.visual .label {
+  margin-bottom: 13px;
+  font:
+    650 11px DM,
+    Arial,
+    sans-serif;
+}
+.visual small {
+  font-size: 12px;
+}
+.reading {
+  max-width: 760px;
+}
+.reading h2,
+.textblock .explanation h2 {
+  font-size: 30px;
+  margin: 0 0 12px;
+}
+.explanation summary {
+  color: var(--pine);
+  font-weight: 600;
+  margin-top: 14px;
+  padding: 6px 0;
+}
+.explanation li + li {
+  margin-top: 12px;
+}
+@media (max-width: 850px) {
+  .pathway {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .pathway figure {
+    width: min(100%, 540px);
+  }
+  .topic-nav {
+    gap: 4px 18px;
+  }
+}
+@media (max-width: 690px) {
+  .visual {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .guide-cta {
+    margin-top: 14px;
+    font-size: 14px;
+  }
+  .reading-text {
+    font-size: 16px;
+  }
+}
+@media (max-width: 520px) {
+  header .guide-nav {
+    display: none;
+  }
+  .measure {
+    font-size: 12px;
+    gap: 6px;
+  }
+  .jump {
+    font-size: 12px;
+    margin-left: 5px;
+    padding-left: 7px;
+  }
+}
+@media print {
+  .reading,
+  .guide-cta,
+  .jump,
+  .topic-nav {
+    display: none;
+  }
+  .pathway,
+  .visual {
+    break-inside: avoid;
+  }
+}
