@@ -6710,15 +6710,15 @@
     ],
     "published": "2026-12-30",
     "updated": "2027-01-01",
-    "doi": "10.5281/zenodo.25806873",
+    "doi": "10.5281/zenodo.25869199",
     "pdf": "https://research.gounder.com/sharp-boundaries-johnson-graphs/sharp-boundaries-johnson-graphs.pdf",
-    "abstract": "We study the least number of edges leaving a family of fixed size in a Johnson graph. For growing rank $r\\le n/2$ we obtain a relative entropy bound whose error vanishes with the edge boundary. This gives a sharp comparison with the lexicographic family when the negative logarithm of the density is large compared with $\\log(n/r)$. If $r/n\\to0$, a different profile occurs at densities comparable with fixed powers of $r/n$. It is given by full stars and one residual problem, whose limiting solution uses a set of distinguished letters. These formulas yield explicit relative asymptotics along every sequence with $r\\to\\infty$ and $r=o(n)$. At fixed positive limiting rank proportion and density we give a variational limit on a product space.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/sharp-boundaries-johnson-graphs/cf17985f704f69f383b86eadae42021bc8507efe/Sharp-Boundary-Estimates-on-the-Slice.tex",
+    "abstract": "We study the least edge boundary of a family of given size in a Johnson graph. Aquila obtained sharp asymptotics for small families, for sparse ranks at fixed positive density and for ranks approaching half the ground set size. Our entropy estimate gives another proof of the small-family asymptotic by bounding the error in terms of the boundary itself. We determine the boundary at densities comparable with or between successive powers of the rank proportion as that proportion tends to zero and the rank diverges. At each power the limit depends on the fractional number of stars. The formulas give relative asymptotics along every sequence of diverging sublinear ranks. At fixed positive limiting rank proportion and density we give a variational formula on a product space.",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/sharp-boundaries-johnson-graphs/attribution-2027-01-01/Sharp-Boundary-Estimates-on-the-Slice.tex",
     "plainLanguage": {
       "question": "How few one-player swaps can lead out of a collection?",
-      "answer": "A swap leaves the collection if the new team is missing from the list. The paper uses a measure of how rare membership is to bound the number of exits as team size grows. For sufficiently sparse collections this gives a sharp comparison with taking the first teams in dictionary order."
+      "answer": "Wren Aquila found sharp estimates for several ranges of team sizes and collection sizes. This paper also treats collections as rare as those that require several specific players. The number of swaps that lead outside depends on how many such groups fit into the collection."
     },
-    "method": "For each team count the swaps that would produce a team outside the list. The authors compare this boundary with a quantity based on the logarithm of the collection’s share of all teams. The size of that logarithm determines when the comparison is sharp.",
+    "method": "The authors measure how much information is lost when a player and a nonplayer are removed. For rare collections they count whole groups with fixed players and then estimate the boundary of the remaining teams.",
     "references": [
       {
         "text": "D. Ellis, N. Keller and N. Lifshitz, On a biased edge isoperimetric inequality for the discrete cube. arXiv:1702.01675.",
@@ -6742,9 +6742,11 @@
         ]
       },
       {
-        "text": "R. Gounder and S. Schmidt, The Kleitman–West problem at all ranks and sizes. Preprint v1.0.0 (2026).",
+        "text": "R. Gounder and S. Schmidt, The Kleitman–West problem at all ranks and sizes. Preprint (2026).",
         "page": 12,
-        "links": []
+        "links": [
+          "https://github.com/Kohze/kleitman-west-all-ranks/releases/tag/attribution-2027-01-01"
+        ]
       },
       {
         "text": "S. Khot, D. Minzer, D. Moshkovitz and M. Safra, Small-set expansion in the Johnson graph, Theory of Computing 21 (2025), article 2.",
@@ -6756,6 +6758,13 @@
         "page": 12,
         "links": [
           "https://arxiv.org/abs/2611.05162"
+        ]
+      },
+      {
+        "text": "W. Aquila, The Kleitman–West edge count at all ranks, Hexagon 2612.09758v1, 28 December 2026.",
+        "page": 12,
+        "links": [
+          "https://hexagonmath.org/2612.09758v1"
         ]
       }
     ],
