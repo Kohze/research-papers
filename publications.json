@@ -674,7 +674,7 @@
     ]
   },
   {
-    "title": "A sharp influence inequality on the discrete cube",
+    "title": "A counterexample to the Falik–Samorodnitsky entropy conjecture on the discrete cube",
     "url": "https://research.gounder.com/sharp-influence-inequality-cube/",
     "field": "Mathematics",
     "authors": [
@@ -698,15 +698,15 @@
     ],
     "published": "2026-12-31",
     "updated": "2027-01-01",
-    "doi": "10.5281/zenodo.25845798",
+    "doi": "",
     "pdf": "https://research.gounder.com/sharp-influence-inequality-cube/sharp-influence-inequality-cube.pdf",
-    "abstract": "We study the influences of Boolean functions on the uniform cube. Arnav Sinha's earlier Lean proof of the sharp Falik–Samorodnitsky inequality contains the variance bound used here. The sharp Talagrand and variance-uniform Kahn–Kalai–Linial bounds follow from it. We give another proof, classify equality and determine the optimal leading constant at each fixed mean. At exact balance let $a_n$ be $n$ times the minimum power mean of influences of any fixed order greater than one, including the maximum. The limit points of $a_n-\\log n+\\log\\log n$ form the interval $[0,\\log(4/3)]$. A bound in terms of the Takagi function gives the corresponding result at interior means. For cyclic functions in prime dimensions the minimum at balance is $\\log n+O(1)$ in the same normalization. We also characterize the feasible interior counts. At the optimal leading constant the rescaled Fourier level converges to a Poisson variable conditioned to be positive, and the output process has an immigration and death description. Yet balanced extremizing sequences can be asymptotically at distance $1/2$ from every unate function. We disprove the stronger conjecture of Falik and Samorodnitsky about martingale differences in a prescribed order and prove it on average over orders. A finite counterexample uses an address followed by weighted data bits. Further examples have all influences equal. Some finite inequalities use interval computations.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/sharp-influence-inequality-cube/attribution-2027-01-01/Talagrand.tex",
+    "abstract": "We disprove Conjecture 3.3 of Falik and Samorodnitsky (2005) on the entropy of squared martingale differences of a Boolean function. A finite counterexample reveals address bits before the data bits they select. The inequality holds with the conjectured sharp constant when the coordinates are revealed in a uniformly random order. In fact, it holds separately for each coordinate after averaging. We also construct counterexamples with equal influences. We give another proof of Sinha's variance bound, classify equality and determine the optimal leading constant for the largest influence at each fixed mean. At exact balance let $a_n$ be $n$ times the minimum power mean of influences of any fixed order greater than one, including the maximum. The limit points of $a_n-\\log n+\\log\\log n$ form the interval $[0,\\log(4/3)]$. At interior means the corresponding result involves the Takagi function. At the optimal leading constant the rescaled Fourier level converges to a Poisson variable conditioned to be positive. Balanced extremizing sequences can nevertheless be asymptotically at distance $1/2$ from every unate function. Some finite inequalities use interval computations.",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/sharp-influence-inequality-cube/conjecture-3.3-2027-01-01/Talagrand.tex",
     "plainLanguage": {
-      "question": "How much can a single switch matter?",
-      "answer": "Each switch has an influence, the chance that flipping it changes a decision. Arnav Sinha proved a sharp bound on how much the result can vary. This paper studies when equality holds and how the best influence bound changes with the probability of a yes."
+      "question": "Does the order of counting votes matter?",
+      "answer": "The final tally stays the same, but the prediction can change very differently along the way. Gounder and Schmidt disprove a 21-year-old conjecture about those changes. They also prove that the proposed bound holds on average when all counting orders are equally likely."
     },
-    "method": "The authors give another proof of the variance inequality and analyze rules with a fixed probability of passing. They also show that a proposed bound on how much each revealed vote tells us can fail in a fixed order, although it holds when averaged over random orders.",
+    "method": "The first votes act as an address. They select which of the remaining votes can affect the outcome. A selected vote can tell us a great deal, even though it matters only rarely. This concentration breaks the proposed bound on the entropy of squared changes in the prediction.",
     "references": [
       {
         "text": "M. Ben-Or and N. Linial, Collective coin flipping, robust voting schemes and minima of Banzhaf values, 26th IEEE Symposium on Foundations of Computer Science (1985), 408–416.",
