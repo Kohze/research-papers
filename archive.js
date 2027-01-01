@@ -8,7 +8,8 @@
   const norm = s => s.normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g,' ').trim();
   const works = [...document.querySelectorAll('.entry')].map(el => ({
     el, text:norm([el.querySelector('h2').textContent, el.querySelector('p').textContent,
-      el.querySelector('.info span:last-child').textContent,el.dataset.field,el.dataset.doi,el.dataset.alias].join(" "))
+      el.querySelector('.info span:last-child').textContent,el.dataset.field,el.dataset.doi,el.dataset.alias,
+      el.querySelector('[data-summary]')?.dataset.summary].join(" "))
   }));
   function render(field) {
     const keys = norm(box.value).split(' ');
