@@ -1,20 +1,22 @@
 .guide-layout {
   display: grid;
-  grid-template-columns: 220px minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr) 220px;
   gap: clamp(34px, 4vw, 62px);
   align-items: start;
 }
 .guide-layout main {
   min-width: 0;
+  grid-area: 1 / 1;
 }
 .guide-menu {
+  grid-area: 1 / 2;
   position: sticky;
   top: 20px;
   max-height: max(180px, calc(100vh - 144px));
   max-height: max(180px, calc(100dvh - 144px));
   margin: 36px 0;
-  padding-right: 19px;
-  border-right: 1px solid var(--rule);
+  padding-left: 19px;
+  border-left: 1px solid var(--rule);
   overflow: auto;
   scrollbar-width: thin;
   scrollbar-color: #c8d3c7 transparent;
@@ -146,7 +148,7 @@
   }
   .guide-menu {
     position: static;
-    border-right: none;
+    border-left: none;
     border-bottom: 1px solid var(--rule);
     margin: 0;
     padding: 0;
@@ -207,6 +209,41 @@
     display: block;
   }
   .guide-menu {
+    display: none;
+  }
+}
+.archive-intro {
+  padding: clamp(28px, 4vw, 48px) 0 24px;
+}
+.archive-intro h1 {
+  font-size: clamp(44px, 5.2vw, 72px);
+  line-height: 1;
+  margin: 16px 0 0;
+}
+header .pubnav[aria-current] {
+  text-decoration: underline;
+}
+header .bar .pubnav {
+  display: flex;
+}
+@media (max-width: 800px) {
+  header nav a.bib {
+    display: none;
+  }
+}
+@media (max-width: 620px) {
+  header nav a[href*="scholar.google"] {
+    display: none;
+  }
+  header .bar .guide-nav {
+    display: flex;
+  }
+}
+@media (max-width: 359px) {
+  header .brand {
+    font-size: 17px;
+  }
+  header .brand img {
     display: none;
   }
 }
