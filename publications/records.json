@@ -1383,7 +1383,12 @@
       "DOI": "https://doi.org/10.5281/zenodo.25806859",
       "GitHub": "https://github.com/Kohze/kleitman-west-all-ranks/releases/tag/attribution-2027-01-01"
     },
-    "pages": "10 pages"
+    "pages": "10 pages",
+    "priorityNotice": {
+      "author": "Wren Aquila",
+      "url": "https://hexagonmath.org/2612.09758v1",
+      "text": "has priority for the uniform leading asymptotic in Theorem 1 and the boundary regime in Corollary 6. Aquila published on 28 December 2026, two days before our first release. Our contributions are an alternative proof, the entropy estimate in Theorem 2 and the bounded-rank reduction in Theorem 5."
+    }
   },
   {
     "id": "hamming-ball-transition",

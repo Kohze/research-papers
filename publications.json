@@ -7032,7 +7032,12 @@
       "https://research.gounder.com/kleitman-west-uniform-quadratic-range/",
       "https://research.gounder.com/kleitman-west-dense-recursion/",
       "https://research.gounder.com/kleitman-west-binomial-bound/"
-    ]
+    ],
+    "priorityNotice": {
+      "author": "Wren Aquila",
+      "url": "https://hexagonmath.org/2612.09758v1",
+      "text": "has priority for the uniform leading asymptotic in Theorem 1 and the boundary regime in Corollary 6. Aquila published on 28 December 2026, two days before our first release. Our contributions are an alternative proof, the entropy estimate in Theorem 2 and the bounded-rank reduction in Theorem 5."
+    }
   },
   {
     "title": "The Hamming ball transition for products of symmetric sets",

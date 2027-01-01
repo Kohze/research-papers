@@ -31,6 +31,20 @@
   line-height: 1.55;
   font-size: 17px;
 }
+.edition-head .priority-notice {
+  margin: 20px 0 0;
+  border-left: 3px solid var(--warm, #ab7427);
+  padding: 2px 0 2px 16px;
+  font: 400 15px/1.55 DM, system-ui, sans-serif;
+}
+.priority-notice strong {
+  display: block;
+  margin-bottom: 4px;
+}
+.priority-notice a {
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
 .read-direct {
   display: inline-block;
   margin-top: 17px;
