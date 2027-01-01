@@ -14562,6 +14562,94 @@
     ]
   },
   {
+    "title": "Moments of the Erdős–Hooley Delta function and random divisor densities",
+    "url": "https://research.gounder.com/erdos-hooley-delta-moments/",
+    "field": "Mathematics",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Robin Gounder",
+        "url": "https://research.gounder.com/authors/robin-gounder/",
+        "sameAs": [
+          "https://orcid.org/0009-0008-7755-7081",
+          "https://scholar.google.com/citations?user=jFUaxcwAAAAJ&hl=en"
+        ]
+      },
+      {
+        "@type": "Person",
+        "name": "Samuel Schmidt",
+        "url": "https://research.gounder.com/authors/samuel-schmidt/",
+        "sameAs": [
+          "https://orcid.org/0000-0001-9001-7970"
+        ]
+      }
+    ],
+    "published": "2026-12-15",
+    "updated": "2027-01-01",
+    "doi": "10.5281/zenodo.25870623",
+    "pdf": "https://research.gounder.com/erdos-hooley-delta-moments/erdos-hooley-delta-moments.pdf",
+    "abstract": "Let Δ(n) be the largest number of divisors of n whose logarithms lie in an interval of length one. For each fixed real t > 1 we obtain an asymptotic formula for its tth moment up to x, with main term Cₜ x(log x)^(2^t − t − 1). The constant is an Euler product times a moment of the maximum of a random continuous density. The result extends to multiplicative weights and shrinking intervals. We also obtain the order of the number of integers with Δ(n) ≥ (log x)^b for each fixed b > log 4 − 1. We prove a local limit theorem by conditioning on the counts of primes in logarithmic bins. In high even moments of a frequency band, binary matrices of low rank have few possible columns. For matrices of high rank, the exclusion of frequency zero gives a second saving by an antichain bound. Combining these estimates controls the maximum over interval locations.",
+    "abstractSource": "https://github.com/Kohze/erdos-hooley-delta-moments/blob/ae04430b5429948748f3e44f73d7dca6b9508a04/Moments-of-the-Erdos-Hooley-Delta-Function.tex",
+    "plainLanguage": {
+      "question": "How many divisors can fit in a short interval?",
+      "answer": "The number 60 has twelve positive divisors. Four of them, 3, 4, 5 and 6, lie between 2.5 and 2.5 times e, where e is about 2.718. Moving that window can change the count, but no position captures five. The best count is the Erdős–Hooley Delta function, so Δ(60) = 4."
+    },
+    "method": "The authors study the best count for every integer up to a large cutoff. Raising each count to a power greater than one gives more weight to unusually crowded windows. The paper determines how the sum grows, including the leading constant. The first power, which would give the ordinary average after division by the cutoff, is outside the result.",
+    "references": [
+      {
+        "text": "R. de la Bretèche and G. Tenenbaum, On moments of the Erdős–Hooley Delta-function, arXiv:2512.05652v2 (2026).",
+        "page": 10,
+        "links": [
+          "https://arxiv.org/abs/2512.05652v2"
+        ]
+      },
+      {
+        "text": "D. Elboim and O. Gorodetsky, Multiplicative arithmetic functions and the generalized Ewens measure, arXiv:1909.00601v3 (2024).",
+        "page": 10,
+        "links": [
+          "https://arxiv.org/abs/1909.00601"
+        ]
+      },
+      {
+        "text": "P. Erdős, On a lemma of Littlewood and Offord, Bull. Amer. Math. Soc. 51 (1945), 898–902.",
+        "page": 10,
+        "links": []
+      },
+      {
+        "text": "K. Ford, M. R. Gabdullin and K. Pratt, Integers with many divisors in a dyadic interval, arXiv:2611.15534 (2026).",
+        "page": 10,
+        "links": [
+          "https://arxiv.org/abs/2611.15534"
+        ]
+      },
+      {
+        "text": "K. Ford, D. Koukoulopoulos and T. Tao, A lower bound on the mean value of the Erdős–Hooley Delta function, arXiv:2308.11987 (2023).",
+        "page": 10,
+        "links": [
+          "https://arxiv.org/abs/2308.11987"
+        ]
+      },
+      {
+        "text": "B. Green and M. Sawhney, The proportion of permutations fixing a k-set, arXiv:2604.28116 (2026).",
+        "page": 10,
+        "links": [
+          "https://arxiv.org/abs/2604.28116"
+        ]
+      },
+      {
+        "text": "R. Gounder and S. Schmidt, Sharp thresholds for random Bernoulli convolutions, preprint, v1.0.0 (2026).",
+        "page": 10,
+        "links": [
+          "https://github.com/Kohze/random-bernoulli-convolutions/releases/tag/v1.0.0"
+        ]
+      }
+    ],
+    "related": [
+      "https://research.gounder.com/single-size-gcd-matrix-criterion/",
+      "https://research.gounder.com/zeta-zeros-extremal-gal-matrices/"
+    ]
+  },
+  {
     "title": "The spectrum of approximation by two-planes in dimension five",
     "url": "https://research.gounder.com/two-planes-dimension-five/",
     "field": "Mathematics",

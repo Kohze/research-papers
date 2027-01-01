@@ -1307,12 +1307,12 @@
     "date": "2026-12-30",
     "venue": "Preprint",
     "url": "https://research.gounder.com/sharp-boundaries-johnson-graphs/",
-    "doi": "10.5281/zenodo.25806873",
+    "doi": "10.5281/zenodo.25869199",
     "keywords": "Preprint 2026-12-30 sharp-boundaries-johnson-graphs 10.5281/zenodo.25806873 Johnson graphs edge boundary relative entropy biased cube small-set expansion 05C35 05D05 94A17",
     "links": {
       "PDF": "https://research.gounder.com/sharp-boundaries-johnson-graphs/sharp-boundaries-johnson-graphs.pdf",
-      "DOI": "https://doi.org/10.5281/zenodo.25806873",
-      "GitHub": "https://github.com/Kohze/sharp-boundaries-johnson-graphs"
+      "DOI": "https://doi.org/10.5281/zenodo.25869199",
+      "GitHub": "https://github.com/Kohze/sharp-boundaries-johnson-graphs/releases/tag/attribution-2027-01-01"
     },
     "pages": "12 pages"
   },
@@ -2201,6 +2201,23 @@
         "url": "https://doi.org/10.5281/zenodo.25255419"
       }
     ]
+  },
+  {
+    "id": "erdos-hooley-delta-moments",
+    "title": "Moments of the Erdős–Hooley Delta function and random divisor densities",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-15",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/erdos-hooley-delta-moments/",
+    "doi": "10.5281/zenodo.25870623",
+    "keywords": "Erdős–Hooley Delta function, concentration of divisors, analytic number theory, Poisson–Dirichlet distribution, random series, multiplicative functions",
+    "links": {
+      "PDF": "https://research.gounder.com/erdos-hooley-delta-moments/erdos-hooley-delta-moments.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25870623",
+      "GitHub": "https://github.com/Kohze/erdos-hooley-delta-moments/releases/tag/v1.0.0"
+    },
+    "pages": "10 pages"
   },
   {
     "id": "two-planes-dimension-five",
