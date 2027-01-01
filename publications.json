@@ -32,6 +32,7 @@
       "question": "Why can a healing wound look different in two RNA tests?",
       "answer": "Scientists can measure a slice of skin or separate it into cells and add up the readings. On day one, 45 of 89 selected genes rose in the slices but fell in the pooled cells in both participants. Accounting for the mix of cells helped on day one and hurt on day seven. The best comparison depended on when the wound was sampled."
     },
+    "method": "The team held each cell class’s share of RNA steady, then let one class at a time vary. They compared each reconstruction with the tissue sections and repeated the comparison at different visits. A correction that helped on day one could hurt on day seven.",
     "references": [
       {
         "text": "Denisenko E, Guo BB, Jones M, Hou R, de Kock L, Lassmann T et al. Systematic assessment of tissue dissociation and storage biases in single-cell and single-nucleus RNA-seq workflows. Genome Biol 21, 130 (2020). 10.1186/s13059-020-02048-6.",
@@ -233,6 +234,7 @@
       "question": "How much can a single switch matter?",
       "answer": "Imagine a decision made by a row of on/off switches. Each switch has an influence, the chance that flipping it changes the decision. The paper puts a tight limit on how much the result can vary given those influences. A rule requiring several particular switches to be set a certain way reaches the limit."
     },
+    "method": "The authors compare two ways to measure a decision rule. One asks how often the output varies. The other changes one input at a time and records when the answer flips. Testing a rule with several required settings shows why the proposed bound cannot be tightened.",
     "references": [
       {
         "text": "M. Ben-Or and N. Linial, Collective coin flipping, robust voting schemes and minima of Banzhaf values, 26th IEEE Symposium on Foundations of Computer Science (1985), 408–416.",
@@ -348,6 +350,7 @@
       "question": "How tightly can binary strings cluster?",
       "answer": "Count the positions where two strings of zeros and ones differ. To keep that count small on average, try choosing all strings close to one centre. The paper identifies a range of sizes where this is the only best arrangement up to symmetry in high dimensions. Near the boundary, arithmetic details can change the winner."
     },
+    "method": "Choose two strings from a collection and count their mismatched positions. The authors compare the average of this count across shapes of the same size. A constraint on the number of strings matters because adding a single layer can change which shapes are available.",
     "references": [
       {
         "text": "R. Ahlswede and I. Althöfer, The asymptotic behavior of diameters in the average, J. Combin. Theory Ser. B 61 (1994), 167–177.",
@@ -468,6 +471,7 @@
       "question": "What makes a boundary small when the coin is biased?",
       "answer": "Imagine a long series of coin tosses, with heads more likely than tails. A boundary separates outcomes in a group from those outside it by a single flipped toss. The paper gives a way to calculate how small the weighted boundary can be for a given probability. The arrangements that achieve it depend on the bias."
     },
+    "method": "Each bit is allowed to favor one value. The authors weigh strings by how often they arise, then examine the boundary where a flip crosses from inside the chosen set to outside. This separates the likelihood of reaching the boundary from its raw size.",
     "references": [
       {
         "text": "D. Cordero-Erausquin and M. Ledoux, Hypercontractive measures, Talagrand’s inequality and influences, Geometric Aspects of Functional Analysis, Lecture Notes in Mathematics 2050, Springer, 2012, 169–189.",
@@ -565,6 +569,7 @@
       "question": "Where could a target hide from random bit flips?",
       "answer": "A walker moves between binary strings by flipping one bit at a time. One hiding place consists of all strings with a few chosen positions fixed. The paper finds that when enough positions are fixed, this shape is hardest to detect among targets of equal size for the stationary walks studied."
     },
+    "method": "The target is a whole set of strings. Starting the walk in its long-run distribution lets the authors compare the time needed to find different targets of equal size. Requiring particular bits to agree creates a target with many unconstrained positions.",
     "references": [
       {
         "text": "A. Avni and A. Samorodnitsky, Eigenvalues and eigenfunctions of a Hamming ball. arXiv:2411.14597.",
@@ -703,6 +708,7 @@
       "question": "When does a ball keep a network well connected?",
       "answer": "Join two strings if they differ in one bit. A ball collects strings within a fixed number of flips of a centre. When the ball occupies a shrinking fraction of the network, the paper finds that even the best competitor of the same size gains vanishingly little on its measure of connectivity. At other sizes the shape can matter."
     },
+    "method": "The comparison counts the ways a walk can continue inside a shape. To test a ball, the authors also divide the bits into blocks and put separate conditions on each block. Those competitors reveal where symmetry across every bit stops being an advantage.",
     "references": [
       {
         "text": "A. Avni and A. Samorodnitsky, Eigenvalues and eigenfunctions of a Hamming ball, arXiv:2411.14597.",
@@ -796,6 +802,7 @@
       "question": "Do the best shapes settle down as dimensions grow?",
       "answer": "Consider networks built from ever longer strings of bits. Select the same proportion of each network and aim to keep it as tightly connected as possible. The paper shows that, after reordering the bit positions, one can pick out a sequence of nearly best selections that approaches a single optimal shape."
     },
+    "method": "A larger network has more coordinates, so even listing a candidate shape becomes harder. The study compares high-scoring shapes across growing networks and asks which features can still be described using a bounded number of coordinates.",
     "references": [
       {
         "text": "A. Avni and A. Samorodnitsky, Eigenvalues and eigenfunctions of a Hamming ball. arXiv:2411.14597.",
@@ -894,6 +901,7 @@
       "question": "What else does a high connectivity score tell us?",
       "answer": "A network has a whole list of numbers describing its patterns of connection. For small groups of binary strings in the range studied, getting the top score close to its best value also constrains the following scores. They gather in bands roughly two units apart. The paper specifies how many scores each early band contains."
     },
+    "method": "One score describes the fastest-growing pattern of walks inside a region. The authors also examine other patterns that can coexist with it. These give more information about the arrangement of points than the highest score alone.",
     "references": [
       {
         "text": "A. Louis, P. Raghavendra, P. Tetali and S. Vempala, Many sparse cuts via higher eigenvalues, arXiv:1111.0965.",
@@ -964,6 +972,7 @@
       "question": "How many different arrangements can tie for the best score?",
       "answer": "Three edges that form a triangle and three that meet at a single point both give three touching pairs. This paper counts ties in a much larger version of that puzzle, where neighbours are sets one swap apart. For fixed set size and enough available elements, its algorithm can retrieve a chosen winning arrangement by number."
     },
+    "method": "The usual optimization question stops when one team list reaches the maximum number of swaps. Here the authors keep the score fixed, change the list and ask how many distinct winning arrangements remain after accounting for relabeling.",
     "references": [
       {
         "text": "B. M. Ábrego, S. Fernández-Merchant, M. G. Neubauer and W. Watkins, Sum of squares of degrees in a graph, arXiv:0808.2234.",
@@ -1107,6 +1116,7 @@
       "question": "Can weighting the bits unevenly improve on a ball?",
       "answer": "A weighted vote selects a binary string whenever its bits earn enough points. Giving each bit equal weight produces a ball. The paper bounds how much unequal weights can improve a measure of internal connectivity for very small selections. It also covers groups that fit just inside a slightly larger voting region."
     },
+    "method": "Start with a weighted sum of bits and include a string only if its score passes a cutoff. Changing the weights tilts the boundary. The paper compares these tilted selections with a ball, where all bits contribute equally.",
     "references": [
       {
         "text": "A. Avni and A. Samorodnitsky, Eigenvalues and eigenfunctions of a Hamming ball, arXiv:2411.14597.",
@@ -1186,6 +1196,7 @@
       "question": "Which part of a gene changes early in wound repair?",
       "answer": "Cells can include or skip a piece called EDA when making fibronectin RNA. In five volunteers the average share including EDA rose from 13% in intact skin to 33.4% on day one. That share rose in every volunteer, while total fibronectin RNA rose in only two. Measuring the total alone could miss the early change."
     },
+    "method": "The researchers tracked the proportion of FN1 messages containing EDA separately from the total amount of FN1. Repeating both measurements for the same volunteers before and after injury revealed a change in message composition that total expression could conceal.",
     "references": [
       {
         "text": "To WS, Midwood KS. Plasma and cellular fibronectin: distinct and independent functions during tissue repair. Fibrogenesis Tissue Repair 4, 21 (2011). 10.1186/1755-1536-4-21.",
@@ -1361,6 +1372,7 @@
       "question": "Where does a small change in a threshold have a large effect?",
       "answer": "Group numbers according to how closely fractions can repeatedly approximate them. As the allowed limit rises, the group grows. The paper measures its size using fractal dimension and finds sharp changes near certain large thresholds. It gives a detailed test at 256.5, where the graph has an infinite slope."
     },
+    "method": "The authors zoom in on one threshold from both sides. By comparing the change in dimension with the width of smaller and smaller intervals, they distinguish a steep but finite slope from one that grows without bound.",
     "references": [
       {
         "text": "V. Baladi and B. Vallée, Euclidean algorithms are Gaussian, arXiv:cs/0307062.",
@@ -1487,6 +1499,7 @@
       "question": "Does averaging several rules for fractions preserve their effect?",
       "answer": "Sort fractions by the remainders of their numerators and denominators after division. Give each group its own limit on approximation quality. The paper compares this with a single averaged rule and calculates how the sizes of the two resulting sets differ at high thresholds. The way the limits are distributed across prime factors matters."
     },
+    "method": "Group fractions by their remainders and assign an accuracy requirement to each group. The authors compare the dimension obtained from this full list with the result of replacing it by a single average. The difference measures what information the averaging discards.",
     "references": [
       {
         "text": "L. Goldmakher, A quick proof of Mertens’ theorem, Williams College, pp. 1–2.",
@@ -1618,6 +1631,7 @@
       "question": "How many systems hit a target exactly?",
       "answer": "A system of linear equations can come close to whole numbers over and over. The authors propose that a whole interval of small positive values can describe its best long-run approximation. In their analysis, requiring an exact value can leave as much fractal dimension as requiring only a lower limit."
     },
+    "method": "Requiring an approximation score to stay above a threshold leaves room to exceed it. The authors add the stronger condition that the limiting score reach the threshold itself, then compare the sizes of the two collections of systems.",
     "references": [
       {
         "text": "Y. Cheung, Z. W. Wang and R. Zhang, Existence of a Hall ray in two-dimensional Lagrange spectra, arXiv:2609.23464v2.",
@@ -1751,6 +1765,7 @@
       "question": "How does time spent far away affect the size of a family of paths?",
       "answer": "Imagine stretching a grid in some directions and squeezing it in others. Some grids spend long periods in extreme shapes before returning. The paper links two measures of the size of these families to the highest and lowest long-run fractions of time they spend away. The fastest stretching directions determine the size lost."
     },
+    "method": "Count the share of time a moving grid spends outside a bounded region. That share can oscillate, so the authors keep both its lower and upper long-run values. Each supplies a different constraint on the dimension of the possible starting grids.",
     "references": [
       {
         "text": "T. Das, L. Fishman, D. Simmons and M. Urbański, A variational principle in the parametric geometry of numbers, Adv. Math. 437 (2024), 109435.",
@@ -1839,6 +1854,7 @@
       "question": "Can a small tightening of an approximation rule cause a sudden jump?",
       "answer": "Some systems resist being approximated too accurately by whole numbers. The authors study how the size of that collection changes as the required resistance increases. They propose that near zero it changes continuously, even when distance is measured in different ways. Their approach counts how many grid motions stay within a bounded region."
     },
+    "method": "Tightening the rule removes systems that admit particularly close approximations. The authors translate this into a question about which moving grids avoid extreme shapes and compare the growth of the surviving paths at nearby thresholds.",
     "references": [
       {
         "text": "M. Brin and A. Katok, On local entropy.",
@@ -1911,6 +1927,7 @@
       "question": "Can one system behave differently under several rulers?",
       "answer": "Change how you measure distance and the same approximation may look better or worse. The authors propose a test for which collections of small approximation limits can all come from one system. The test compares the different rulers along individual directions, so the limits cannot simply be chosen independently."
     },
+    "method": "Imagine measuring the same error with two rulers, one of which penalizes vertical misses more heavily. The authors compare the rulers in each direction and check whether one system can realize all the requested long-run scores together.",
     "references": [
       {
         "text": "Y. Wei and B. Yang, Hall’s ray and level sets in weighted Lagrange spectra, arXiv:2612.44598v1.",
@@ -1975,6 +1992,7 @@
       "question": "Does a stricter lower limit always shrink the set?",
       "answer": "Raising a minimum distance from good rational approximations can only remove possibilities. A subtler question is whether every increase also reduces the fractal dimension of what remains. The paper proposes that it does for small positive limits, and estimates how much the limit can change for a given drop in dimension."
     },
+    "method": "The two candidate sets are nested, but a smaller set can retain the same fractal dimension. The paper estimates the size of the loss between two distinct cutoffs to investigate whether the dimension can ever stay flat in the range studied.",
     "references": [
       {
         "text": "R. Gounder and S. Schmidt, Dimension loss under directional changes of an approximation threshold. Companion paper 59 (2026).",
@@ -2057,6 +2075,7 @@
       "question": "How fast can the size of a set fall?",
       "answer": "The study considers matrices that resist unusually close approximations by integers. It proposes a bound on how much their fractal dimension can fall when the required resistance increases slightly. For small enough thresholds the power in the bound can be chosen as close to one as desired."
     },
+    "method": "The authors relate the size of a change in the cutoff to the largest possible change in dimension. Expressing the second quantity as a power of the first gives a way to control sensitivity even without a derivative.",
     "references": [
       {
         "text": "R. Gounder and S. Schmidt, Absolute continuity and integer cusps of the Lagrange dimension function. Zenodo (2026). doi:10.5281/zenodo.25807111.",
@@ -2156,6 +2175,7 @@
       "question": "What if the approximation rule changes only in certain directions?",
       "answer": "An approximation can miss its target in many directions. The paper lets the required minimum error vary with both the direction of that miss and the direction of the input. For small, smoothly varying thresholds, the authors propose bounds on the loss of fractal dimension based on the change averaged over directions."
     },
+    "method": "The rule now depends on two directions, the input and the resulting error. The analysis averages changes to this rule over directions and compares the average with the amount of dimension lost when the rule is tightened.",
     "references": [
       {
         "text": "S. Kadyrov, D. Kleinbock, E. Lindenstrauss and G. A. Margulis, Singular systems of linear forms and nonescape of mass in the space of lattices, arXiv:1407.5310.",
@@ -2241,6 +2261,7 @@
       "question": "Is there one most unpredictable way for a grid to move?",
       "answer": "Stretch a grid along some axes and compress it along others, keeping only grids that obey a lower bound on approximation quality. The authors propose that for small positive bounds there is a unique statistical description with the greatest possible rate of new information. They also study how often a further restriction would be violated."
     },
+    "method": "Among moving grids that satisfy the same restriction, some generate more distinct long histories than others. The authors ask whether just one statistical pattern achieves the greatest rate of variation and how that pattern responds to another constraint.",
     "references": [
       {
         "text": "B. Call and D. J. Thompson, Equilibrium states for self-products of flows and the mixing properties of rank 1 geodesic flows, arXiv:1906.09315.",
@@ -2350,6 +2371,7 @@
       "question": "How do several changes to a number affect its best fractions?",
       "answer": "Transform the same number in several ways using simple ratios of linear expressions. How well can fractions approximate each result compared with the original? The paper gives a finite test based on shared divisors for which lists of ratios can occur together. Each feasible list is realised by a set of full fractal dimension on the line."
     },
+    "method": "Instead of choosing several unrelated numbers, the authors generate every target from the same starting number. Shared factors in the transformations then restrict the ratios of approximation scores. The test asks whether those arithmetic restrictions can all hold together.",
     "references": [
       {
         "text": "M. Artigiani, L. Marchese and C. Ulcigrai, Persistent Hall rays for Lagrange spectra at cusps of Riemann surfaces, arXiv:1710.02042.",
@@ -2448,6 +2470,7 @@
       "question": "Can a smooth overall trend contain infinitely steep points?",
       "answer": "The graph here records how the fractal dimension of a set of numbers grows as an approximation threshold rises. At high thresholds the paper finds that the accumulated slope accounts for the whole change. Yet near large integers the graph can rise extremely sharply. Those local spikes coexist with a regular average trend."
     },
+    "method": "A very steep graph need not jump. The authors compare the total change across an interval with the accumulated slopes inside it. They then look near individual integers, where a much finer view reveals sharply concentrated changes.",
     "references": [
       {
         "text": "I. M. Gessel, An application of the Goulden–Jackson cluster theorem, arXiv:2011.03171.",
@@ -2546,6 +2569,7 @@
       "question": "What remains after removing the main trend?",
       "answer": "The size of a set of numbers with a particular approximation score follows a broad trend at high scores. Subtracting that trend reveals much smaller fluctuations. The paper estimates their size and shows that, at the step sizes studied, a typical change in this remaining part is negative."
     },
+    "method": "Estimate the broad change in dimension over a short interval, subtract that estimate and keep the signed difference. The authors study how these residual changes are distributed. A typical negative residual can occur even as the original function rises.",
     "references": [
       {
         "text": "R. Gounder and S. Schmidt, Rational transitions in the dimension of badly approximable sets. Zenodo (2026). doi:10.5281/zenodo.25807097.",
@@ -2618,6 +2642,7 @@
       "question": "Why does the fraction after the decimal point matter?",
       "answer": "The paper counts the size, in fractal dimension, of a set of numbers that avoid overly close fractions. A smooth formula explains the first few changes as the threshold grows. At the next level of precision the fractional part of the threshold matters, so two nearby thresholds can show different fine structure."
     },
+    "method": "Move the threshold through the same fraction of several successive unit intervals. Comparing the remaining error after the smooth terms have been removed isolates a dependence on where the threshold sits between consecutive integers.",
     "references": [
       {
         "text": "T. Das, L. Fishman, D. Simmons and M. Urbański, Hausdorff dimensions of perturbations of a conformal iterated function system via thermodynamic formalism, arXiv:2007.10554.",
@@ -2704,6 +2729,7 @@
       "question": "How much can a cap on continued-fraction digits tell us?",
       "answer": "A continued fraction describes a number through a sequence of whole numbers. Capping those entries restricts the numbers that can appear. Earlier work described how the fractal dimension approaches one as the cap grows. This paper gives an arithmetic recipe for computing the coefficients of that description."
     },
+    "method": "Cap the entries in a continued fraction and examine the dimension of the numbers still allowed. As the cap increases, the gap from full dimension shrinks. The paper gives a way to compute successive terms in an expansion of that gap.",
     "references": [
       {
         "text": "T. Das, L. Fishman, D. Simmons and M. Urbański, Hausdorff dimensions of perturbations of a conformal iterated function system via thermodynamic formalism, arXiv:2007.10554.",
@@ -2767,6 +2793,7 @@
       "question": "How quickly can one grid shape connect to another?",
       "answer": "Imagine continually stretching a grid in some directions and shrinking it in others. The authors propose a way to connect small regions near two prescribed grid shapes while keeping the route within fixed bounds. In their estimate, asking for an extra digit of accuracy adds a roughly constant amount to the time allowance."
     },
+    "method": "Choose a starting neighborhood and a destination, then shrink both. The proposed construction keeps intermediate grid shapes under control while budgeting extra travel time for tighter precision. The key comparison is between a multiplicative gain in accuracy and an additive cost in time.",
     "references": [
       {
         "text": "D. Y. Kleinbock and G. A. Margulis, On effective equidistribution of expanding translates of certain orbits in the space of lattices, arXiv:math/0702433.",
@@ -2814,6 +2841,7 @@
       "question": "How sensitive is fractal dimension to a tiny adjustment?",
       "answer": "Take two nearby, small lower limits on the errors allowed in whole-number approximations. The paper estimates the difference between the fractal dimensions of the two sets of systems that pass. Comparing the sets directly lets the authors study changes much smaller than the overall loss of dimension."
     },
+    "method": "Rather than estimate two dimensions separately and subtract large approximations, the authors study the systems that distinguish one threshold from the other. The difference can be easier to detect this way when the thresholds are very close.",
     "references": [
       {
         "text": "D. Simmons, A Hausdorff measure version of the Jarník–Schmidt theorem in Diophantine approximation, arXiv:1509.03885.",
@@ -2890,6 +2918,7 @@
       "question": "What does a first estimate of dimension loss leave out?",
       "answer": "Exclude matrices that allow very close approximations too often. As the exclusion weakens, the remaining set approaches full dimension. The paper calculates several terms of the shortfall for systems of total dimension at least three, showing how the rough first estimate can be refined."
     },
+    "method": "The calculation starts with the gap between full dimension and the dimension remaining after certain close matches are forbidden. The authors estimate the leading contribution, then work out smaller corrections needed for a more precise comparison.",
     "references": [
       {
         "text": "D. Simmons, A Hausdorff measure version of the Jarník–Schmidt theorem in Diophantine approximation, arXiv:1509.03885.",
@@ -2976,6 +3005,7 @@
       "question": "Where is the dividing line between a tiny set and a large one?",
       "answer": "Some sets of matrices avoid close whole-number approximations beyond a certain point. To measure their size, the authors vary the weight given to very small covering pieces. For a class of gradually changing approximation rules, they calculate a polynomial that helps locate the critical choice of weights."
     },
+    "method": "Cover the surviving systems with small pieces and change how much each piece counts as its size shrinks. A polynomial correction distinguishes weights that would otherwise give the same leading estimate. This helps locate the boundary between two outcomes of the size test.",
     "references": [
       {
         "text": "D. Simmons, A Hausdorff measure version of the Jarník–Schmidt theorem in Diophantine approximation, arXiv:1509.03885.",
@@ -3057,6 +3087,7 @@
       "question": "How far back must a calculation look?",
       "answer": "To measure the set of numbers or matrices that eventually avoid very close rational matches, one might expect to track every earlier attempt. The paper gives a test that uses only a recent window of the history at each step. For the rates studied it can decide borderline cases where a coarser test is inconclusive."
     },
+    "method": "At each stage, the test keeps a moving window of recent approximation requirements. The authors compare what this shorter record can decide with what a calculation using the full history would decide. The result applies to the specified class of rates.",
     "references": [
       {
         "text": "D. Simmons, A Hausdorff measure version of the Jarník–Schmidt theorem in Diophantine approximation, arXiv:1509.03885.",
@@ -3119,6 +3150,7 @@
       "question": "What happens exactly at the dividing line?",
       "answer": "A size test for sets that avoid close approximations can leave a case undecided when two competing effects balance. The authors give an integral that resolves this boundary for a family of rules involving logarithms. At equality the measure is infinite across all the matrix sizes considered."
     },
+    "method": "The leading effects in a covering estimate can cancel. The authors keep the slower logarithmic factors and collect their effect in an integral. Its behavior settles the equality case where a comparison of powers alone cannot decide the outcome.",
     "references": [
       {
         "text": "D. Simmons, A Hausdorff measure version of the Jarník–Schmidt theorem in Diophantine approximation, arXiv:1509.03885, especially Theorem 1.4 and Example 1.6.",
@@ -3188,6 +3220,7 @@
       "question": "How large is the set that keeps missing fractions?",
       "answer": "Draw a small region around each allowed rational approximation. Points outside all but finitely many of those regions eventually avoid them. The paper connects a fine measure of this set to the total volume of the regions as they accumulate slowly. It also examines points that meet a prescribed accuracy exactly."
     },
+    "method": "Put an exclusion region around each rational candidate and track how quickly their combined volume grows. The authors compare this growth with the cost of covering points that eventually escape the regions. The way the volumes accumulate is part of the hypothesis.",
     "references": [
       {
         "text": "D. Simmons, A Hausdorff measure version of the Jarník–Schmidt theorem in Diophantine approximation, arXiv:1509.03885, especially Theorem 1.4.",
@@ -3257,6 +3290,7 @@
       "question": "What can very uneven accuracy requirements tell us?",
       "answer": "Suppose each denominator comes with its own permitted error for a fraction. Even if the errors jump up and down, the paper gives a sum that decides whether the set of exact matches has zero or infinite size on a chosen scale. The test applies when the total lengths of the original approximation intervals have a finite sum."
     },
+    "method": "Each denominator sets its own width for an interval around a fraction. The authors change the scale at which those intervals are measured and study a sum of contributions. This lets the test accommodate widths that fluctuate irregularly.",
     "references": [
       {
         "text": "D. Koukoulopoulos and J. Maynard, On the Duffin–Schaeffer conjecture, Ann. of Math. 192 (2020), 251–307.",
@@ -3324,6 +3358,7 @@
       "question": "Can we choose which kinds of fractions come close?",
       "answer": "Imagine keeping a list of approximation rules that must succeed repeatedly and another list that should fail. The paper studies when a number or a point can meet both requirements. It gives separate tests for the desired matches and shows that excluding unwanted ones has different costs on the line and in higher dimensions."
     },
+    "method": "Write down the targets a point should hit repeatedly and those it should eventually avoid. The authors test the positive requirements separately, then study what it costs to impose the exclusions at the same time. The geometry changes once more than one coordinate is available.",
     "references": [
       {
         "text": "V. Beresnevich and S. Velani, A mass transference principle and the Duffin–Schaeffer conjecture for Hausdorff measures, Ann. of Math. 164 (2006), 971–992.",
@@ -3387,6 +3422,7 @@
       "question": "What can yes-or-no questions about primes reveal?",
       "answer": "Pick a group of primes and give a fraction credit for factors from that group in its denominator. Repeat for every possible group. The paper bounds how large a set of numbers can still give identical approximation scores on every test. In some cases, giving primes partial credit reveals differences the yes-or-no tests miss."
     },
+    "method": "First give each prime either full credit or no credit when scoring a denominator. The authors ask how many real numbers can remain indistinguishable under every such choice, then compare with tests that give fractional credit.",
     "references": [
       {
         "text": "R. Gounder and S. Schmidt, Sharp dimension bounds for fibres of mixed approximation profiles. Zenodo (2026). doi:10.5281/zenodo.25807028.",
@@ -3454,6 +3490,7 @@
       "question": "Can very small weights distinguish real numbers?",
       "answer": "Give each prime a small weight and score fractions using the prime factors of their denominators. Even after comparing every such score, different numbers can agree. The paper calculates the largest possible fractal dimension of a group that stays tied. Even a restricted range of tiny weights can enforce the same upper bound."
     },
+    "method": "Use the same number in many approximation tests, varying the weight assigned to each prime. The authors group numbers by their entire list of scores and measure the largest possible group. Restricting the weights tests which distinctions survive very weak scoring.",
     "references": [
       {
         "text": "R. Gounder and S. Schmidt, Mixed exponents on the full prime weight cube and the largest extension of a profile. Zenodo (2026). doi:10.5281/zenodo.25807024.",
@@ -3521,6 +3558,7 @@
       "question": "What happens when a rule covers infinitely many primes?",
       "answer": "Scores for approximating a number by fractions may depend on how much each prime in the denominator counts. The authors ask how far scores known for simpler weighting rules can extend to more general ones. They give a formula for the largest extension consistent with the original information."
     },
+    "method": "Begin with scores for a restricted list of ways to weight primes. The authors use consistency between nearby choices to bound the possible scores for a wider list. They then ask how high an extension can be while preserving the original values.",
     "references": [
       {
         "text": "R. Gounder and S. Schmidt, Sparse prime sets determine almost every real number up to rational affine maps. Zenodo (2026). doi:10.5281/zenodo.25806881.",
@@ -3581,6 +3619,7 @@
       "question": "Can a counting rule fail even when there are always points to count?",
       "answer": "A grid point is called primitive when its coordinates share no common factor above one. The paper studies directions where predictions for their number break down, even though the regions being counted do not repeatedly become empty. It connects the size of the possible exceptions to how those directions sit near spheres."
     },
+    "method": "First check whether the region contains any grid points with no common factor in their coordinates. Then compare the actual count with the predicted count. Separating these tests exposes failures in the prediction even when the region stays occupied.",
     "references": [
       {
         "text": "R. Gounder and S. Schmidt, A variational principle for critical counts on prime-divisible grids. Zenodo (2026). doi:10.5281/zenodo.25807015.",
@@ -3639,6 +3678,7 @@
       "question": "When does a grid count go wrong in two different ways?",
       "answer": "A search region can be empty, or it can contain points in numbers that disagree with a prediction. This study asks which directions can show each behaviour on grids restricted by prime factors. Near the largest possible dimension, the authors reduce the question to a calculation with a finite list of coordinates and a sequence of scales."
     },
+    "method": "A direction can produce a sequence of empty regions or a sequence of badly estimated counts. The authors prescribe which failure should occur and track the responsible scales. For large exceptional sets, a short list of coordinates suffices for the calculation.",
     "references": [
       {
         "text": "R. Gounder and S. Schmidt, Exponential covers and the dimension of exact prescriptions on prime grids. Companion paper 35, 2026.",
@@ -3704,6 +3744,7 @@
       "question": "How much does uneven stretching reduce dimension?",
       "answer": "The paper studies matrices that allow exceptionally good whole-number approximations at every sufficiently large scale. To calculate how much smaller this family is than the full space, put the stretching speeds in descending order. Count how many it takes to reach a total of one, including any fraction of the last speed needed."
     },
+    "method": "The authors translate accuracy requirements into a grid that stretches at unequal speeds. They sort those speeds and accumulate the largest ones until their sum reaches one. The final speed contributes only the fraction needed to complete the total.",
     "references": [
       {
         "text": "G. Aggarwal and A. Ghosh, On the packing dimension of weighted singular matrices on fractals, arXiv:2412.11658.",
@@ -3808,6 +3849,7 @@
       "question": "What can a table of shared divisors tell us about the Riemann hypothesis?",
       "answer": "Build a matrix from whole numbers and the factors they share. The paper proposes a comparison between a score from this matrix and a benchmark computed from integrals. The comparison holding for all sufficiently large sizes would be equivalent to the Riemann hypothesis. Checking any finite list of sizes leaves that question open."
     },
+    "method": "For each allowed size, the authors build a table whose entries depend on common divisors and compare its largest eigenvalue with an independently defined benchmark. The proposed equivalence requires the comparison to hold from some size onward, however large the size becomes.",
     "references": [
       {
         "text": "C. Aistleitner, I. Berkes and K. Seip, GCD sums from Poisson integrals and systems of dilated functions. arXiv:1210.0741.",
@@ -3908,6 +3950,7 @@
       "question": "Does it matter how far a changing grid wanders?",
       "answer": "A stretched grid can spend the same amount of time in extreme shapes as another grid yet reach very different extremes. The paper prescribes how deep these excursions go over time. It then calculates the size of the family of grids that follow that pattern, with the remaining time distributed in a specified way."
     },
+    "method": "Two grids can spend an equal share of time away from ordinary shapes while reaching very different extremes. The authors prescribe a record of these depths, then constrain how the remaining time is spent. The resulting calculation measures how many starting grids can produce both records.",
     "references": [
       {
         "text": "T. Das, L. Fishman, D. Simmons and M. Urbański, A variational principle in the parametric geometry of numbers, Adv. Math. 437 (2024), 109435.",
@@ -3987,6 +4030,7 @@
       "question": "How could the zeros of a function affect a table of integers?",
       "answer": "The table measures how strongly pairs of numbers are linked by common divisors. The authors study the largest score possible when the numbers have no repeated prime factors. They connect the behaviour of that score at large sizes to the zeros of the Riemann zeta function. The resulting tests still require a proof across infinitely many sizes."
     },
+    "method": "The entries of the table depend on the greatest common divisor of each pair of integers. Varying a power in that formula changes which pairs count most. The authors compare the largest attainable score at increasing table sizes with predictions about the location of zeros.",
     "references": [
       {
         "text": "C. Aistleitner, I. Berkes and K. Seip, GCD sums from Poisson integrals and systems of dilated functions, J. Eur. Math. Soc. 17 (2015), 1517–1546. arXiv:1210.0741.",
@@ -4087,6 +4131,7 @@
       "question": "How close is a simple estimate of network connectivity?",
       "answer": "Choose a fixed number of binary strings and connect pairs that differ in one bit. A measure of information gives an upper limit on the strongest possible connectivity score. The authors calculate the first correction to that estimate for selections growing exponentially with string length. They also apply the comparison to tables of common divisors."
     },
+    "method": "Start with the estimate obtained from the number of strings selected. The authors look one order deeper to measure how much that estimate overshoots the best connectivity score. A related calculation treats integers by recording which primes divide them.",
     "references": [
       {
         "text": "C. Aistleitner, I. Berkes and K. Seip, GCD sums from Poisson integrals and systems of dilated functions. arXiv:1210.0741.",
@@ -4207,6 +4252,7 @@
       "question": "How many starting grids can spend so much time away?",
       "answer": "As a grid stretches in some directions and shrinks in others, it can spend a large fraction of its time in extreme shapes. This paper bounds the size of the family that does so. The estimate uses the fastest expansion and contraction rates and applies even when the starting grid is fixed in advance."
     },
+    "method": "The authors track how often a moving grid leaves every prescribed bounded region. They compare the number of possible histories with the fastest rates of expansion and contraction. This gives an upper bound on the size of the exceptional family.",
     "references": [
       {
         "text": "G. Aggarwal and A. Ghosh, On the packing dimension of weighted singular matrices on fractals, arXiv:2412.11658.",
@@ -4284,6 +4330,7 @@
       "question": "Does the same connectivity rule work for every repeated network?",
       "answer": "Start with a small network and build a larger one by repeating it in many coordinates. The paper asks how connected a selection of its vertices can be. Below a size threshold the authors calculate a correction to the usual estimate. At the threshold, networks with uneven numbers of neighbours lead to a different problem involving a bell curve."
     },
+    "method": "The same small graph is used in each coordinate of a larger network. The authors fix the allowed size of a selection and compare its best connectivity with an estimate based on information. Unequal vertex degrees matter particularly near the transition.",
     "references": [
       {
         "text": "R. Ahlswede and N. Cai, General edge-isoperimetric inequalities, Part I. Information-theoretical methods, European J. Combin. 18 (1997), 355–372. Author copy.",
@@ -4387,6 +4434,7 @@
       "question": "Can two paths with the same height record behave differently?",
       "answer": "A few height measurements can track how a grid changes shape. The paper gives a test for when these readings, even with bounded errors, determine the fractal dimension of paths of a given kind. When the test fails, identical height records can correspond to a continuous range of dimensions."
     },
+    "method": "The authors record only selected heights as a grid changes. They then ask whether different underlying paths consistent with those readings must give the same dimension. A failure of this test can leave a whole interval of possible answers.",
     "references": [
       {
         "text": "O. N. Solan, Parametric Geometry of Numbers with General Flow, arXiv:2106.01707v2.",
@@ -4449,6 +4497,7 @@
       "question": "Where do the extra sets go when a complete collection grows?",
       "answer": "Start with every team of a given size drawn from a fixed pool of people. Add more teams while keeping as many pairs as possible one swap apart. The paper shows that, for the ordered collections and sizes studied, most of the fully occupied groups of choices line up along just a few directions. That narrows the search for the best additions."
     },
+    "method": "Represent a team by its sorted members. Holding all but one position fixed gives a line of possible teams. The paper tracks which lines fill up after a complete block and uses their concentration to restrict where the remaining additions can go.",
     "references": [
       {
         "text": "R. Gounder and S. Schmidt, Optimal clique extensions in Johnson graphs, preprint v1.1.0, 30 December 2026.",
@@ -4515,6 +4564,7 @@
       "question": "Which new team would have the most neighbours?",
       "answer": "Two teams are neighbours if one substitution turns one into the other. In an ordered family, the authors show how to find the biggest gain from adding a missing team by checking a limited set of candidates along the boundary. They also identify conditions under which an entire line of choices ties for the best gain."
     },
+    "method": "For each missing team, count how many existing teams it could reach by changing one player. This is the exact gain from adding that team. The authors show how to locate the largest gain by examining the edge of an ordered list.",
     "references": [
       {
         "text": "R. Gounder and S. Schmidt, A subexponential algorithm for the Kleitman–West problem, preprint v1.1.0, 30 December 2026.",
@@ -4561,6 +4611,7 @@
       "question": "When does a shortcut for measuring paths give the exact answer?",
       "answer": "A proposed comparison estimates the fractal size of families of paths traced by changing grids. The authors find that it gives equality for every eligible family precisely when there are at most two distinct rates of stretching or shrinking. With more rates, even paths that frequently return to a bounded region can break the equality."
     },
+    "method": "Compare the dimension predicted by a general bound with the dimension of actual paths. The number of distinct expansion and contraction rates turns out to be decisive. The authors also examine paths that come back often, so a mismatch cannot simply be attributed to wandering away.",
     "references": [
       {
         "text": "O. N. Solan, Parametric Geometry of Numbers with General Flow, arXiv:2106.01707v2. See Conjecture 3.2 and Sections 2 and 4.",
@@ -4616,6 +4667,7 @@
       "question": "Can we find the best collection without checking every possibility?",
       "answer": "Consider teams of equal size, linked when one member can be swapped to get from one team to another. The paper bounds how complicated the boundary of an optimally connected, ordered collection can be. For a fixed team size and a large enough pool, this leads to an exact search that grows more slowly than an exponential in the pool size."
     },
+    "method": "The authors put team lists in a standard order and study how complicated the boundary of a winning list can be. A search can then enumerate possible boundaries and reconstruct the teams inside them. This still requires a large search when the pool grows.",
     "references": [
       {
         "text": "R. Gounder and S. Schmidt, Exact recursion at positive density in the Kleitman–West problem, preprint v1.1.0, 30 December 2026.",
@@ -4691,6 +4743,7 @@
       "question": "How many teams describe the boundary of a winning collection of four-person teams?",
       "answer": "Count a connection when two teams differ by one player. After arranging teams in a standard order, a bounded list of teams just inside and outside the collection describes any best arrangement. That gives a polynomial search, although the exponent could be very large."
     },
+    "method": "For four-person teams, the authors use a partial order in which an earlier choice in every position counts as smaller. They bound the number of largest included and smallest excluded teams. These two lists describe the boundary even when the collection is enormous.",
     "references": [
       {
         "text": "R. Gounder and S. Schmidt, Optimal clique extensions in Johnson graphs, preprint v1.1.0, 30 December 2026.",
@@ -4791,6 +4844,7 @@
       "question": "How many matrices follow the same pattern of approximations?",
       "answer": "As the allowed error changes, different integer approximations take the lead. The paper calculates two measures of the size of the set of matrices that follow one prescribed path within a bounded error. The key is to group nearly tied paths before measuring how quickly the choices narrow."
     },
+    "method": "A path records the scales at which independent integer approximations become available. Two neighboring levels that nearly coincide need special handling. The authors remove those small separations before adding up the rates used to calculate dimension.",
     "references": [
       {
         "text": "T. Das, L. Fishman, D. Simmons and M. Urbański, A variational principle in the parametric geometry of numbers. Adv. Math. 437 (2024), 109435. Numbering follows the arXiv text.",
@@ -4856,6 +4910,7 @@
       "question": "Can a short list describe every best collection of triples?",
       "answer": "Two triples are neighbors if they share two members. For collections arranged in a standard order, only a bounded number of boundary triples are needed to describe a winner, even as the pool grows. Different shapes can still tie for first place."
     },
+    "method": "Sort the three members of each team and compare triples one position at a time. A list closed under moving positions earlier can be described by its extreme triples. The paper bounds how many such triples are needed and separately studies ties between winners.",
     "references": [
       {
         "text": "R. Gounder and S. Schmidt, Optimal clique extensions in Johnson graphs, preprint v1.1.0, 30 December 2026.",
@@ -4939,6 +4994,7 @@
       "question": "Does the description of a winning collection grow with the player pool?",
       "answer": "Fix the team size and maximize the number of pairs that differ by one player. In a standard ordering, the number of boundary teams needed to specify a winner stays bounded. This makes a polynomial search possible in principle, though the bound is too large to promise a fast implementation."
     },
+    "method": "Hold team size fixed while the pool grows. The authors bound the number of teams needed to mark the edge of any ordered winner, then use the bound to limit the number of candidate descriptions. The polynomial guarantee concerns growth with pool size.",
     "references": [
       {
         "text": "R. Gounder and S. Schmidt, Optimal clique extensions in Johnson graphs, preprint v1.1.0, 30 December 2026.",
@@ -5019,6 +5075,7 @@
       "question": "How should you expand a complete league of teams?",
       "answer": "Start with every possible team from one pool and admit a few more teams to maximize one-player swaps. For teams of at least five, some sizes favor combining two expansion patterns. Plotted as a table of choices, the leading shape has both a long row and a long column."
     },
+    "method": "Take a pool that already supplies every possible team, then track the gain from adding teams with outside members. The authors arrange the options in a table and compare concentrating additions along one direction with filling both a row and a column.",
     "references": [
       {
         "text": "R. Gounder and S. Schmidt, Exact recursion at positive density in the Kleitman–West problem, preprint v1.1.0, 30 December 2026.",
@@ -5082,6 +5139,7 @@
       "question": "How many players must appear on every team in a winning collection?",
       "answer": "The goal is to maximize pairs of teams differing by one player. For fixed team size and a large enough pool, a winner can always have the largest possible shared core. A smaller core ties only at a precise list of collection sizes, one size per possible pair of team positions."
     },
+    "method": "A shared core leaves fewer free positions, so it limits how many teams can fit. The authors first calculate the largest feasible core, then look for collection sizes at which giving up some shared players preserves the best swap count.",
     "references": [
       {
         "text": "R. Ahlswede and G. O. H. Katona, Graphs with maximal number of adjacent pairs of edges, Acta Math. Acad. Sci. Hungar. 32 (1978), 97–120.",
@@ -5150,6 +5208,7 @@
       "question": "When can every team share a player without losing connections?",
       "answer": "Suppose the requested number of teams fits into a collection with one player in common. For fixed team size and a large enough pool, an arrangement maximizing one-player swaps can always share that player. Removing the shared player then gives a smaller problem with the same best score."
     },
+    "method": "If every team includes player A, remove A from every list. The remaining teams are one member smaller and every one-player swap is preserved. The hard step is proving that some winner can be put in this form throughout the allowed size range.",
     "references": [
       {
         "text": "R. Ahlswede and G. O. H. Katona, Graphs with maximal number of adjacent pairs of edges, Acta Math. Acad. Sci. Hungar. 32 (1978), 97–120.",
@@ -5223,6 +5282,7 @@
       "question": "How often do dictionary-style team lists miss the best score?",
       "answer": "Take a fixed number of teams from the start of an ordered list and count pairs differing by one player. Even allowing reversals in the ordering, some sizes defeat every such list. The paper calculates how fast the number of failures grows and separates failures inherited from smaller teams from new ones."
     },
+    "method": "For each requested collection size, compare the unrestricted optimum with the best list made by the specified orderings. The authors separate failures passed up from a smaller team problem from failures created at the current size. Both affect the leading count.",
     "references": [
       {
         "text": "R. Ahlswede and G. O. H. Katona, Graphs with maximal number of adjacent pairs of edges, Acta Math. Acad. Sci. Hungar. 32 (1978), 97–120.",
@@ -5301,6 +5361,7 @@
       "question": "How often does sorting triples fail to put the most neighbors together?",
       "answer": "Two triples count as neighbors when two members agree. The paper estimates the number of collection sizes where even the best of a family of dictionary-style orderings misses the optimum. For triples it gives the leading constant, and for larger teams it gives a lower bound."
     },
+    "method": "The triple problem can be divided into a complete part and a remainder. The authors follow the split to locate sizes where the ordering rule loses. For larger teams the argument still guarantees many failures, with less detail about the exact count.",
     "references": [
       {
         "text": "R. Ahlswede and G. O. H. Katona, Graphs with maximal number of adjacent pairs of edges, Acta Math. Acad. Sci. Hungar. 32 (1978), 97–120.",
@@ -5374,6 +5435,7 @@
       "question": "What can a rare downward jolt reveal about a distribution?",
       "answer": "Measure how far a distribution is from a bell curve, then repeat after occasionally shifting a value down. Once the effect of added variance is removed, the change carries information about the spacing of ranked values. For distributions bounded below, the limiting curve identifies the distribution up to a shift."
     },
+    "method": "Pair ranked values from the original distribution with the corresponding ranks of a bell curve. The authors repeat the pairing after rare downward shifts of different sizes. Removing the extra variance leaves a curve that records gaps between ranked values.",
     "references": [
       {
         "text": "A. Carter and D. Pollard. Tusnády’s inequality revisited. Ann. Statist. 32 (2004), 2731–2741.",
@@ -5444,6 +5506,7 @@
       "question": "When should teams include someone from a designated group?",
       "answer": "Start with every team containing at least one member of a small group. For sizes close to that total, every collection maximizing one-player swaps contains such a collection or sits inside one. The paper also bounds how many connections are lost when teams have to be replaced to achieve this fit."
     },
+    "method": "Pick a small group of players and take all teams that touch it. Around this reference size the authors estimate the price of moving a team to bring a candidate list closer to that pattern. Each necessary replacement gives evidence of a shortfall in connections.",
     "references": [
       {
         "text": "S. Das, W. Gan and B. Sudakov, The minimum number of disjoint pairs in set systems and related problems, Combinatorica 36 (2016), 623–660.",
@@ -5504,6 +5567,7 @@
       "question": "Where does a dictionary-style ordering lose connections even in a dense collection?",
       "answer": "Select teams to maximize the number of pairs differing by one player. For team sizes of four or more, the authors locate intervals where all the tested dictionary-style orderings lose. Within parts of each interval they calculate the exact number of missed connections as more teams are added."
     },
+    "method": "Start from all teams on a smaller pool. Index the extra teams by complete rows and the position in the next row. Comparing the unrestricted score with the ordered score at successive positions gives a formula for the size of the gap.",
     "references": [
       {
         "text": "R. Ahlswede and G. O. H. Katona, Graphs with maximal number of adjacent pairs of edges, Acta Math. Acad. Sci. Hungar. 32 (1978), 97–120.",
@@ -5594,6 +5658,7 @@
       "question": "Can a tiny dose of noise reveal the grid behind a bell-shaped distribution?",
       "answer": "Project observations from a multidimensional grid onto a line and average repeated draws. The paper compares the distance to a bell curve at two levels of added noise. A sum over grid points estimates the change across viewing directions, even when individual grid steps are hard to see."
     },
+    "method": "Project the same multidimensional grid in different directions. At each direction the authors add noise at two strengths and subtract the two costs of matching a bell curve. They express the change as a sum of positive contributions from the grid.",
     "references": [
       {
         "text": "R. Gounder and S. Schmidt, Polynomial rates and exact costs in the multivariate central limit theorem. Zenodo (2026). doi:10.5281/zenodo.25507583.",
@@ -5685,6 +5750,7 @@
       "question": "What does a winning collection look like when most possible teams are present?",
       "answer": "Count pairs that differ by one player. Well above half of all teams, and away from sizes that complete a whole pool, every optimum has a common structure. It takes all teams from one pool and fills the remainder by solving a smaller team problem."
     },
+    "method": "The authors locate the requested number of teams between two consecutive complete-pool sizes. In the interior of that interval, above the density threshold, they identify a complete block in every winner. The rest can be optimized by solving a problem with one fewer slot.",
     "references": [
       {
         "text": "R. Ahlswede and G. O. H. Katona, Graphs with maximal number of adjacent pairs of edges, Acta Math. Acad. Sci. Hungar. 32 (1978), 97–120.",
@@ -5738,6 +5804,7 @@
       "question": "Can the best possible collection of triples be built piece by piece?",
       "answer": "For a large enough pool, the paper gives a rule for choosing any requested number of triples to maximize pairs sharing two members. Each stage uses ordinary graph calculations and at least halves the number of triples still to choose. The rule produces an actual collection as well as a score."
     },
+    "method": "After removing a structured part of the list, the remaining task involves at most half as many triples. Repeating this reduction leads to ordinary graphs, where pairs of edges meeting at one point stand in for pairs of overlapping triples.",
     "references": [
       {
         "text": "R. Ahlswede and G. O. H. Katona, Graphs with maximal number of adjacent pairs of edges, Acta Math. Acad. Sci. Hungar. 32 (1978), 97–120.",
@@ -5811,6 +5878,7 @@
       "question": "Which repeating scales are possible in a pattern of number approximations?",
       "answer": "A repeating pattern can specify how good approximations get at several levels. With the uniform rates fixed at their standard values, the paper turns the remaining requirements into a finite set of linear tests. They say whether a scale works, where the possible scales begin and whether the endpoint is included."
     },
+    "method": "A repeating approximation pattern expands by a common factor. The authors hold the required rates fixed and turn the remaining restrictions on this factor into linear tests. The tests also settle whether the smallest possible factor is actually allowed.",
     "references": [
       {
         "text": "D. Roy. Spectrum of the exponents of best rational approximation. Math. Z. (2016).",
@@ -5879,6 +5947,7 @@
       "question": "How soon can an ordered list lose after a complete block of teams?",
       "answer": "Each team contains exactly half the available players. Near one particular block size, the paper calculates the best number of one-player swaps and compares it with the best dictionary-style list. For large teams the list loses in a short interval, and the formula tracks how the gap closes."
     },
+    "method": "At this team size, choosing a team also specifies an equally large group left out. The authors use earlier results to examine sizes close to one complete block. They count how many swaps the ordered list loses as additional teams enter, one at a time.",
     "references": [
       {
         "text": "R. Ahlswede and G. O. H. Katona, Graphs with maximal number of adjacent pairs of edges, Acta Math. Acad. Sci. Hungar. 32 (1978), 97–120.",
@@ -5940,6 +6009,7 @@
       "question": "Can sparse sets of prime numbers distinguish irrational numbers?",
       "answer": "The test rewards accurate fractions whose denominators contain chosen prime factors. For almost every number, every finite choice gives the same limiting score. Allowing very sparse infinite choices makes a threshold test powerful enough to identify most numbers up to rational scaling and shifting."
     },
+    "method": "A prime set determines which factors of a denominator earn extra credit. The authors compare the answers to one threshold question across many sparse choices of primes. The collection of answers can distinguish numbers even where every finite choice gives the same score.",
     "references": [
       {
         "text": "J. Bell, Vinogradov’s estimate for exponential sums over primes, 2016, Theorem 7. See also H. Davenport, Multiplicative Number Theory, third edition, Chapters 24–25.",
@@ -6015,6 +6085,7 @@
       "question": "How many neighbors can a very large collection of teams have on average?",
       "answer": "A neighbor differs by one player. For collections whose size grows exponentially, the paper proposes a formula for the best average count. It uses different calculations near the middle team size and below it, so the proposed correction depends on how large a share of the pool each team uses."
     },
+    "method": "The proposed calculation takes the size of the collection and asks which smaller effective team problem it resembles. Away from the middle, it uses repeated comparisons at different densities. At the middle, the remaining choice can be represented by one variable.",
     "references": [
       {
         "text": "Y. Filmus, An orthogonal basis for functions over a slice of the Boolean hypercube, arXiv:1406.0142.",
@@ -6097,6 +6168,7 @@
       "question": "If a team collection nearly reaches an upper bound, must it have a simple shape?",
       "answer": "Write each team as a row of yes or no answers about membership. At exponential collection sizes, getting sufficiently close to the bound on one-player swaps forces almost all rows to fit a pattern with some answers fixed. The paper quantifies how much small changes to that pattern cost."
     },
+    "method": "Replace each team by a binary row and look for columns where the entries are almost fixed. The authors connect the shortfall in average swaps with the fraction of rows that need replacing. They also calculate the leading cost of a small edit.",
     "references": [
       {
         "text": "D. Ellis, N. Keller and N. Lifshitz, On a biased edge isoperimetric inequality for the discrete cube. arXiv:1702.01675.",
@@ -6167,6 +6239,7 @@
       "question": "How few one-player swaps can lead out of a collection?",
       "answer": "A swap leaves the collection if the new team is missing from the list. The paper uses a measure of how rare membership is to bound the number of exits as team size grows. For sufficiently sparse collections this gives a sharp comparison with taking the first teams in dictionary order."
     },
+    "method": "For each team count the swaps that would produce a team outside the list. The authors compare this boundary with a quantity based on the logarithm of the collection’s share of all teams. The size of that logarithm determines when the comparison is sharp.",
     "references": [
       {
         "text": "D. Ellis, N. Keller and N. Lifshitz, On a biased edge isoperimetric inequality for the discrete cube. arXiv:1702.01675.",
@@ -6246,6 +6319,7 @@
       "question": "Can a single short vector overturn a prediction about dimension?",
       "answer": "Stretch a grid at different speeds in different directions and follow its shortest vector. For one choice of three speeds, the paper finds a dimension of one where a proposed formula gives seven quarters. That single case contradicts the general prediction for every starting grid."
     },
+    "method": "A proposed general rule assigns a dimension to a family of grid motions. The authors choose three specific rates and track what the shortest grid vector can do along one path. That restriction rules out the larger dimension predicted by the rule.",
     "references": [
       {
         "text": "T. Das, L. Fishman, D. Simmons and M. Urbański, A variational principle in the parametric geometry of numbers. Adv. Math. 437 (2024), 109435. Numbering follows the arXiv text.",
@@ -6304,6 +6378,7 @@
       "question": "When does taking the first teams in dictionary order work exactly?",
       "answer": "The aim is to maximize pairs of teams that differ by a single player. Up to an explicit size limit depending on the pool and team size, the first teams in dictionary order are optimal. Within that range the score can also be found by counting pairs of edges that meet in a simpler graph."
     },
+    "method": "Fix all but two positions in every team. Each remaining pair can be drawn as an edge, and two teams are neighbors when their edges share an endpoint. The paper proves when solving this smaller graph problem already gives the full optimum.",
     "references": [
       {
         "text": "R. Ahlswede and G. O. H. Katona, Graphs with maximal number of adjacent pairs of edges, Acta Math. Acad. Sci. Hungar. 32 (1978), 97–120.",
@@ -6364,6 +6439,7 @@
       "question": "How many teams do you need to sustain a given number of swaps?",
       "answer": "Count how many other teams each team can reach by replacing one player, then average the counts. The paper turns that average into a lower bound on the number of teams. Taking every team with a prescribed core reaches the bound at particular sizes."
     },
+    "method": "The authors work backward from the average number of swaps per team. They ask how small a collection could support that average, then identify when the resulting lower bound is attained. Collections with a shared core supply equality examples.",
     "references": [
       {
         "text": "R. Ahlswede and G. O. H. Katona, Graphs with maximal number of adjacent pairs of edges, Acta Math. Acad. Sci. Hungar. 32 (1978), 97–120.",
@@ -6432,6 +6508,7 @@
       "question": "Can one estimate cover both tiny and enormous collections of teams?",
       "answer": "A single formula estimates the most pairs that can differ by one player across all team sizes and collection sizes. Its relative error shrinks as the pool grows. In a broad range, simply taking the first teams in dictionary order gets close to that score."
     },
+    "method": "The estimate translates the requested number of teams into an effective pool size using the formula for counting combinations. The authors compare the resulting score with the true optimum over many regimes. Uniform control of relative error is what makes a single formula useful.",
     "references": [
       {
         "text": "R. Ahlswede and G. O. H. Katona, Graphs with maximal number of adjacent pairs of edges, Acta Math. Acad. Sci. Hungar. 32 (1978), 97–120.",
@@ -6495,6 +6572,7 @@
       "question": "When do round neighborhoods stop being the most strongly connected shape?",
       "answer": "A point is a string of bits, and a single flip joins two points. The authors locate a transition near the middle of the cube where a ball can lose to shapes built from separate blocks of bits. The threshold concerns a particular class of competitors and a score based on repeated walks."
     },
+    "method": "A ball treats all positions alike. The competing selections divide positions into blocks and admit strings according to the number of ones inside each block. Comparing the growth of walks in these shapes locates a change of winner near the middle layer.",
     "references": [
       {
         "text": "A. Avni and A. Samorodnitsky, Eigenvalues and eigenfunctions of a Hamming ball. arXiv:2411.14597.",
@@ -6586,6 +6664,7 @@
       "question": "What shape makes it easiest to keep walking by flipping one bit at a time?",
       "answer": "Keep a fixed number of binary strings and allow only steps between them. For the size of a small ball, the best score for sustained walks comes uniquely from taking all strings within a given number of flips of a center. The score also reveals how far a near winner can be from a ball."
     },
+    "method": "Start with all strings within a small number of flips of a center. The study compares the largest adjacency eigenvalue of this ball with that of any collection no larger. The difference in scores also constrains how many strings need changing to recover a ball.",
     "references": [
       {
         "text": "A. Avni and A. Samorodnitsky, Eigenvalues and eigenfunctions of a Hamming ball. arXiv:2411.14597.",
@@ -6648,6 +6727,7 @@
       "question": "Does a ball still win when its radius grows with the number of bits?",
       "answer": "Connect strings that differ in one bit and score a collection by the growth of walks inside it. In large dimensions, for radii a fixed fraction away from zero and halfway, balls uniquely win at their size. A small drop in score limits how different the collection can look."
     },
+    "method": "The radius grows alongside the number of bits, but stays proportionally away from the endpoints under study. The authors track both the set of strings and the weights that maximize its score. Near equality restricts each of these separately.",
     "references": [
       {
         "text": "A. Avni and A. Samorodnitsky, Eigenvalues and eigenfunctions of a Hamming ball. arXiv:2411.14597.",
@@ -6724,6 +6804,7 @@
       "question": "Can we prescribe all the scales where a grid misses its target?",
       "answer": "The grids have spacing rules set by prime factors. Two natural restrictions describe how gaps must spread and how the set of gaps can be built from open sets. The paper shows that these checks can still admit impossible patterns and gives sharper tests for a class built from prime pairs."
     },
+    "method": "Specify which parameters should give empty regions along some sequence of scales. The authors check two general consistency rules, then examine requirements acting on separate pairs of primes. The extra restrictions found in this setting explain why the first checks alone fall short.",
     "references": [
       {
         "text": "R. Gounder and S. Schmidt, Counting rational approximations on prime-divisible grids. Zenodo (2026). doi:10.5281/zenodo.25806865.",
@@ -6782,6 +6863,7 @@
       "question": "How many directions have nearly identical approximation histories?",
       "answer": "Follow how closely integer points can approximate a direction as the scale grows. The authors compute two measures of the size of the set of directions that stay within a prescribed tolerance of one example. Sampling the history on grids that double in scale supplies the information for the calculation."
     },
+    "method": "Follow a reference direction at scales that double successively. The authors use the readings at the ends of each interval to estimate how much freedom another direction has to follow it. The permitted discrepancy can grow, provided it stays within the stated conditions.",
     "references": [
       {
         "text": "T. Das, L. Fishman, D. Simmons and M. Urbański. A variational principle in the parametric geometry of numbers. Numbering follows the arXiv version, Section 4.",
@@ -6845,6 +6927,7 @@
       "question": "How much can directions differ while sharing the same long-run pattern?",
       "answer": "The paper compares paths describing how well directions can be approximated at increasing scales. When deviations grow more slowly than the scale, the size of a matching set can be calculated from overlaps between intervals. One construction reaches the best values for both measures of dimension."
     },
+    "method": "The authors reduce a calculation over entire approximation paths to one involving overlaps between pairs of height intervals. They then construct a sequence of replacements that reaches both target dimensions. The two measures can therefore be studied with the same construction.",
     "references": [
       {
         "text": "T. Das, L. Fishman, D. Simmons and M. Urbański. A variational principle in the parametric geometry of numbers. Numbering follows the arXiv version, Section 4.",
@@ -6908,6 +6991,7 @@
       "question": "Can a finite diagram describe the long-term behavior of approximations?",
       "answer": "Two questions matter here. Which patterns return, and how often are they seen? The paper uses networks of allowed transitions to describe both for directions with no rational relation between coordinates. Explicit error bounds connect the finite diagrams to the limiting behavior."
     },
+    "method": "Each node in a finite graph represents an approximate piece of behavior. Edges record which pieces can follow one another. The authors control the errors in moving between this description and the original paths, keeping both recurrence and frequency information.",
     "references": [
       {
         "text": "D. Roy. On Schmidt and Summerer parametric geometry of numbers. Ann. of Math. 182 (2015), 739–786.",
@@ -6974,6 +7058,7 @@
       "question": "How many accurate fractions survive restrictions on the denominator?",
       "answer": "Require the bottom number of each fraction to contain specified powers of primes. In a stated range, every irrational number still has the expected count of approximations at infinitely many scales. The authors also describe how the count can fall short when the scale changes."
     },
+    "method": "Prescribe the prime powers a denominator must contain and count the reduced fractions that meet the accuracy target. The paper distinguishes achieving the expected count along some sequence from maintaining it uniformly. A function of the prime weights records the largest possible loss.",
     "references": [
       {
         "text": "Y. Bugeaud, A. Haynes and S. Velani. Metric considerations concerning the mixed Littlewood conjecture. Int. J. Number Theory 7 (2011), 593–609.",
@@ -7044,6 +7129,7 @@
       "question": "How large is the set of numbers with prescribed approximation rates at every prime?",
       "answer": "Reward fractions differently according to the prime factors in their denominators. For a fixed ordinary approximation rate, the strongest extra requirement at any prime sets one measure of the size of the resulting set. A second measure, packing dimension, stays at its full value."
     },
+    "method": "First fix the ordinary approximation rate. Then specify how much extra accuracy credit is available at each individual prime. The authors compare two ways to measure the size of the set that satisfies every requirement. One depends on the largest bonus and the other stays constant.",
     "references": [
       {
         "text": "Y. Bugeaud, A. Haynes and S. Velani. Metric considerations concerning the mixed Littlewood conjecture. Int. J. Number Theory 7 (2011), 593–609. See especially §4.2.",
@@ -7102,6 +7188,7 @@
       "question": "Which gene catalog stays more consistent through updates?",
       "answer": "The authors kept the RNA measurements fixed and followed two ways of defining genes across 25 catalog releases. The stability ranking could change with the comparisons allowed into the starting set and which ones stayed measurable. A fair comparison needs to report both decisions."
     },
+    "method": "The authors replayed 598 comparisons on the same sequencing coverage while changing the release of the gene catalog. They tracked which gene pairs could enter at the beginning and which remained measurable later. Changing the starting population can change the eventual winner.",
     "references": [
       {
         "text": "Wu, P. Y., Phan, J. H. & Wang, M. D. Assessing the impact of human genome annotation choice on RNAseq expression estimates. BMC Bioinformatics 14 Suppl 11, S8 (2013).",
@@ -7275,6 +7362,7 @@
       "question": "Can two extreme settings hide a reversal in the middle?",
       "answer": "RNA can come from either strand of DNA. Counting only the expected strand or pooling both missed thousands of gene pairs that changed order after a catalog update at intermediate weights. Far fewer reversals were guaranteed when each sample could have its own weight."
     },
+    "method": "For each sample, the authors varied how much signal from the opposite DNA strand counted toward expression. They first required all samples to use the same weight, then let samples vary separately. Allowing extra freedom exposed reversals that relied on the shared setting.",
     "references": [
       {
         "text": "Borodina, T., Adjaye, J. & Sultan, M. A strand-specific library preparation protocol for RNA sequencing. Methods Enzymol 500, 79–98 (2011).",
@@ -7438,6 +7526,7 @@
       "question": "Will sequencing more RNA change which gene seems easier to detect?",
       "answer": "Two genes can swap their detection order as more molecules are sampled from each cell. The authors repeated the comparison across cell atlases and varied the number of cells sampled per donor. Similar totals of reversals concealed differences in which gene pairs actually switched."
     },
+    "method": "The team compared gene detection after sampling different numbers of molecules per cell. They then compared the identities of the switching pairs across studies and repeated the sampling with different numbers of cells per donor. Both levels of sampling affected the interpretation.",
     "references": [
       {
         "text": "Hicks, S. C. et al. Missing data and technical variability in single-cell RNA-sequencing experiments. Biostatistics 19, 562–578 (2018).",
@@ -7606,6 +7695,7 @@
       "question": "Should changing the units of a reference alter a laboratory correction?",
       "answer": "The authors shifted reference readings by the same amount on a log scale, preserving the ratios between features. A correction for differences between batches changed in all 3,868 comparisons. Subtracting each reference profile’s average first removed this dependence, although the benefit for agreement varied by test."
     },
+    "method": "The authors added one unit on a log scale to one batch of references. This leaves relative differences unchanged, so any movement in the correction exposes dependence on the baseline. Centering each profile first removed that movement in the tested rule.",
     "references": [
       {
         "text": "Walker, W. L. et al. Empirical Bayes accomodation of batch-effects in microarray data using identical replicate reference samples: application to RNA expression profiling of blood from Duchenne muscular dystrophy patients. BMC Genomics 9, 494 (2008).",
@@ -7784,6 +7874,7 @@
       "question": "How many genes are behind millions of changes in rank?",
       "answer": "An update to one gene can change its order relative to many others. Across 598 comparisons, every reversed pair touched at least one of just 231 genes, the smallest possible set. That list covered about four fifths of reversals in a separate set of tissue comparisons."
     },
+    "method": "Draw a line between two genes whenever an update reverses their ranking. The team found 231 genes touching every line. They also found 231 lines with no endpoints in common, which proves that choosing fewer genes cannot cover them all.",
     "references": [
       {
         "text": "Geman, D. et al. Classifying gene expression profiles from pairwise mRNA comparisons. Stat Appl Genet Mol Biol 3, Article19 (2004).",
@@ -7994,6 +8085,7 @@
       "question": "Can identical forecasts get different scores depending on who is tested together?",
       "answer": "A forecast may exclude a person’s own result while using the result of the person paired with them for evaluation. Rearranging the same forecasts exposed how this can raise their joint score. To estimate performance for two new people, the pairing used during testing matters."
     },
+    "method": "The team rearranged forecasts that had already been computed. This held individual predictions fixed while changing whether one person’s result could have informed the other person’s forecast. They then rescored the pair to isolate the effect of this dependence.",
     "references": [
       {
         "text": "Park, Y. & Marcotte, E. M. Flaws in evaluation schemes for pair-input computational predictions. Nat Methods 9, 1134–1136 (2012).",
@@ -8172,6 +8264,7 @@
       "question": "Does sharing a laboratory reference make two results look more reproducible?",
       "answer": "Two measurements can share some of the same error when both use one reference. In data from ten RNA sequencing sites, changing which readings were shared and how samples were assigned changed apparent agreement. Interpreting replication requires knowing how those references were used."
     },
+    "method": "The team compared sharing two reference measurements with splitting four between analyses. They repeated that comparison under two assignments of material to laboratory sites. The sign of the change in agreement depended on the assignment.",
     "references": [
       {
         "text": "Bretz, F., Landgrebe, J. & Brunner, E. Design and analysis of two-color microarray experiments using linear models. Methods Inf Med 44, 423–430 (2005).",
@@ -8330,6 +8423,7 @@
       "question": "Can we check a gene catalog update without repeating the entire analysis?",
       "answer": "The researchers used short stretches of RNA coverage to rule out changes that could never reverse a ranking. Checking just 516 of 246,135 changed gene measurements exactly recovered all 13,222 reversals in the test. The time saved depends on how often the initial index can be reused."
     },
+    "method": "Short intervals of coverage gave upper and lower bounds on each change. The authors calculated exact values only when the bounds left the order uncertain, then checked every flagged pair against a complete calculation. Building and reusing the interval index is part of the cost.",
     "references": [
       {
         "text": "Roberts, A., Schaeffer, L. & Pachter, L. Updating RNA-Seq analyses after re-annotation. Bioinformatics 29, 1631–1637 (2013).",
@@ -8522,6 +8616,7 @@
       "question": "Can a small pilot warn which DNA measurements will go missing later?",
       "answer": "The authors ranked measurement sites using three cell-line samples and tested the ranking in skin data. It flagged sites prone to missing values, even among sites previously reported every time. Which sites remained in the analysis mattered, and complete coverage alone says little about accuracy."
     },
+    "method": "A detection statistic from three pilot arrays provided a ranking before the larger datasets were examined. The authors tested whether sites high on the list were more likely to have gaps. They repeated the test among sites with no earlier gaps to see what the pilot added.",
     "references": [
       {
         "text": "Zhou W, Laird PW, Shen H. Comprehensive characterization, annotation and innovative use of Infinium DNA methylation BeadChip probes. Nucleic Acids Res 45, e22 (2017). 10.1093/nar/gkw967.",
@@ -8689,6 +8784,7 @@
       "question": "Can the way DNA is packaged flag regions that change with age?",
       "answer": "The authors ranked stretches of DNA by marks on the proteins around them, then compared age-related changes in DNA methylation. The contrast seen in forearm samples was less clear at other sites. Which stretches the measurement platform covered also shaped the result."
     },
+    "method": "The team divided genomic regions into groups using marks on proteins that package DNA. They compared the top and bottom fifths and tracked how the difference changed per decade. They also checked whether sample placement on the measurement array could account for apparent age effects.",
     "references": [
       {
         "text": "Grönniger E, Weber B, Heil O, Peters N, Stäb F, Wenck H et al. Aging and chronic sun exposure cause distinct epigenetic changes in human skin. PLoS Genet 6, e1000971 (2010). 10.1371/journal.pgen.1000971.",
@@ -8968,6 +9064,7 @@
       "question": "Does averaging larger stretches of DNA make changes easier to predict?",
       "answer": "The authors compared changes associated with age and inflammation in mouse skin. Enlarging the regions also changed the quantity being predicted. For inflammation at three later ages, a model using only the control variables had lower prediction error than models adding DNA sequence or packaging marks."
     },
+    "method": "Averaging across wider regions changes both the measurements fed into a prediction and the outcome being predicted. The authors compared models built from sequence, protein marks and baseline variables across region sizes. They evaluated the age and inflammation comparisons separately.",
     "references": [
       {
         "text": "Zhou W, Dinh HQ, Ramjan Z, Weisenberger DJ, Nicolet CM, Shen H et al. DNA methylation loss in late-replicating domains is linked to mitotic cell division. Nat Genet 50, 591–602 (2018). 10.1038/s41588-018-0073-4.",
@@ -9253,6 +9350,7 @@
       "question": "How often does an extra reading frame share an RNA message with a gene?",
       "answer": "Most messages carrying an upstream reading frame can also carry the main gene, even if few messages for that gene contain the extra frame. The authors checked message boundaries in yeast using two studies. Only 35 pairs met both selected sharing and inclusion criteria in both assays."
     },
+    "method": "The authors reconstructed coverage measurements for 1,191 upstream and host pairs in yeast. They checked whether each message continued into the main gene and separately asked what fraction of the gene’s messages included the upstream sequence. They then repeated the comparison across assays.",
     "references": [
       {
         "text": "Vicent Pelechano, Wu Wei, Lars M. Steinmetz (2013). Extensive transcriptional heterogeneity revealed by isoform profiling. Nature · 10.1038/nature12121",
@@ -9671,6 +9769,7 @@
       "question": "Is a model learning how proteins are made or how its score was calculated?",
       "answer": "Two RNA messages can encode the same protein while having different lengths. Rebuilding four scores showed how including length in the target and putting related messages in training can shape apparent prediction accuracy. Even counting messages attached to many ribosomes leaves actual protein output uncertain."
     },
+    "method": "The team reconstructed four ways of scoring how RNA messages are distributed across ribosome fractions. They compared alternative scores and changed whether related messages were represented in training. Each change tests a different source of apparent predictive accuracy.",
     "references": [
       {
         "text": "Vicent Pelechano, Wu Wei, Lars M. Steinmetz (2013). Extensive transcriptional heterogeneity revealed by isoform profiling. Nature · 10.1038/nature12121",
@@ -10070,6 +10169,7 @@
       "question": "Do several start sites really interact on the same RNA message?",
       "answer": "An apparent interaction can also emerge when results from different messages are averaged. The paper gives a mathematical test for when two models give identical predictions and checks how closely simpler models fit reported values. Those differences measure model fit under stated assumptions, leaving biological variability open."
     },
+    "method": "The authors compare two explanations for the same output. In one, a ribosome encounters start sites in order. In the other, the measurement averages simpler responses across messages. A matrix calculation checks when these explanations make exactly the same predictions.",
     "references": [
       {
         "text": "Christina Akirtava, Gemma E May, C Joel McManus (2025). Deciphering the landscape of cis-acting sequences in natural yeast transcript leaders. Nucleic Acids Research · 10.1093/nar/gkaf165",
@@ -10532,6 +10632,7 @@
       "question": "Does it matter whether an RNA message contains a potential new start site?",
       "answer": "In yeast, the authors compared genetic changes that could create a start signal with similar changes that could not. Which variant appeared was associated with how often messages included the site. Closer matching weakened some comparisons, leaving the reason for the association uncertain."
     },
+    "method": "The comparison pairs a change that can create a start signal with the same target change in a sequence where that signal cannot form. The authors then test how often the affected site appears in the RNA messages. Stricter matching reduces the number of usable cases.",
     "references": [
       {
         "text": "Yue Yun, T.M. Ayodele Adesanya, Robi D. Mitra (2012). A systematic study of gene expression variation at single-nucleotide resolution reveals widespread regulatory roles for uAUGs. Genome Research. 10.1101/gr.117366.110",
@@ -10878,6 +10979,7 @@
       "question": "Can reusing one RNA measurement create a correlation?",
       "answer": "The same extra reads can drive one score down and another up. By changing which libraries supplied each part of the calculation, the authors found that reuse consistently pushed the correlation downward. The region measured and the coverage cutoff determined whether the sign actually changed."
     },
+    "method": "The authors vary which RNA library contributes to each side of a correlation. Sharing a library lets a single counting fluctuation enter both calculations in opposite directions. Repeating the analysis across windows and coverage cutoffs shows when that influence is enough to reverse the sign.",
     "references": [
       {
         "text": "Vicent Pelechano, Wu Wei, Lars M. Steinmetz (2013). Extensive transcriptional heterogeneity revealed by isoform profiling. Nature · 10.1038/nature12121",
@@ -11262,6 +11364,7 @@
       "question": "Do two genes involved in making sterols respond alike when cells resume growth?",
       "answer": "The ratio of LBR to TM7SF2 RNA rose when nutrients or serum were restored in the tested cells. Simvastatin produced a different response, and markers of cell division alone did not predict the direction. RNA levels leave the actual contribution of each enzyme uncertain."
     },
+    "method": "For each condition, the team compared the amount of LBR RNA with TM7SF2 RNA and examined each amount separately. A rising ratio can result from a falling denominator. Checking growth markers alongside the ratio tested whether starting to divide explained the pattern.",
     "references": [
       {
         "text": "Horton JD, Goldstein JL, Brown MS. SREBPs: activators of the complete program of cholesterol and fatty acid synthesis in the liver. J Clin Invest 109, 1125–1131 (2002). DOI 10.1172/jci15593.",
@@ -11661,6 +11764,7 @@
       "question": "How often does the original sequence disagree with a reconstructed RNA message?",
       "answer": "In a mouse brain atlas, the authors checked whether individual reads supported keeping or skipping short segments called exons. They found disagreements in both directions for short exons and none among 15,674 resolved calls for longer ones. The comparison covers selected reads and cannot estimate overall tissue frequencies."
     },
+    "method": "The authors returned to the original long reads and scored whether their sequence supported keeping or skipping each segment. They also allowed every unresolved read to favor the atlas call. This tests whether ambiguity alone could explain the observed gap.",
     "references": [
       {
         "text": "Irimia M, Weatheritt RJ, Ellis JD et al. A highly conserved program of neuronal microexons is misregulated in autistic brains. Cell 159, 1511-23 (2014). DOI 10.1016/j.cell.2014.11.035.",
@@ -12073,6 +12177,7 @@
       "question": "Does the error in a bell-curve approximation settle at a predictable rate?",
       "answer": "Project points from a two-dimensional grid onto a line and average repeated draws. Depending on how heavily long moves are penalized, the scaled cost of matching that average to a bell curve can keep changing. At most one choice of penalty power can give a finite limit at this scale."
     },
+    "method": "The authors vary the penalty for moving observations a long distance while keeping the projected distribution fixed. They then multiply the matching error by sample size and ask which penalties give a stable limit. Convergence of the unscaled error alone cannot answer that question.",
     "references": [
       {
         "text": "S. G. Bobkov. Central limit theorem and Diophantine approximations. arXiv:1706.09643.",
@@ -12203,6 +12308,7 @@
       "question": "How can we tell how fast a sum approaches a bell curve?",
       "answer": "The authors measure the cost of moving probability from a sum to a matching bell curve. Their tests combine ordinary summaries of the distribution, the frequency of extreme values and traces of regular spacing. At a critical rate they also calculate how the cost can vary along different sequences of sample sizes."
     },
+    "method": "The authors separate three features of the original observations. Low-order moments describe overall shape, tails account for extreme values, and frequency patterns reveal regular spacing. Testing all three lets them characterize the rates at which the matching cost can decay.",
     "references": [
       {
         "text": "L. Ambrosio, N. Gigli and G. Savaré. Gradient Flows in Metric Spaces and in the Space of Probability Measures. Birkhäuser, Theorem 8.3.1. Book text.",
@@ -12312,8 +12418,9 @@
     "abstractSource": "https://raw.githubusercontent.com/Kohze/golden-ratio-transport-threshold/v1.1.1/Golden-Threshold.tex",
     "plainLanguage": {
       "question": "How accurately can we pin down a constant in a bell-curve calculation?",
-      "answer": "The authors evaluate a particular formula from a companion paper and obtain a value starting with 0.1249318665. They rule out fractions with denominators up to an enormous bound. That still leaves open whether the number can be written as a fraction."
+      "answer": "A constant used to measure approximation error begins with 0.1249318665, close to one eighth. The authors ask whether a fraction could give its exact value. Even an extremely precise decimal leaves that question open."
     },
+    "method": "The authors evaluated the expression as a series and excluded every fraction with a denominator up to 10⁵¹. A companion calculation using an integral extended the exclusion to 10¹⁰⁰, a one followed by a hundred zeros. A proof of irrationality would have to cover every possible denominator.",
     "references": [
       {
         "text": "Polynomial rates and exact costs in the multivariate central limit theorem. Earlier research manuscript, 20 December 2026, Section 19.",
@@ -12363,6 +12470,7 @@
       "question": "Can a long-run average be mistaken for a limiting value?",
       "answer": "A formula involving the golden ratio averages an approximation error across logarithmic scales. The authors check the optimization directly and find that this average is too small to serve as the proposed limiting constant. A separate threshold from the same calculation survives the check."
     },
+    "method": "The authors first check the minimum of the proposed cost formula. They then derive the matching calculation directly on the line. Comparing the two calculations separates the threshold that survives both checks from a smaller value that describes an average.",
     "references": [
       {
         "text": "Polynomial rates and exact costs in the multivariate central limit theorem. Earlier research manuscript, 20 December 2026, Section 19.",
@@ -12413,6 +12521,7 @@
       "question": "How much does the viewing angle change the error in a bell-curve approximation?",
       "answer": "Look at a grid from different directions and add repeated observations. The formula separates a smooth correction from ripples caused by the spacing of possible values. Its error bound applies across directions, including ones where several ripples matter at once."
     },
+    "method": "The analysis keeps two contributions to the approximation error together. One varies smoothly with the overall shape of the distribution. The other records periodic structure from the grid. Combining them before measuring the error accounts for directions where several periodic effects compete.",
     "references": [
       {
         "text": "D. Dolgopyat and K. Fernando. An error term in the central limit theorem for sums of discrete random variables. See Theorem 2 and (3.1).",
@@ -12489,6 +12598,7 @@
       "question": "Which slopes make the error from a grid easiest to cancel?",
       "answer": "Project a grid onto a line and compare the resulting sums with a bell curve. The authors rank slopes by two measures of error. The lowest cancellation threshold occurs precisely for slopes whose continued fraction eventually consists entirely of ones, like the golden ratio."
     },
+    "method": "The authors vary the slope of a projection and calculate two weighted sums. One captures the largest spacing effect and the other the cost of canceling it. They order the values of each sum and identify the first place where distinct values cluster.",
     "references": [
       {
         "text": "Polynomial rates and exact costs in the multivariate central limit theorem. Earlier research manuscript, 20 December 2026, Section 19 and equations (61)–(65).",
@@ -12563,6 +12673,7 @@
       "question": "Can we predict the accuracy of a bell curve when each observation has a different distribution?",
       "answer": "The paper gives a test for sums of independent observations that can differ from one another. It checks how much weight lies far from the center and how regular spacing persists across the observations. The same approach covers bell curves with additional smooth corrections."
     },
+    "method": "Each row in the calculation represents a new sum of independent observations. The authors compare the average effect of extreme observations with the strength of recurring frequency patterns across rows. The approach allows the individual observations to follow different distributions.",
     "references": [
       {
         "text": "T. Bonis. Improved rates of convergence for the multivariate central limit theorem in Wasserstein distance. Version 4, Corollary 1, equation (5) and the discussion immediately following it.",
@@ -12649,6 +12760,7 @@
       "question": "Can every one-dimensional view look accurate while a whole distribution still differs from a bell curve?",
       "answer": "A projection shows only one direction at a time. For sums drawn from finitely many possible vectors, the authors propose a bound on the full error using the worst projected error. Its extra factor grows very slowly with sample size."
     },
+    "method": "The proposed comparison first finds the direction in which a one-dimensional match is most expensive. It then asks how much more a single match in the full space can cost. The extra factor counts how many times a logarithm must be applied to reduce the sample size to a small value.",
     "references": [
       {
         "text": "R. Gounder and S. Schmidt. Rates and exact transport costs for independent arrays. Research manuscript, 21 December 2026, Sections 20–22.",
@@ -12720,6 +12832,7 @@
       "question": "Does a gap between projected and full errors require a specially designed example?",
       "answer": "Matching two clouds of points in each direction separately allows a different match each time. A single match in all directions can cost more. The paper finds that the full predicted gap occurs for almost every parameter in the families studied."
     },
+    "method": "The authors move from a specially chosen example to families whose parameters vary continuously. They measure how often the full gap between projected and joint matching costs occurs. This distinguishes behavior requiring a carefully chosen example from behavior typical of the family.",
     "references": [
       {
         "text": "R. Gounder and S. Schmidt. Projection loss in the finite-support central limit theorem. Research manuscript, 21 December 2026. Sections 2–10.",
@@ -12791,6 +12904,7 @@
       "question": "Can knowing every movement in one optimal match predict the cost of another?",
       "answer": "Consider matching a sum to a bell curve while charging the square of each move. Even knowing the full limiting distribution of those moves can leave a range of costs when the penalty changes. The authors show how this can happen using just five possible points in a plane."
     },
+    "method": "Start with a fixed distribution supported on five points. The authors compare sequences of sample sizes whose optimal squared-cost movements have the same limiting behavior. Repricing the movements under other penalties exposes differences the first description leaves unresolved.",
     "references": [
       {
         "text": "R. Gounder and S. Schmidt. Projection loss in the finite-support central limit theorem. Research manuscript, 21 December 2026, Section 5.",
@@ -12847,6 +12961,7 @@
       "question": "Can one formula capture both the shape and the spacing of a sum?",
       "answer": "A bell curve smooths over gaps between possible values. The authors propose a way to estimate the matching cost that combines summaries of the overall shape with a periodic function encoding those gaps. It covers several ways of penalizing large moves."
     },
+    "method": "The proposed calculation encodes the smooth part of the distribution in numerical summaries and the fine spacing in a repeating function. Both enter a single estimate of transport cost. The authors also consider what remains when the smooth part of the normal approximation has already been adjusted.",
     "references": [
       {
         "text": "R. Gounder and S. Schmidt. Projection loss in the finite-support central limit theorem. Research manuscript, 21 December 2026. Theorem A and Sections 3–7.",
@@ -12903,6 +13018,7 @@
       "question": "What sets the matching cost when a frequency-based error looks too small?",
       "answer": "A frequency comparison can understate how much probability needs to move to reach a bell curve. For sequences where the gap keeps growing, the authors use the directions of prominent frequency peaks to calculate the leading costs across a range of movement penalties."
     },
+    "method": "The authors focus on sample sizes for which a frequency comparison is unusually small relative to the transport distance. They order the directions of the strongest frequency peaks and use that information to calculate leading costs for several movement penalties.",
     "references": [
       {
         "text": "R. Gounder and S. Schmidt. Projection loss in the finite-support central limit theorem. Research manuscript, 21 December 2026. Sections 2–10 give the lift, counting, density comparison and amplification criterion.",
@@ -12999,6 +13115,7 @@
       "question": "Do fluctuations in bell-curve error have a stable statistical pattern?",
       "answer": "As more observations are added, the spacing between possible sums changes. The authors track the matching cost on a clock that advances whenever the sample size grows by a fixed factor. For almost every observation in the family studied, the fluctuations approach a pattern whose statistics are stable over time."
     },
+    "method": "Instead of examining every additional observation at equal time intervals, the study spaces observations evenly in the logarithm of sample size. It rescales the errors to keep the fine spacing visible, then studies the statistics of the entire sequence of costs.",
     "references": [
       {
         "text": "R. Gounder and S. Schmidt. An exact two-scale formula for finite-support transport costs. Research manuscript, 21 December 2026. Sections 1–5, 8, 12–16 and 19.",
@@ -13090,6 +13207,7 @@
       "question": "When does the error in a bell-curve approximation nearly repeat?",
       "answer": "After larger smooth effects are removed, the cost of moving a sum to a bell curve can fluctuate with sample size. The paper connects near repetition on a logarithmic scale to an arithmetic property of the gaps between possible values. Exact repetition of the approximating pattern has much stricter requirements."
     },
+    "method": "The authors take differences between possible values and study the arithmetic relationships among them. Those relationships determine whether a repeating pattern can approximate the remaining error after smooth contributions have been removed. Requiring a single period narrows the possibilities further.",
     "references": [
       {
         "text": "D. Dolgopyat and K. Fernando. An error term in the Central Limit Theorem for sums of discrete random variables. See Theorem 2 for the distributional setting.",
@@ -13211,6 +13329,7 @@
       "question": "How many points can reproduce a list of statistical summaries?",
       "answer": "Choose points from a set that comes arbitrarily close to every location. For the interior cases studied, allowing the whole arrangement to shift reduces the required count by one point per dimension. Allowing a common change of scale saves one more."
     },
+    "method": "Begin with a list of target averages, including averages of powers of the coordinates. The authors count how many weighted locations are needed to reproduce the list, first allowing the locations to shift together and then allowing them to stretch. Each new freedom changes the count.",
     "references": [
       {
         "text": "R. Gounder and S. Schmidt. Almost periodic transport costs and number fields. Companion research manuscript, public edition of 21 December 2026.",
@@ -13367,6 +13486,7 @@
       "question": "Do slopes that are equally easy to approximate have the same grid error?",
       "answer": "The authors fix a large score for how closely fractions can approach a slope and examine weighted sums over grid points. After removing the dominant contribution, a range of smaller corrections remains. The paper describes the limiting set of possible corrections for several weights at once."
     },
+    "method": "Choose several weighting rules and apply them to the same grid at a fixed approximation score. Removing the dominant term leaves a list of smaller errors. The paper studies which lists can occur together as the chosen approximation score becomes large.",
     "references": [
       {
         "text": "M. Artigiani, L. Marchese and C. Ulcigrai. Persistent Hall rays for Lagrange spectra at cusps of Riemann surfaces. See in particular Theorem 1.12 in the arXiv version.",
@@ -13438,6 +13558,7 @@
       "question": "Where can a grid model’s total statistical weight be guaranteed to stay away from zero?",
       "answer": "The paper studies a four-dimensional model of interacting quantities on the edges of a grid. It proposes a bound based on a single square face and uses it to give a region free of zeros. The proposed region is smaller when some edges can be fixed in advance."
     },
+    "method": "The proposed calculation isolates one square on the grid and bounds the contributions of its oscillating components. The authors use that estimate to control a sum over the full grid, comparing free edges with edges whose values have already been prescribed.",
     "references": [],
     "related": []
   },
@@ -13474,6 +13595,7 @@
       "question": "What can two opposite slices reveal about an entire grid model?",
       "answer": "The authors connect a quantity summarizing the model’s total weight to the way two opposite slices remain related through noisy observations. For a particular family of increasingly large grids, they show that the contribution from a low-precision range vanishes. The estimate covers only that range."
     },
+    "method": "Imagine looking at two opposite faces through equally noisy instruments. The authors vary the precision of both instruments together and integrate a measure of how the readings remain related. They then bound the share of the integral coming from the least precise readings.",
     "references": [
       {
         "text": "M. Lüscher. Construction of a selfadjoint, strictly positive transfer matrix for Euclidean lattice gauge theories. Commun. Math. Phys. 54 (1977), 283–292. doi:10.1007/BF01614090.",
@@ -13525,6 +13647,7 @@
       "question": "When can repeated readings of one point look like independent draws?",
       "answer": "Repeatedly rescale a point at random and record which interval of a circle it lands in. If the uncertainty of the interval labels is low enough relative to the expansion and the source dimension, later readings approach the behavior of independent draws. The calculation assumes the scales are known."
     },
+    "method": "Divide a circle into intervals and record only the interval containing the rescaled point at each step. The paper compares the uncertainty of those labels with the rate at which the scale expands. This identifies a range where the later labels behave increasingly like fresh draws.",
     "references": [
       {
         "text": "C. Aistleitner, I. Berkes and R. Tichy. Lacunary sequences in analysis, probability and number theory. arXiv:2301.05561.",
@@ -13663,6 +13786,7 @@
       "question": "Can a model recognize a cell line without knowing which gene partners matter?",
       "answer": "Two models often matched cell lines to the right experimental profiles. Much of that success could be reconstructed from other pairs sharing the same genes. After removing those shared effects, agreement fell sharply, leaving limited evidence for predictions specific to an individual pairing."
     },
+    "method": "The team reconstructed some predictions using other pairs that shared a gene. They then removed contributions attributable to the individual genes from both the predicted and experimental profiles. Rescoring the remaining signals tested how much information was specific to the pairing.",
     "references": [
       {
         "text": "O’Neil NJ, Bailey ML, Hieter P. Synthetic lethality and cancer. Nat Rev Genet 18, 613–623 (2017). DOI 10.1038/nrg.2017.47.",
@@ -13975,6 +14099,7 @@
       "question": "How good can an occasional approximation be if we also demand steady performance?",
       "answer": "The authors study how closely planes described by rational numbers can approximate a target in five dimensions. They map the possible combinations of occasional and uniform accuracy. Four curved pieces form the lower boundary, with changes in which construction performs best."
     },
+    "method": "One measure asks how good a record approximation can be. Another asks what accuracy remains available at every sufficiently large budget. The paper plots the feasible pairs of rates and identifies where the construction giving the lowest boundary changes.",
     "references": [
       {
         "text": "M. Rivard-Cooke and D. Roy. Best versus uniform Diophantine approximation. Acta Arithmetica, online 2 December 2026. Numbering follows arXiv:2504.03106.",
@@ -14047,6 +14172,7 @@
       "question": "Can a proposed list of approximation rates hold all at once?",
       "answer": "Approximating a point by objects of different dimensions gives several related rates. The paper shows how to check the whole list of uniform rates by testing neighboring triples. The number of calculations grows in proportion to the length of the list."
     },
+    "method": "The authors put approximation rates for objects of successive dimensions on a comparable scale. Instead of testing all combinations, they check a sliding group of three neighboring rates. Passing these local checks characterizes the admissible lists.",
     "references": [
       {
         "text": "L. de Moura and S. Ullrich. The Lean 4 theorem prover and programming language. CADE 28 (2021), 625–635.",
@@ -14172,6 +14298,7 @@
       "question": "Can a small overall RNA change hide a much larger response in one group of messages?",
       "answer": "In lung cells from seven donors, blocking part of the RNA quality-control system raised inclusion of a DPH5 segment by about five percentage points overall. Among four selected message forms, those with an early stop showed a rise of about 60 points. Including more forms reduced the contrast."
     },
+    "method": "The researchers grouped messages by whether a stop signal appeared before or after the optional segment. They compared changes within each group for each donor, then expanded from four selected forms to 36 models. That second calculation shows how the choice of messages affects the estimated contrast.",
     "references": [
       {
         "text": "Wang ET, Sandberg R, Luo S, et al. Alternative isoform regulation in human tissue transcriptomes. Nature 456, 470–476 (2008). DOI 10.1038/nature07509.",
@@ -14540,6 +14667,7 @@
       "question": "Can a reward for prime factors improve a number’s approximation score?",
       "answer": "The authors compare ordinary fractions with a scoring rule that rewards powers of one chosen prime in the denominator. For every prime, the numbers whose score strictly improves form a set of full dimension on the line. Full dimension alone does not say how often a randomly chosen number belongs to it."
     },
+    "method": "The construction concentrates candidate numbers near a sequence of grids whose denominators are powers of the chosen prime. The authors control how many candidates survive at each scale. This preserves a large set of points while separating their ordinary and prime-weighted rates.",
     "references": [
       {
         "text": "Y. Bugeaud, A. Haynes and S. Velani. Metric considerations concerning the mixed Littlewood conjecture. International Journal of Number Theory 7 (2011), 593–609. See Section 4.2, arXiv:0909.3923.",
@@ -14617,6 +14745,7 @@
       "question": "Which polygon makes the outcome of random straight cuts least uncertain?",
       "answer": "Place probability inside a polygon and measure uncertainty about which side of a line a draw will land on. First choose the distribution that makes this uncertainty as large as possible. Among polygons of fixed perimeter with sufficiently many allowed corners, the regular polygon uniquely minimizes that worst case."
     },
+    "method": "For each line, calculate the probability on either side and how uncertain that split is. Average over lines, then choose the distribution that maximizes uncertainty for that polygon. Only after this step do the authors compare polygons with equal perimeters.",
     "references": [
       {
         "text": "N. Balakrishnan, F. Buono and M. Longobardi. On cumulative entropies in terms of moments of order statistics. Methodol. Comput. Appl. Probab. 24 (2022), 345–359.",
@@ -14701,6 +14830,7 @@
       "question": "When do uncertainty measurements from two interacting switches become mathematically linked?",
       "answer": "Each switch has its own uncertainty, and the pair has a joint uncertainty. The authors ask when measurements at several temperatures must satisfy a polynomial equation. For the family of interaction strengths studied, the first dependence appears at 16 inverse temperatures in just two arrangements up to rescaling."
     },
+    "method": "Each temperature gives three values, one uncertainty for each switch and one for the pair. The authors look for a polynomial relation among the readings across several temperatures. They vary the temperature list to find the smallest configurations where dependence arises.",
     "references": [
       {
         "text": "F. Johansson. Arb: efficient arbitrary-precision midpoint-radius interval arithmetic. IEEE Trans. Comput. 66 (2017), 1281–1292.",
@@ -14838,6 +14968,7 @@
       "question": "Does a DNA mark help predict how developing tissues edit their RNA?",
       "answer": "The authors compared changes in whether an RNA segment is kept in two developing tissues. Across 654 comparisons, adding a methylation measurement slightly increased average prediction error compared with earlier RNA data alone. The tested single-site rules offered little improvement over simple benchmarks."
     },
+    "method": "The team predicted a difference between two developing tissues from earlier RNA and evaluated it in a second series. They repeated the prediction with one DNA methylation measurement added. Keeping the same target makes the errors directly comparable.",
     "references": [
       {
         "text": "Linker SM, Urban L, Clark SJ et al. Combined single-cell profiling of expression and DNA methylation reveals splicing regulation and heterogeneity. Genome Biology 20, 30 (2019). DOI 10.1186/s13059-019-1644-0.",
@@ -15180,6 +15311,7 @@
       "question": "Can we tell which RNA editing choice changed when the ends of the message also differ?",
       "answer": "Two versions of a message can differ both in an internal segment and in where they start or end. The authors found recurring combinations across developmental data, but the assigned ends depended on how the cut site was defined. Whether the shortened messages produced proteins remained unresolved."
     },
+    "method": "For each pair of transcript models the authors check whether an internal segment and a message end change together. They compare the assignments with additional sequence evidence and vary the region accepted as an end. The protein search tests a separate question about translation.",
     "references": [
       {
         "text": "Wang ET, Sandberg R, Luo S et al. Alternative isoform regulation in human tissue transcriptomes. Nature 456, 470–476 (2008). DOI 10.1038/nature07509.",
@@ -15529,6 +15661,7 @@
       "question": "What happens to a fibronectin RNA segment when a gene-silencing system is disrupted?",
       "answer": "In mouse embryonic stem cells, disrupting PRC2 reduced inclusion of the EDB segment by about 24 to 25 percentage points in one analysis. Restoring EZH2 brought the measurements close to their original levels. How the system influences recognition of that segment remains unclear."
     },
+    "method": "The authors measured both joins around the optional segment after disabling two components of PRC2. They repeated the counts after restoring EZH2 and compared the values with unmodified cells. Testing both boundaries checks whether the two sides tell a consistent story.",
     "references": [
       {
         "text": "Nicole I. Bieberstein, Eva Kozáková, Martina Huranová, Prasoon Kumar Thakur, Zuzana Krchňáková, Michaela Krausová, Fernando Carrillo Oesterreich, and David Staněk. TALEdirected local modulation of H3K9 methylation shapes exon recognition. Scientific Reports, 6: 29961, 2016. doi: 10.1038/srep29961.",
@@ -16189,6 +16322,7 @@
       "question": "How much can a gene’s RNA output change while its most common message stays on top?",
       "answer": "The authors used separate mouse brain samples to identify each leading message and measure developmental changes. Substantial shifts occurred among the less common alternatives even when the leader stayed the same. Their estimated size depended on how reads were assigned to messages."
     },
+    "method": "Four mouse samples per brain region identified the most common message. A separate four measured changes across development. The team then divided the change into shifts involving the leader and shifts among other messages, keeping classification and evaluation separate.",
     "references": [
       {
         "text": "Gonzàlez-Porta M et al. Transcriptome analysis of human tissues and cell lines reveals one dominant transcript per gene. Genome Biology 14, R70 (2013). DOI 10.1186/gb-2013-14-7-r70.",
@@ -16471,6 +16605,7 @@
       "question": "Do two parts of an RNA message really tend to appear together?",
       "answer": "Corrected mouse brain reads suggested a link between the start of a Mia2 message and inclusion of a later segment. In one check, the original sequences favored skipping in 12 of 23 cases labeled as inclusions. Checking the underlying reads left fewer comparisons able to support the link."
     },
+    "method": "The authors revisited the original sequence for reads that supported an association after correction. They then counted cells that still had enough evidence to compare the possible combinations. Both the reliability of each call and the number of usable cells affect the conclusion.",
     "references": [
       {
         "text": "Joglekar A et al. Single-cell long-read sequencing-based mapping reveals specialized splicing patterns in developing and adult mouse and human brain. Nature Neuroscience 27, 1051–1063 (2024). DOI 10.1038/s41593-024-01616-4. Code archive, noush-joglekar/biccn_tilgner_scisorseq.",
@@ -16729,6 +16864,7 @@
       "question": "Does seeing the first apparent RNA junction tell us where the message began?",
       "answer": "A message starting farther upstream can produce the same join as one beginning nearby. The authors examined possible routes through the mouse Evl gene during brain development. The data let them test specific alternatives while leaving the exact share of locally started messages uncertain."
     },
+    "method": "The team mapped possible routes by which an upstream RNA message could produce the same apparent starting junction. They compared these routes with developmental changes near the proposed start site. This can rule out individual alternatives without assigning every read a unique origin.",
     "references": [
       {
         "text": "He Y et al. Spatiotemporal DNA methylome dynamics of the developing mouse fetus. Nature 583, 752–759 (2020). DOI 10.1038/s41586-020-2119-x.",
@@ -17050,6 +17186,7 @@
       "question": "What happens to messages expected to be removed by RNA quality control?",
       "answer": "The authors selected comparable RNA junctions before checking the effects of losing UPF2 in developing mouse brain. Messages predicted to be sensitive to decay gained more relative abundance than comparison messages. For individual products, the data cannot separate changes in production, processing and decay."
     },
+    "method": "The authors selected similar pairs of splice junctions before looking at the response to loss of UPF2. They then compared the shift in relative abundance for predicted decay targets with the shift for comparison routes. The difference isolates a preferential response within the selected set.",
     "references": [
       {
         "text": "MacArthur IC et al. Developmental DNA demethylation is a determinant of neural stem cell identity and gliogenic competence. Science Advances 10, eado5424 (2024). DOI 10.1126/sciadv.ado5424.GEO GSE248933.",
@@ -17337,6 +17474,7 @@
       "question": "Are two optional segments of a brain RNA message usually kept together?",
       "answer": "Across 4,034 mouse brain molecules, the later Ints10 segment appeared in 94.2% of messages with the earlier one and 34.3% without it. Only nine cells could individually inform the pairing test. This limits conclusions about how NOVA2 might control the association."
     },
+    "method": "The team counted all four combinations of keeping and skipping the two segments. They repeated the comparison within sequencing libraries and cell populations, then checked how many individual cells allowed a direct comparison. Each step narrows which sources of variation remain.",
     "references": [
       {
         "text": "Gupta I et al. Single-cell isoform RNA sequencing characterizes isoforms in thousands of cerebellar cells. Nature Biotechnology 36, 1197–1202 (2018). DOI 10.1038/nbt.4259.",
@@ -17603,6 +17741,7 @@
       "question": "Does the mix of Dlk1 messages change before the gene quiets down?",
       "answer": "As mouse cells developed into fat cells, the share of reads using a nearby RNA junction rose early. Sequence farther along the gene remained relatively prominent as overall expression fell. These observations leave open which complete messages persisted and how fast they broke down."
     },
+    "method": "The researchers measured the share of four competing splice junctions and independently tracked reads beyond the end of the short message. Comparing their timing with total gene expression separates an early change in splice choice from a later difference in downstream coverage.",
     "references": [
       {
         "text": "Smas CM, Sul HS. Pref-1, a protein containing EGF-like repeats, inhibits adipocyte differentiation. Cell 73, 725-34 (1993). DOI 10.1016/0092-8674(93)90252-l.",
@@ -18190,6 +18329,7 @@
       "question": "Can the same imbalance between two RNA groups arise in different ways?",
       "answer": "After deletion of a regulatory DNA element in mice, the researchers compared coding and noncoding messages in embryonic and adult brain. More coding RNA early and less noncoding RNA later could produce similar ratios. The ratio alone cannot identify the cellular change behind it."
     },
+    "method": "The authors compare coding and noncoding messages relative to each other at two ages. They then return to the individual measurements and estimates of the contribution from each parental copy. This exposes different combinations that can produce a similar overall ratio.",
     "references": [
       {
         "text": "Bartolomei MS, Ferguson-Smith AC. Mammalian genomic imprinting. Cold Spring Harb Perspect Biol 3, a002592 (2011). DOI 10.1101/cshperspect.a002592.",
@@ -18665,6 +18805,7 @@
       "question": "Does finding a piece of a receptor contact identify the whole protein variant?",
       "answer": "The authors mapped 19 contact positions from a human protein complex onto ten possible mouse DLK1 forms. Several forms can share the same detectable fragment. The sequence maps suggest different contact patterns, but the available measurements leave their actual binding strengths uncertain."
     },
+    "method": "The authors transferred contact positions from a human protein structure to ten possible mouse sequences. They then searched deposited measurements for fragments that could distinguish the forms. A fragment shared by several candidates can identify the protein without selecting a single variant.",
     "references": [
       {
         "text": "Smas CM, Sul HS. Pref-1, a protein containing EGF-like repeats, inhibits adipocyte differentiation. Cell 73, 725-34 (1993). DOI 10.1016/0092-8674(93)90252-l.",
@@ -19027,6 +19168,7 @@
       "question": "Do RNA junction preferences persist inside individual cells?",
       "answer": "A tissue can appear to favor one junction simply because it contains different kinds of cells. In fetal mouse liver, the choice of one end of a Dlk1 junction was associated with the other end even within cells. How much this changed the whole RNA pool depended on how often each starting site was used."
     },
+    "method": "For each cell, the team compared which ends were joined to each of two possible starting sites. They then weighted these preferences by how often each starting site was used. This links a pattern within a cell to its effect on pooled RNA measurements.",
     "references": [
       {
         "text": "Cynthia M. Smas, Daniel Green, and Hei Sook Sul. Structural characterization and alternate splicing of the gene encoding the preadipocyte EGF-like protein pref-1. Biochemistry, 33:9257–9265, 1994. doi 10.1021/bi00197a029.",
@@ -19764,6 +19906,7 @@
       "question": "Can distant RNA ends change which of two nearby splice sites appears more common?",
       "answer": "In 110 prenatal mouse samples, reads crossing the splice favored one Dlk1 form while estimates using an older catalog favored the other. Revising which message ends were allowed brought the estimates much closer to the direct counts. Even a choice between sites six letters apart depended on the wider catalog."
     },
+    "method": "The authors first counted reads crossing the two nearby joins. They compared those counts with estimates based on whole messages, then changed the allowed message ends in the reference. Reconstructing a mixture with a known composition let them test how close each estimate came.",
     "references": [
       {
         "text": "Antony Joseph Miller and Susan E. Cole. Multiple Dlk1 splice variants are expressed during early mouse embryogenesis. The International Journal of Developmental Biology, 58:65–70, 2014. doi: 10.1387/ijdb.130316sc.",
