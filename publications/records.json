@@ -59,12 +59,12 @@
     "date": "2026-12-31",
     "venue": "Preprint",
     "url": "https://research.gounder.com/sharp-influence-inequality-cube/",
-    "doi": "",
-    "keywords": "Preprint 2026-12-31 sharp-influence-inequality-cube 10.5281/zenodo.25845798 Boolean functions influences discrete cube variance entropy edge isoperimetry 05D05 60C05 42C10 martingale entropy reveal orders",
+    "doi": "10.5281/zenodo.25870053",
+    "keywords": "Preprint 2026-12-31 sharp-influence-inequality-cube 10.5281/zenodo.25870053 Boolean functions influences discrete cube variance entropy edge isoperimetry 05D05 60C05 42C10 martingale entropy reveal orders",
     "links": {
       "PDF": "https://research.gounder.com/sharp-influence-inequality-cube/sharp-influence-inequality-cube.pdf",
-      "GitHub": "https://github.com/Kohze/sharp-influence-inequality-cube/releases/tag/conjecture-3.3-2027-01-01",
-      "Earlier Zenodo edition": "https://doi.org/10.5281/zenodo.25845798"
+      "DOI": "https://doi.org/10.5281/zenodo.25870053",
+      "GitHub": "https://github.com/Kohze/sharp-influence-inequality-cube/releases/tag/conjecture-3.3-2027-01-01"
     },
     "pages": "170 pages"
   },

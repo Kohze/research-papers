@@ -698,7 +698,7 @@
     ],
     "published": "2026-12-31",
     "updated": "2027-01-01",
-    "doi": "",
+    "doi": "10.5281/zenodo.25870053",
     "pdf": "https://research.gounder.com/sharp-influence-inequality-cube/sharp-influence-inequality-cube.pdf",
     "abstract": "We disprove Conjecture 3.3 of Falik and Samorodnitsky (2005) on the entropy of squared martingale differences of a Boolean function. A finite counterexample reveals address bits before the data bits they select. The inequality holds with the conjectured sharp constant when the coordinates are revealed in a uniformly random order. In fact, it holds separately for each coordinate after averaging. We also construct counterexamples with equal influences. We give another proof of Sinha's variance bound, classify equality and determine the optimal leading constant for the largest influence at each fixed mean. At exact balance let $a_n$ be $n$ times the minimum power mean of influences of any fixed order greater than one, including the maximum. The limit points of $a_n-\\log n+\\log\\log n$ form the interval $[0,\\log(4/3)]$. At interior means the corresponding result involves the Takagi function. At the optimal leading constant the rescaled Fourier level converges to a Poisson variable conditioned to be positive. Balanced extremizing sequences can nevertheless be asymptotically at distance $1/2$ from every unate function. Some finite inequalities use interval computations.",
     "abstractSource": "https://raw.githubusercontent.com/Kohze/sharp-influence-inequality-cube/conjecture-3.3-2027-01-01/Talagrand.tex",
