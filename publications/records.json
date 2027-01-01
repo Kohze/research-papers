@@ -1,5 +1,22 @@
 [
   {
+    "id": "canonical-thresholds-common-prime-divisors",
+    "title": "Canonical thresholds and the distribution of common prime divisors",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2027-01-01",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/canonical-thresholds-common-prime-divisors/",
+    "doi": "10.5281/zenodo.25873488",
+    "keywords": "analytic number theory, polynomial gcds, canonical thresholds, reduced residues, divisor distribution, temporal central limit theorem, Brownian motion, Wasserstein distance",
+    "links": {
+      "PDF": "https://research.gounder.com/canonical-thresholds-common-prime-divisors/canonical-thresholds-common-prime-divisors.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25873488",
+      "GitHub": "https://github.com/Kohze/canonical-thresholds-common-prime-divisors/releases/tag/v1.10.1"
+    },
+    "pages": "68 pages"
+  },
+  {
     "id": "clonal-methylation-neighbours",
     "title": "Predicting clonal methylation from neighbouring CpGs in fibroblasts and reprogrammed cells",
     "field": "Biology",

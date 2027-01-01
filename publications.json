@@ -1,5 +1,261 @@
 [
   {
+    "title": "Canonical thresholds and the distribution of common prime divisors",
+    "url": "https://research.gounder.com/canonical-thresholds-common-prime-divisors/",
+    "field": "Mathematics",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Robin Gounder",
+        "url": "https://research.gounder.com/authors/robin-gounder/",
+        "sameAs": [
+          "https://orcid.org/0009-0008-7755-7081",
+          "https://scholar.google.com/citations?user=jFUaxcwAAAAJ&hl=en"
+        ]
+      },
+      {
+        "@type": "Person",
+        "name": "Samuel Schmidt",
+        "url": "https://research.gounder.com/authors/samuel-schmidt/",
+        "sameAs": [
+          "https://orcid.org/0000-0001-9001-7970"
+        ]
+      }
+    ],
+    "published": "2027-01-01",
+    "updated": "2027-01-01",
+    "doi": "10.5281/zenodo.25873488",
+    "pdf": "https://research.gounder.com/canonical-thresholds-common-prime-divisors/canonical-thresholds-common-prime-divisors.pdf",
+    "abstract": "Let g be the gcd of several fixed integer polynomials at a uniform point in a cube of side X. Record g and the point modulo g. For common zero sets of codimension at least two with canonical threshold γ<1, the total variation distance from the independent local model is asymptotic to C X^(−γ)(log X)^(b−1). Here C>0 and b counts critical divisors over the ground field. At γ=1 in codimension at least three, the logarithmic power increases to b. Every positive integer b occurs in three variables. We characterize the least normalized coefficient by uniformity of local coordinate projections and prove density of the coefficients on a half-line. We also obtain periodic corrections for γ>1 and treat simultaneous gcds and smooth sampling. The coefficient problem leads to limit laws for counts of reduced residues in intervals. Averaging over lengths gives Brownian motion on a random time scale determined by the divisors of the modulus. Its measure has dimension log 2 for the uniform-integer ensemble. Prescribing a power of the modulus as the length adds an independent normal fluctuation conditional on the time change. For a common length H=H(Y) → ∞, H ≤  Y^A with A fixed, the count at a uniform starting point has variance asymptotic to φ(m)/(6m) times the number of squarefree divisors of m up to H for almost all m ≤  Y. We give a joint normal approximation at any fixed number of such lengths. On one record, fitting the cumulative counts by a line gives asymptotically standard normal studentized residuals and estimates half the terminal variance. At any fixed length exponent strictly between zero and one, the residual law holds uniformly over every start. At start one we prove a temporal normal law at every prescribed length tending to infinity. A Gaussian transition describes failure at the worst start for short records. From one binary record of length n with up to E arbitrary errors, the full divisor distribution is consistently estimable at every start if and only if liminf log(n/(E+1))/log Y ≥ 1/2. The number of retained bits can diverge arbitrarily slowly. Finally a time change estimated from a single record at an interior exponent gives a Brownian limit for the empirical distribution of paths, uniformly over starting points.",
+    "abstractSource": "https://github.com/Kohze/canonical-thresholds-common-prime-divisors/blob/v1.10.1/Canonical-Thresholds.tex",
+    "plainLanguage": {
+      "question": "What can a string of zeros and ones tell us about a hidden number?",
+      "answer": "Pick a number and keep it secret. For each integer in a row, write 1 if it shares no prime factor with your number and 0 otherwise. The paper shows how, for most choices of the hidden number, a long enough record reveals how its divisors are distributed by size."
+    },
+    "method": "The authors fit a straight line to the running count of ones. They measure how far the counts stray from that line as the length of the record grows. For a typical hidden number up to Y, the threshold for recovering the full divisor distribution is at a length of roughly √Y on a logarithmic scale. The paper also determines how the threshold changes when some entries are wrong.",
+    "references": [
+      {
+        "text": "R. Arratia and F. Kochman, A simple direct proof of Billingsley’s theorem, arXiv:1401.1553.",
+        "page": 67,
+        "links": [
+          "https://arxiv.org/abs/1401.1553"
+        ]
+      },
+      {
+        "text": "S. Baker, H. Koivusalo, S. Troscheit and X. Zhang, On the Fourier transform of random Bernoulli convolutions, arXiv:2507.21605.",
+        "page": 67,
+        "links": [
+          "https://arxiv.org/abs/2507.21605"
+        ]
+      },
+      {
+        "text": "M. Bhargava, The geometric sieve and the density of squarefree values of invariant polynomials, arXiv:1402.0031, Theorem 3.3.",
+        "page": 67,
+        "links": [
+          "https://arxiv.org/abs/1402.0031"
+        ]
+      },
+      {
+        "text": "T. F. Bloom and V. Kuperberg, Odd moments and adding fractions, arXiv:2312.09021.",
+        "page": 67,
+        "links": [
+          "https://arxiv.org/abs/2312.09021"
+        ]
+      },
+      {
+        "text": "Chebotarev density theorem, Encyclopedia of Mathematics, strong form.",
+        "page": 67,
+        "links": [
+          "https://encyclopediaofmath.org/wiki/Chebotarev_density_theorem"
+        ]
+      },
+      {
+        "text": "M. du Sautoy and F. Grunewald, Analytic properties of zeta functions and subgroup growth, Ann. of Math. 152 (2000), 793–833.",
+        "page": 67,
+        "links": [
+          "https://arxiv.org/abs/math/0011267"
+        ]
+      },
+      {
+        "text": "R. Vershynin, A friendly proof of the Berry–Esseen theorem, arXiv:2602.06234.",
+        "page": 67,
+        "links": [
+          "https://arxiv.org/abs/2602.06234"
+        ]
+      },
+      {
+        "text": "J. L. Fernández and P. Fernández, On the probability distribution of the gcd and lcm of 𝑟-tuples of integers, arXiv:1305.0536.",
+        "page": 67,
+        "links": [
+          "https://arxiv.org/abs/1305.0536"
+        ]
+      },
+      {
+        "text": "R. Gounder and S. Schmidt, Prime multiplicities in additive triples, preprint, 2027, Theorem 15.",
+        "page": 67,
+        "links": [
+          "https://github.com/Kohze/prime-multiplicities-additive-triples/releases/tag/v1.0.0"
+        ]
+      },
+      {
+        "text": "R. Gounder and S. Schmidt, A height threshold for common prime divisors, companion manuscript, 2027.",
+        "page": 67,
+        "links": [
+          "https://github.com/Kohze/height-threshold-common-prime-divisors/releases/tag/v1.0.0"
+        ]
+      },
+      {
+        "text": "T. Haddad and D. Koukoulopoulos, On Arratia’s coupling and the Dirichlet law for the factors of a random integer, arXiv:2406.09360.",
+        "page": 67,
+        "links": [
+          "https://arxiv.org/abs/2406.09360"
+        ]
+      },
+      {
+        "text": "M. Hausman and H. N. Shapiro, On the mean square distribution of primitive roots of unity, Comm. Pure Appl. Math. 26 (1973), 539–547, doi:10.1002/cpa.3160260407.",
+        "page": 67,
+        "links": [
+          "https://doi.org/10.1002/cpa.3160260407"
+        ]
+      },
+      {
+        "text": "D. R. Heath-Brown, A new 𝑘-th derivative estimate for exponential sums via Vinogradov’s mean value, arXiv:1601.04493v3.",
+        "page": 67,
+        "links": [
+          "https://arxiv.org/abs/1601.04493v3"
+        ]
+      },
+      {
+        "text": "S. Gun, O. Ramaré and J. Sivaraman, Counting ideals in ray classes, Theorem 1, doi:10.1016/j.jnt.2022.08.005.",
+        "page": 67,
+        "links": [
+          "https://arxiv.org/abs/2208.06602",
+          "https://doi.org/10.1016/j.jnt.2022.08.005"
+        ]
+      },
+      {
+        "text": "Z. Kabluchko and A. Marynych, Divisibility properties of polynomial expressions of random integers, Theorem 3.1 and Remark 3.2, doi:10.1016/j.jnt.2024.01.017.",
+        "page": 67,
+        "links": [
+          "https://arxiv.org/abs/2311.05369",
+          "https://doi.org/10.1016/j.jnt.2024.01.017"
+        ]
+      },
+      {
+        "text": "K. S. Kedlaya, The Lang–Weil estimate, Weil cohomology in practice, Chapter 8.",
+        "page": 67,
+        "links": [
+          "https://kskedlaya.org/weil-cohom/chapter-8.html"
+        ]
+      },
+      {
+        "text": "H. L. Montgomery and R. C. Vaughan, On the distribution of reduced residues, Ann. of Math. 123 (1986), 311–333, doi:10.2307/1971274.",
+        "page": 67,
+        "links": [
+          "https://annals.math.princeton.edu/1986/123-2/p04",
+          "https://doi.org/10.2307/1971274"
+        ]
+      },
+      {
+        "text": "Y.-F. S. Pétermann, Oscillations d’un terme d’erreur lié à la fonction totient de Jordan, Séminaire de Théorie des Nombres de Bordeaux 3 (1991), 311–335.",
+        "page": 67,
+        "links": [
+          "https://jtnb.centre-mersenne.org/item/JTNB_1991__3_2_311_0.pdf"
+        ]
+      },
+      {
+        "text": "B. Poonen and M. Stoll, A local-global principle for densities, Lemmas 1–2.",
+        "page": 67,
+        "links": [
+          "https://math.mit.edu/~poonen/papers/pennstate.pdf"
+        ]
+      },
+      {
+        "text": "Y. Peres, K. Simon and B. Solomyak, Absolute continuity for random iterated function systems with overlaps, arXiv:math/0502200.",
+        "page": 67,
+        "links": [
+          "https://arxiv.org/abs/math/0502200"
+        ]
+      },
+      {
+        "text": "D. Dolgopyat and O. Sarig, Quenched and annealed temporal limit theorems for circle rotations, Astérisque 415 (2020), 59–85.",
+        "page": 67,
+        "links": [
+          "https://math.umd.edu/~dolgop/QARot13.pdf"
+        ]
+      },
+      {
+        "text": "B. Pouly, A Brownian sheet for sifted integers in arithmetic progressions and short intervals, Hexagon preprint 2612.09497v1.",
+        "page": 67,
+        "links": [
+          "https://hexagonmath.org/2612.09497v1"
+        ]
+      },
+      {
+        "text": "R. Dai, H. Song, R. Foygel Barber and G. Raskutti, The bias of isotonic regression, arXiv:1908.04462.",
+        "page": 67,
+        "links": [
+          "https://arxiv.org/abs/1908.04462"
+        ]
+      },
+      {
+        "text": "S. Dirksen, J. Maly and H. Rauhut, Covariance estimation under one-bit quantization, arXiv:2104.01280.",
+        "page": 67,
+        "links": [
+          "https://arxiv.org/abs/2104.01280"
+        ]
+      },
+      {
+        "text": "T. Rudd, Working Notes in Mathematics and Statistics, version 0.224.0, January 2027, chapters One-Bit Recovery of Zeros and Prime-Square Poles from One Block and Dependence and Time Reversal in Pooled Cosine Signs on a Haar Subtorus, doi:10.5281/zenodo.25574602 (collection).",
+        "page": 68,
+        "links": [
+          "https://github.com/tavisrudd/init-working-notes/tree/341da3f1d3211990c907aac048d789441f11d678",
+          "https://doi.org/10.5281/zenodo.25574602"
+        ]
+      },
+      {
+        "text": "K. Ford, The distribution of integers with a divisor in a given interval, Ann. of Math. 168 (2008), 367–433.",
+        "page": 68,
+        "links": [
+          "https://annals.math.princeton.edu/2008/168-2/p01"
+        ]
+      },
+      {
+        "text": "P. Parczewski, The self-normalized Donsker theorem revisited, Modern Stochastics: Theory and Applications 4 (2017), 189–198.",
+        "page": 68,
+        "links": [
+          "https://doi.org/10.15559/17-VMSTA82"
+        ]
+      },
+      {
+        "text": "G. Tenenbaum, Lois de répartition des diviseurs, Astérisque 61 (1979), 205–212.",
+        "page": 68,
+        "links": [
+          "https://numdam.org/item/AST_1979__61__205_0/"
+        ]
+      },
+      {
+        "text": "W. Veys and W. A. Zúñiga-Galindo, Zeta functions for analytic mappings, log-principalization of ideals, and Newton polyhedra, arXiv:math/0601336.",
+        "page": 68,
+        "links": [
+          "https://arxiv.org/abs/math/0601336"
+        ]
+      },
+      {
+        "text": "J. Włodarczyk, Simple Hironaka resolution in characteristic zero, arXiv:math/0401401v1.",
+        "page": 68,
+        "links": [
+          "https://arxiv.org/abs/math/0401401v1"
+        ]
+      }
+    ],
+    "related": [
+      "https://research.gounder.com/erdos-hooley-delta-moments/",
+      "https://research.gounder.com/single-size-gcd-matrix-criterion/",
+      "https://research.gounder.com/lattice-orbits-transport/"
+    ]
+  },
+  {
     "title": "Predicting clonal methylation from neighbouring CpGs in fibroblasts and reprogrammed cells",
     "url": "https://research.gounder.com/clonal-methylation-neighbours/",
     "field": "Biology",
