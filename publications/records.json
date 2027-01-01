@@ -1,0 +1,2633 @@
+[
+  {
+    "id": "keratinocyte-rna-wound-response",
+    "title": "Keratinocyte RNA fractions shape single-cell estimates of human wound responses",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-31",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/keratinocyte-rna-wound-response/",
+    "doi": "10.5281/zenodo.25836323",
+    "keywords": "Preprint 2026-12-31 keratinocyte-rna-wound-response 10.5281/zenodo.25836323 wound healing keratinocytes skin repair single-cell RNA sequencing spatial transcriptomics fibroblasts cell composition",
+    "links": {
+      "PDF": "https://research.gounder.com/keratinocyte-rna-wound-response/keratinocyte-rna-wound-response.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25836323",
+      "GitHub": "https://github.com/Kohze/keratinocyte-rna-wound-response/releases/tag/preprint-v1",
+      "Supplement": "https://research.gounder.com/keratinocyte-rna-wound-response/keratinocyte-rna-wound-response-supplement.pdf"
+    },
+    "pages": "24 pages"
+  },
+  {
+    "id": "sharp-influence-inequality-cube",
+    "title": "A sharp influence inequality on the discrete cube",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-31",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/sharp-influence-inequality-cube/",
+    "doi": "10.5281/zenodo.25845798",
+    "keywords": "Preprint 2026-12-31 sharp-influence-inequality-cube 10.5281/zenodo.25845798 Boolean functions influences discrete cube variance entropy edge isoperimetry 05D05 60C05 42C10",
+    "links": {
+      "PDF": "https://research.gounder.com/sharp-influence-inequality-cube/sharp-influence-inequality-cube.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25845798",
+      "GitHub": "https://github.com/Kohze/sharp-influence-inequality-cube"
+    },
+    "pages": "170 pages"
+  },
+  {
+    "id": "average-hamming-distance-extremal",
+    "title": "Extremal sets for the average Hamming distance problem",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-31",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/average-hamming-distance-extremal/",
+    "doi": "10.5281/zenodo.25845814",
+    "keywords": "Preprint 2026-12-31 average-hamming-distance-extremal 10.5281/zenodo.25845814 Average Hamming distance Rademacher sums level-one Fourier weight Gaussian comparison 05D05 60E15 42C10",
+    "links": {
+      "PDF": "https://research.gounder.com/average-hamming-distance-extremal/average-hamming-distance-extremal.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25845814",
+      "GitHub": "https://github.com/Kohze/average-hamming-distance-extremal"
+    },
+    "pages": "94 pages"
+  },
+  {
+    "id": "biased-cube-isoperimetry",
+    "title": "Sharp edge isoperimetry and stability on the biased cube",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-31",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/biased-cube-isoperimetry/",
+    "doi": "10.5281/zenodo.25845822",
+    "keywords": "Preprint 2026-12-31 biased-cube-isoperimetry 10.5281/zenodo.25845822 Edge isoperimetry biased measure influences lexicographic families Boolean functions 05D05 05C35 60C05",
+    "links": {
+      "PDF": "https://research.gounder.com/biased-cube-isoperimetry/biased-cube-isoperimetry.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25845822",
+      "GitHub": "https://github.com/Kohze/biased-cube-isoperimetry"
+    },
+    "pages": "112 pages"
+  },
+  {
+    "id": "higher-influences-cube-detection",
+    "title": "Sharp influence constants on finite products and noise stability of small sets",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-31",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/higher-influences-cube-detection/",
+    "doi": "10.5281/zenodo.25845834",
+    "keywords": "Preprint 2026-12-31 higher-influences-cube-detection 10.5281/zenodo.25845834 Influences noise stability hitting times spectral radius Hamming cube 05D05 60E15 05C50 60J27 68R05",
+    "links": {
+      "PDF": "https://research.gounder.com/higher-influences-cube-detection/higher-influences-cube-detection.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25845834",
+      "GitHub": "https://github.com/Kohze/higher-influences-cube-detection"
+    },
+    "pages": "200 pages"
+  },
+  {
+    "id": "faber-krahn-transition-cube",
+    "title": "The Faber–Krahn transition for the cube",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-31",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/faber-krahn-transition-cube/",
+    "doi": "10.5281/zenodo.25845848",
+    "keywords": "Preprint 2026-12-31 faber-krahn-transition-cube 10.5281/zenodo.25845848 Hamming balls spectral radius discrete Faber–Krahn inequality entropy Airy function 05C50 05D05 39B62 60G42",
+    "links": {
+      "PDF": "https://research.gounder.com/faber-krahn-transition-cube/faber-krahn-transition-cube.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25845848",
+      "GitHub": "https://github.com/Kohze/faber-krahn-transition-cube"
+    },
+    "pages": "79 pages"
+  },
+  {
+    "id": "spectral-compactness-cartesian-powers",
+    "title": "Compactness of spectral optimizers on Cartesian powers",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-31",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/spectral-compactness-cartesian-powers/",
+    "doi": "10.5281/zenodo.25845860",
+    "keywords": "Preprint 2026-12-31 spectral-compactness-cartesian-powers 10.5281/zenodo.25845860 Faber–Krahn inequality Cartesian powers spectral radius juntas Gaussian rearrangement 05C50 05C76 60J27 60E15",
+    "links": {
+      "PDF": "https://research.gounder.com/spectral-compactness-cartesian-powers/spectral-compactness-cartesian-powers.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25845860",
+      "GitHub": "https://github.com/Kohze/spectral-compactness-cartesian-powers"
+    },
+    "pages": "74 pages"
+  },
+  {
+    "id": "low-spectrum-cube",
+    "title": "The low spectrum of near-optimal sets in the cube",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-31",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/low-spectrum-cube/",
+    "doi": "10.5281/zenodo.25845868",
+    "keywords": "Preprint 2026-12-31 low-spectrum-cube 10.5281/zenodo.25845868 Hamming balls hypercube spectral gap multilinear polynomials eigenvectors 05C50 05D05 39B62",
+    "links": {
+      "PDF": "https://research.gounder.com/low-spectrum-cube/low-spectrum-cube.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25845868",
+      "GitHub": "https://github.com/Kohze/low-spectrum-cube"
+    },
+    "pages": "81 pages"
+  },
+  {
+    "id": "kleitman-west-optimizer-multiplicity",
+    "title": "Multiplicity and structure of Kleitman-West optimizers",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-31",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/kleitman-west-optimizer-multiplicity/",
+    "doi": "10.5281/zenodo.25845884",
+    "keywords": "Preprint 2026-12-31 kleitman-west-optimizer-multiplicity 10.5281/zenodo.25845884 Kleitman–West problem Johnson graphs edge isoperimetry shifting hypergraph enumeration 05D05 05C35 05C85",
+    "links": {
+      "PDF": "https://research.gounder.com/kleitman-west-optimizer-multiplicity/kleitman-west-optimizer-multiplicity.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25845884",
+      "GitHub": "https://github.com/Kohze/kleitman-west-optimizer-multiplicity"
+    },
+    "pages": "59 pages"
+  },
+  {
+    "id": "halfspace-envelopes-cube",
+    "title": "Halfspace envelopes at the Hamming ball transition",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-31",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/halfspace-envelopes-cube/",
+    "doi": "10.5281/zenodo.25845897",
+    "keywords": "Preprint 2026-12-31 halfspace-envelopes-cube 10.5281/zenodo.25845897 Hamming balls hypercube spectral radius discrete Faber–Krahn problem weighted halfspaces 05C50 05C35 05D05",
+    "links": {
+      "PDF": "https://research.gounder.com/halfspace-envelopes-cube/halfspace-envelopes-cube.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25845897",
+      "GitHub": "https://github.com/Kohze/halfspace-envelopes-cube"
+    },
+    "pages": "43 pages"
+  },
+  {
+    "id": "fn1-eda-skin-repair",
+    "title": "Fibronectin EDA inclusion rises early in human skin repair",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/fn1-eda-skin-repair/",
+    "doi": "10.5281/zenodo.25811149",
+    "keywords": "Preprint 2026-12-30 fn1-eda-skin-repair 10.5281/zenodo.25811149 fibronectin FN1 EDA EDB exon inclusion alternative splicing wound healing skin repair RNA sequencing burns",
+    "links": {
+      "PDF": "https://research.gounder.com/fn1-eda-skin-repair/fn1-eda-skin-repair.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25811149",
+      "GitHub": "https://github.com/Kohze/fn1-eda-skin-repair/releases/tag/preprint-v1",
+      "Supplement": "https://research.gounder.com/fn1-eda-skin-repair/fn1-eda-skin-repair-supplement.pdf"
+    },
+    "pages": "12 pages"
+  },
+  {
+    "id": "rational-cusps-lagrange-dimension",
+    "title": "Analytic rigidity and exact cusps at large Lagrange values",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/rational-cusps-lagrange-dimension/",
+    "doi": "10.5281/zenodo.25817066",
+    "keywords": "10.5281/zenodo.25817066 Preprint 2026-12-30 rational-cusps-lagrange-dimension Diophantine approximation Lagrange spectrum Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/rational-cusps-lagrange-dimension/rational-cusps-lagrange-dimension.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25817066",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/65",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/65/Cusp-Limits.tex"
+    },
+    "pages": "31 pages"
+  },
+  {
+    "id": "entropy-congruence-restrictions",
+    "title": "An entropy formula for the dimension cost of congruence restrictions",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/entropy-congruence-restrictions/",
+    "doi": "10.5281/zenodo.25817079",
+    "keywords": "10.5281/zenodo.25817079 Preprint 2026-12-30 entropy-congruence-restrictions Diophantine approximation Relative entropy Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/entropy-congruence-restrictions/entropy-congruence-restrictions.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25817079",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/67",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/67/Entropy-and-Congruences.tex"
+    },
+    "pages": "31 pages"
+  },
+  {
+    "id": "exact-levels-matrix-lagrange",
+    "title": "Exact levels and directions in matrix Lagrange spectra",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/exact-levels-matrix-lagrange/",
+    "doi": "10.5281/zenodo.25817085",
+    "keywords": "10.5281/zenodo.25817085 Preprint 2026-12-30 exact-levels-matrix-lagrange Diophantine approximation Lagrange spectrum Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/exact-levels-matrix-lagrange/exact-levels-matrix-lagrange.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25817085",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/54",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/54/Exact-Levels.tex"
+    },
+    "pages": "12 pages"
+  },
+  {
+    "id": "weighted-escape-spectra",
+    "title": "Escape spectra of weighted matrices and the distribution of depth",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/weighted-escape-spectra/",
+    "doi": "10.5281/zenodo.25817091",
+    "keywords": "10.5281/zenodo.25817091 Preprint 2026-12-30 weighted-escape-spectra Diophantine approximation Escape of mass Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/weighted-escape-spectra/weighted-escape-spectra.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25817091",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/34",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/34/Escape-Spectrum.tex"
+    },
+    "pages": "10 pages"
+  },
+  {
+    "id": "continuity-approximation-dimensions",
+    "title": "Continuity of badly approximable dimensions at small positive constants",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/continuity-approximation-dimensions/",
+    "doi": "10.5281/zenodo.25817097",
+    "keywords": "10.5281/zenodo.25817097 Preprint 2026-12-30 continuity-approximation-dimensions Diophantine approximation Badly approximable matrices Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/continuity-approximation-dimensions/continuity-approximation-dimensions.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25817097",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/53",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/53/Continuity.tex"
+    },
+    "pages": "7 pages"
+  },
+  {
+    "id": "joint-lagrange-norms",
+    "title": "Joint Lagrange spectra across norms and directional lower bounds",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/joint-lagrange-norms/",
+    "doi": "10.5281/zenodo.25817101",
+    "keywords": "10.5281/zenodo.25817101 Preprint 2026-12-30 joint-lagrange-norms Diophantine approximation Systems of linear forms Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/joint-lagrange-norms/joint-lagrange-norms.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25817101",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/55",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/55/Norm-Profiles.tex"
+    },
+    "pages": "8 pages"
+  },
+  {
+    "id": "strict-decrease-approximation",
+    "title": "Strict decrease of badly approximable dimensions and a local power bound",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/strict-decrease-approximation/",
+    "doi": "10.5281/zenodo.25817103",
+    "keywords": "10.5281/zenodo.25817103 Preprint 2026-12-30 strict-decrease-approximation Diophantine approximation Badly approximable matrices Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/strict-decrease-approximation/strict-decrease-approximation.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25817103",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/56",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/56/Strict-Decrease.tex"
+    },
+    "pages": "8 pages"
+  },
+  {
+    "id": "power-bounds-approximation",
+    "title": "Power bounds for badly approximable dimensions from compact connections",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/power-bounds-approximation/",
+    "doi": "10.5281/zenodo.25817109",
+    "keywords": "10.5281/zenodo.25817109 Preprint 2026-12-30 power-bounds-approximation Diophantine approximation Badly approximable matrices Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/power-bounds-approximation/power-bounds-approximation.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25817109",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/58",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/58/Power-Bounds.tex"
+    },
+    "pages": "12 pages"
+  },
+  {
+    "id": "directional-approximation-thresholds",
+    "title": "Dimension loss under directional changes of an approximation threshold",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/directional-approximation-thresholds/",
+    "doi": "10.5281/zenodo.25817113",
+    "keywords": "10.5281/zenodo.25817113 Preprint 2026-12-30 directional-approximation-thresholds Diophantine approximation Directional approximation Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/directional-approximation-thresholds/directional-approximation-thresholds.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25817113",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/59",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/59/Directional-Changes.tex"
+    },
+    "pages": "11 pages"
+  },
+  {
+    "id": "equilibrium-badly-approximable",
+    "title": "Equilibrium states and the K-property for badly approximable systems",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/equilibrium-badly-approximable/",
+    "doi": "10.5281/zenodo.25817115",
+    "keywords": "10.5281/zenodo.25817115 Preprint 2026-12-30 equilibrium-badly-approximable Diophantine approximation Ergodic theory Equilibrium states",
+    "links": {
+      "PDF": "https://research.gounder.com/equilibrium-badly-approximable/equilibrium-badly-approximable.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25817115",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/60",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/60/Equilibrium-States.tex"
+    },
+    "pages": "13 pages"
+  },
+  {
+    "id": "joint-lagrange-ratios",
+    "title": "Joint Lagrange ratios and approximation in congruence classes",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/joint-lagrange-ratios/",
+    "doi": "10.5281/zenodo.25807113",
+    "keywords": "Preprint 2026-12-30 joint-lagrange-ratios 10.5281/zenodo.25807113 Diophantine approximation Lagrange spectrum Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/joint-lagrange-ratios/joint-lagrange-ratios.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25807113",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/66",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/66/Joint-Ratios.tex"
+    },
+    "pages": "11 pages"
+  },
+  {
+    "id": "lagrange-dimension-cusps",
+    "title": "Absolute continuity and integer cusps of the Lagrange dimension function",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/lagrange-dimension-cusps/",
+    "doi": "10.5281/zenodo.25807111",
+    "keywords": "Preprint 2026-12-30 lagrange-dimension-cusps 10.5281/zenodo.25807111 Diophantine approximation Lagrange spectrum Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/lagrange-dimension-cusps/lagrange-dimension-cusps.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25807111",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/64",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/64/Lagrange-Regularity.tex"
+    },
+    "pages": "27 pages"
+  },
+  {
+    "id": "lagrange-dimension-increments",
+    "title": "Typical increments and rational spikes in the dimension at large Lagrange values",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/lagrange-dimension-increments/",
+    "doi": "10.5281/zenodo.25807105",
+    "keywords": "Preprint 2026-12-30 lagrange-dimension-increments 10.5281/zenodo.25807105 Diophantine approximation Lagrange spectrum Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/lagrange-dimension-increments/lagrange-dimension-increments.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25807105",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/63",
+      "Supplement": "https://research.gounder.com/lagrange-dimension-increments/supplement.pdf",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/63/Dimension-Increments.tex"
+    },
+    "pages": "17 pages"
+  },
+  {
+    "id": "rational-transitions",
+    "title": "Rational transitions in the dimension of badly approximable sets",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/rational-transitions/",
+    "doi": "10.5281/zenodo.25807097",
+    "keywords": "Preprint 2026-12-30 rational-transitions 10.5281/zenodo.25807097 Diophantine approximation Continued fractions Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/rational-transitions/rational-transitions.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25807097",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/62",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/62/Rational-Transitions.tex"
+    },
+    "pages": "13 pages"
+  },
+  {
+    "id": "bounded-fractions-expansion",
+    "title": "Arithmetic and summability of the dimension expansion for bounded continued fractions",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/bounded-fractions-expansion/",
+    "doi": "10.5281/zenodo.25807093",
+    "keywords": "Preprint 2026-12-30 bounded-fractions-expansion 10.5281/zenodo.25807093 Diophantine approximation Continued fractions Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/bounded-fractions-expansion/bounded-fractions-expansion.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25807093",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/61",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/61/Digit-Arithmetic.tex"
+    },
+    "pages": "9 pages"
+  },
+  {
+    "id": "compact-connections",
+    "title": "Compact connections for diagonal flows on the space of lattices",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/compact-connections/",
+    "doi": "10.5281/zenodo.25807085",
+    "keywords": "Preprint 2026-12-30 compact-connections 10.5281/zenodo.25807085 Diophantine approximation Diagonal flows Geometry of numbers",
+    "links": {
+      "PDF": "https://research.gounder.com/compact-connections/compact-connections.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25807085",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/52",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/52/Compact-Connections.tex"
+    },
+    "pages": "8 pages"
+  },
+  {
+    "id": "badly-approximable-variation",
+    "title": "Fine variation of the dimension of badly approximable sets near zero",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/badly-approximable-variation/",
+    "doi": "10.5281/zenodo.25807079",
+    "keywords": "Preprint 2026-12-30 badly-approximable-variation 10.5281/zenodo.25807079 Diophantine approximation Badly approximable matrices Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/badly-approximable-variation/badly-approximable-variation.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25807079",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/51",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/51/Resolution.tex"
+    },
+    "pages": "6 pages"
+  },
+  {
+    "id": "badly-approximable-asymptotics",
+    "title": "Higher-order dimension asymptotics for badly approximable matrices at a fixed constant",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/badly-approximable-asymptotics/",
+    "doi": "10.5281/zenodo.25807073",
+    "keywords": "Preprint 2026-12-30 badly-approximable-asymptotics 10.5281/zenodo.25807073 Diophantine approximation Badly approximable matrices Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/badly-approximable-asymptotics/badly-approximable-asymptotics.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25807073",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/50",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/50/Fixed-Constant.tex"
+    },
+    "pages": "8 pages"
+  },
+  {
+    "id": "rank-corrections",
+    "title": "Rank corrections to the Hausdorff gauge for rational avoidance",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/rank-corrections/",
+    "doi": "10.5281/zenodo.25807069",
+    "keywords": "Preprint 2026-12-30 rank-corrections 10.5281/zenodo.25807069 Diophantine approximation Hausdorff measure",
+    "links": {
+      "PDF": "https://research.gounder.com/rank-corrections/rank-corrections.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25807069",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/49",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/49/Rank-Volumes.tex"
+    },
+    "pages": "7 pages"
+  },
+  {
+    "id": "critical-gauge-local-test",
+    "title": "A local test at the critical Hausdorff gauge for systems of linear forms",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/critical-gauge-local-test/",
+    "doi": "10.5281/zenodo.25807066",
+    "keywords": "Preprint 2026-12-30 critical-gauge-local-test 10.5281/zenodo.25807066 Diophantine approximation Hausdorff measure",
+    "links": {
+      "PDF": "https://research.gounder.com/critical-gauge-local-test/critical-gauge-local-test.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25807066",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/47",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/47/Recent-History.tex"
+    },
+    "pages": "9 pages"
+  },
+  {
+    "id": "linear-forms-gauges",
+    "title": "Critical Hausdorff gauges for avoidance in systems of linear forms",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/linear-forms-gauges/",
+    "doi": "10.5281/zenodo.25807058",
+    "keywords": "Preprint 2026-12-30 linear-forms-gauges 10.5281/zenodo.25807058 Diophantine approximation Hausdorff measure",
+    "links": {
+      "PDF": "https://research.gounder.com/linear-forms-gauges/linear-forms-gauges.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25807058",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/46",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/46/Matrix-Gauge.tex"
+    },
+    "pages": "8 pages"
+  },
+  {
+    "id": "rational-avoidance",
+    "title": "The critical gauge for rational avoidance and exact approximation",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/rational-avoidance/",
+    "doi": "10.5281/zenodo.25807052",
+    "keywords": "Preprint 2026-12-30 rational-avoidance 10.5281/zenodo.25807052 Diophantine approximation Hausdorff measure",
+    "links": {
+      "PDF": "https://research.gounder.com/rational-avoidance/rational-avoidance.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25807052",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/45",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/45/Survival.tex"
+    },
+    "pages": "7 pages"
+  },
+  {
+    "id": "duffin-schaeffer-convergence",
+    "title": "Exact rational approximation in the Duffin–Schaeffer convergence case",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/duffin-schaeffer-convergence/",
+    "doi": "10.5281/zenodo.25807047",
+    "keywords": "Preprint 2026-12-30 duffin-schaeffer-convergence 10.5281/zenodo.25807047 Diophantine approximation Duffin–Schaeffer theorem Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/duffin-schaeffer-convergence/duffin-schaeffer-convergence.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25807047",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/44",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/44/Exact-Windows.tex"
+    },
+    "pages": "6 pages"
+  },
+  {
+    "id": "selective-approximation",
+    "title": "Selective rational approximation and the sharp cost of exclusion",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/selective-approximation/",
+    "doi": "10.5281/zenodo.25807042",
+    "keywords": "Preprint 2026-12-30 selective-approximation 10.5281/zenodo.25807042 Diophantine approximation Rational approximation Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/selective-approximation/selective-approximation.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25807042",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/43",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/43/Selective-Approximation.tex"
+    },
+    "pages": "7 pages"
+  },
+  {
+    "id": "prime-subset-tests",
+    "title": "How much do prime-subset tests determine? Sharp dimension bounds at every finite order",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/prime-subset-tests/",
+    "doi": "10.5281/zenodo.25807032",
+    "keywords": "Preprint 2026-12-30 prime-subset-tests 10.5281/zenodo.25807032 Diophantine approximation Mixed approximation Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/prime-subset-tests/prime-subset-tests.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25807032",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/41",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/41/Indicator-Rigidity.tex"
+    },
+    "pages": "5 pages"
+  },
+  {
+    "id": "mixed-profile-fibres",
+    "title": "Sharp dimension bounds for fibres of mixed approximation profiles",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/mixed-profile-fibres/",
+    "doi": "10.5281/zenodo.25807028",
+    "keywords": "Preprint 2026-12-30 mixed-profile-fibres 10.5281/zenodo.25807028 Diophantine approximation Mixed approximation Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/mixed-profile-fibres/mixed-profile-fibres.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25807028",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/40",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/40/Mixed-Fibers.tex"
+    },
+    "pages": "6 pages"
+  },
+  {
+    "id": "prime-weight-cube",
+    "title": "Mixed exponents on the full prime weight cube and the largest extension of a profile",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/prime-weight-cube/",
+    "doi": "10.5281/zenodo.25807024",
+    "keywords": "Preprint 2026-12-30 prime-weight-cube 10.5281/zenodo.25807024 Diophantine approximation Mixed approximation Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/prime-weight-cube/prime-weight-cube.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25807024",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/39",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/39/Maximal-Profiles.tex"
+    },
+    "pages": "5 pages"
+  },
+  {
+    "id": "primitive-counts",
+    "title": "Failure of primitive counts without empty subsequences",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/primitive-counts/",
+    "doi": "10.5281/zenodo.25807020",
+    "keywords": "Preprint 2026-12-30 primitive-counts 10.5281/zenodo.25807020 Diophantine approximation Primitive lattice points Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/primitive-counts/primitive-counts.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25807020",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/37",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/37/Contact-Sets.tex"
+    },
+    "pages": "7 pages"
+  },
+  {
+    "id": "critical-counts-prime-grids",
+    "title": "A variational principle for critical counts on prime-divisible grids",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/critical-counts-prime-grids/",
+    "doi": "10.5281/zenodo.25807015",
+    "keywords": "Preprint 2026-12-30 critical-counts-prime-grids 10.5281/zenodo.25807015 Diophantine approximation Primitive lattice points Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/critical-counts-prime-grids/critical-counts-prime-grids.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25807015",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/36",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/36/Peak-Schedules.tex"
+    },
+    "pages": "10 pages"
+  },
+  {
+    "id": "weighted-singular-matrices",
+    "title": "The Hausdorff and packing dimensions of weighted singular matrices",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/weighted-singular-matrices/",
+    "doi": "10.5281/zenodo.25807011",
+    "keywords": "Preprint 2026-12-30 weighted-singular-matrices 10.5281/zenodo.25807011 Diophantine approximation Weighted singular matrices Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/weighted-singular-matrices/weighted-singular-matrices.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25807011",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/33",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/33/All-Weights.tex"
+    },
+    "pages": "14 pages"
+  },
+  {
+    "id": "single-size-gcd-matrix-criterion",
+    "title": "A single-size GCD matrix criterion for the Riemann hypothesis",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/single-size-gcd-matrix-criterion/",
+    "doi": "10.5281/zenodo.25807007",
+    "keywords": "Preprint 2026-12-30 single-size-gcd-matrix-criterion 10.5281/zenodo.25807007 GCD matrices Riemann hypothesis spectral radius Rayleigh quotient oscillation 11M26 11C20 15A18",
+    "links": {
+      "PDF": "https://research.gounder.com/single-size-gcd-matrix-criterion/single-size-gcd-matrix-criterion.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25807007",
+      "GitHub": "https://github.com/Kohze/single-size-gcd-matrix-criterion"
+    },
+    "pages": "13 pages"
+  },
+  {
+    "id": "cusp-occupation-rigidity",
+    "title": "Cusp occupation and rigidity for weighted matrix trajectories",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/cusp-occupation-rigidity/",
+    "doi": "10.5281/zenodo.25806999",
+    "keywords": "Preprint 2026-12-30 cusp-occupation-rigidity 10.5281/zenodo.25806999 Diophantine approximation Escape of mass Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/cusp-occupation-rigidity/cusp-occupation-rigidity.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806999",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/30",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/30/Occupation-and-Rigidity.tex"
+    },
+    "pages": "8 pages"
+  },
+  {
+    "id": "zeta-zeros-extremal-gal-matrices",
+    "title": "The zeros of the Riemann zeta function from extremal Gál matrices",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/zeta-zeros-extremal-gal-matrices/",
+    "doi": "10.5281/zenodo.25806993",
+    "keywords": "Preprint 2026-12-30 zeta-zeros-extremal-gal-matrices 10.5281/zenodo.25806993 Gál matrices spectral radius zeta zeros Riemann hypothesis Mellin transform 11M26 11C20 11N05",
+    "links": {
+      "PDF": "https://research.gounder.com/zeta-zeros-extremal-gal-matrices/zeta-zeros-extremal-gal-matrices.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806993",
+      "GitHub": "https://github.com/Kohze/zeta-zeros-extremal-gal-matrices"
+    },
+    "pages": "15 pages"
+  },
+  {
+    "id": "airy-corrections-gal-matrices",
+    "title": "Sharp Airy corrections for cube spectra and extremal Gál matrices",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/airy-corrections-gal-matrices/",
+    "doi": "10.5281/zenodo.25806985",
+    "keywords": "Preprint 2026-12-30 airy-corrections-gal-matrices 10.5281/zenodo.25806985 Hamming cube spectral radius Airy function Gál matrices entropy 05C50 11C20 33C10 15A42",
+    "links": {
+      "PDF": "https://research.gounder.com/airy-corrections-gal-matrices/airy-corrections-gal-matrices.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806985",
+      "GitHub": "https://github.com/Kohze/airy-corrections-gal-matrices"
+    },
+    "pages": "15 pages"
+  },
+  {
+    "id": "weighted-escape-of-mass",
+    "title": "Escape of mass for weighted matrices by a middle-rank height estimate",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/weighted-escape-of-mass/",
+    "doi": "10.5281/zenodo.25806979",
+    "keywords": "Preprint 2026-12-30 weighted-escape-of-mass 10.5281/zenodo.25806979 Diophantine approximation Escape of mass Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/weighted-escape-of-mass/weighted-escape-of-mass.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806979",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/29",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/29/Middle-Rank.tex"
+    },
+    "pages": "6 pages"
+  },
+  {
+    "id": "spectral-extrema-cartesian-powers",
+    "title": "Airy and Gaussian limits for spectral extrema on Cartesian powers",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/spectral-extrema-cartesian-powers/",
+    "doi": "10.5281/zenodo.25806977",
+    "keywords": "Preprint 2026-12-30 spectral-extrema-cartesian-powers 10.5281/zenodo.25806977 Cartesian graph powers spectral radius entropy Airy function Gaussian half-spaces 05C50 05C76 33C10 94A17",
+    "links": {
+      "PDF": "https://research.gounder.com/spectral-extrema-cartesian-powers/spectral-extrema-cartesian-powers.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806977",
+      "GitHub": "https://github.com/Kohze/spectral-extrema-cartesian-powers"
+    },
+    "pages": "24 pages"
+  },
+  {
+    "id": "heights-diagonal-flow",
+    "title": "What do the heights determine for a diagonal flow?",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/heights-diagonal-flow/",
+    "doi": "10.5281/zenodo.25806973",
+    "keywords": "Preprint 2026-12-30 heights-diagonal-flow 10.5281/zenodo.25806973 Diophantine approximation Diagonal flows Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/heights-diagonal-flow/heights-diagonal-flow.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806973",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/26",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/26/Directions-and-Heights.tex"
+    },
+    "pages": "10 pages"
+  },
+  {
+    "id": "kleitman-west-line-concentration",
+    "title": "Concentration on lines near complete Johnson families",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/kleitman-west-line-concentration/",
+    "doi": "10.5281/zenodo.25806971",
+    "keywords": "Preprint 2026-12-30 kleitman-west-line-concentration 10.5281/zenodo.25806971 Johnson graphs edge isoperimetry shifted families line concentration cell decomposition 05D05 05C35",
+    "links": {
+      "PDF": "https://research.gounder.com/kleitman-west-line-concentration/kleitman-west-line-concentration.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806971",
+      "GitHub": "https://github.com/Kohze/kleitman-west-line-concentration"
+    },
+    "pages": "9 pages"
+  },
+  {
+    "id": "kleitman-west-clique-extensions",
+    "title": "Optimal clique extensions in Johnson graphs",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/kleitman-west-clique-extensions/",
+    "doi": "10.5281/zenodo.25806967",
+    "keywords": "Preprint 2026-12-30 kleitman-west-clique-extensions 10.5281/zenodo.25806967 Johnson graphs clique extensions shifted families minimal missing tuples edge isoperimetry 05D05 05C35 05C69",
+    "links": {
+      "PDF": "https://research.gounder.com/kleitman-west-clique-extensions/kleitman-west-clique-extensions.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806967",
+      "GitHub": "https://github.com/Kohze/kleitman-west-clique-extensions"
+    },
+    "pages": "6 pages"
+  },
+  {
+    "id": "returning-trajectories",
+    "title": "Returning trajectories and the standard dimension conjecture for diagonal flows",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/returning-trajectories/",
+    "doi": "10.5281/zenodo.25806963",
+    "keywords": "Preprint 2026-12-30 returning-trajectories 10.5281/zenodo.25806963 Diophantine approximation Diagonal flows Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/returning-trajectories/returning-trajectories.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806963",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/25",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/25/Returning-Classes.tex"
+    },
+    "pages": "6 pages"
+  },
+  {
+    "id": "kleitman-west-subexponential",
+    "title": "A subexponential algorithm for the Kleitman–West problem",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/kleitman-west-subexponential/",
+    "doi": "10.5281/zenodo.25806961",
+    "keywords": "Preprint 2026-12-30 kleitman-west-subexponential 10.5281/zenodo.25806961 Johnson graphs Kleitman–West problem shifted families antichains subexponential algorithms 05C85 05D05 05C35",
+    "links": {
+      "PDF": "https://research.gounder.com/kleitman-west-subexponential/kleitman-west-subexponential.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806961",
+      "GitHub": "https://github.com/Kohze/kleitman-west-subexponential"
+    },
+    "pages": "11 pages"
+  },
+  {
+    "id": "kleitman-west-bounded-rank-four",
+    "title": "Bounded frontiers at rank four",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/kleitman-west-bounded-rank-four/",
+    "doi": "10.5281/zenodo.25806957",
+    "keywords": "Preprint 2026-12-30 kleitman-west-bounded-rank-four 10.5281/zenodo.25806957 Johnson graphs rank four shifted families bounded frontiers polynomial search 05D05 05C35 05C85",
+    "links": {
+      "PDF": "https://research.gounder.com/kleitman-west-bounded-rank-four/kleitman-west-bounded-rank-four.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806957",
+      "GitHub": "https://github.com/Kohze/kleitman-west-bounded-rank-four"
+    },
+    "pages": "11 pages"
+  },
+  {
+    "id": "individual-template-classes",
+    "title": "Dimensions of individual template classes for systems of linear forms",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/individual-template-classes/",
+    "doi": "10.5281/zenodo.25806955",
+    "keywords": "Preprint 2026-12-30 individual-template-classes 10.5281/zenodo.25806955 Diophantine approximation Parametric geometry of numbers Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/individual-template-classes/individual-template-classes.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806955",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/17",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/17/Template-Classes.tex"
+    },
+    "pages": "10 pages"
+  },
+  {
+    "id": "kleitman-west-bounded-triples",
+    "title": "Bounded frontiers for optimal triple systems",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/kleitman-west-bounded-triples/",
+    "doi": "10.5281/zenodo.25806949",
+    "keywords": "Preprint 2026-12-30 kleitman-west-bounded-triples 10.5281/zenodo.25806949 Johnson graphs triple systems shifted families bounded frontiers nonisomorphic optimizers 05D05 05C35 05C65",
+    "links": {
+      "PDF": "https://research.gounder.com/kleitman-west-bounded-triples/kleitman-west-bounded-triples.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806949",
+      "GitHub": "https://github.com/Kohze/kleitman-west-bounded-triples"
+    },
+    "pages": "10 pages"
+  },
+  {
+    "id": "kleitman-west-logarithmic-refinement",
+    "title": "Bounded frontiers for shifted Johnson optimizers",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/kleitman-west-logarithmic-refinement/",
+    "doi": "10.5281/zenodo.25806940",
+    "keywords": "Preprint 2026-12-30 kleitman-west-logarithmic-refinement 10.5281/zenodo.25806940 Johnson graphs Kleitman–West problem shifted families bounded frontiers polynomial search 05D05 05C35 05C85",
+    "links": {
+      "PDF": "https://research.gounder.com/kleitman-west-logarithmic-refinement/kleitman-west-logarithmic-refinement.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806940",
+      "GitHub": "https://github.com/Kohze/kleitman-west-logarithmic-refinement"
+    },
+    "pages": "12 pages"
+  },
+  {
+    "id": "kleitman-west-mixed-shapes",
+    "title": "Mixed extremal shapes near complete Johnson families",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/kleitman-west-mixed-shapes/",
+    "doi": "10.5281/zenodo.25806938",
+    "keywords": "Preprint 2026-12-30 kleitman-west-mixed-shapes 10.5281/zenodo.25806938 Johnson graphs edge isoperimetry mixed extremal families shifted diagrams second-order asymptotics 05D05 05C35",
+    "links": {
+      "PDF": "https://research.gounder.com/kleitman-west-mixed-shapes/kleitman-west-mixed-shapes.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806938",
+      "GitHub": "https://github.com/Kohze/kleitman-west-mixed-shapes"
+    },
+    "pages": "8 pages"
+  },
+  {
+    "id": "kleitman-west-common-elements",
+    "title": "Common elements in optimal Johnson families",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/kleitman-west-common-elements/",
+    "doi": "10.5281/zenodo.25806932",
+    "keywords": "Preprint 2026-12-30 kleitman-west-common-elements 10.5281/zenodo.25806932 Johnson graphs common intersection shifting isometric subgraphs edge deficit 05D05 05C35 05C12",
+    "links": {
+      "PDF": "https://research.gounder.com/kleitman-west-common-elements/kleitman-west-common-elements.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806932",
+      "GitHub": "https://github.com/Kohze/kleitman-west-common-elements"
+    },
+    "pages": "8 pages"
+  },
+  {
+    "id": "kleitman-west-sparse-rank-reduction",
+    "title": "Exact rank reduction for sparse Johnson families",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/kleitman-west-sparse-rank-reduction/",
+    "doi": "10.5281/zenodo.25806924",
+    "keywords": "Preprint 2026-12-30 kleitman-west-sparse-rank-reduction 10.5281/zenodo.25806924 Johnson graphs edge isoperimetry rank reduction common elements superadditivity 05D05 05C35",
+    "links": {
+      "PDF": "https://research.gounder.com/kleitman-west-sparse-rank-reduction/kleitman-west-sparse-rank-reduction.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806924",
+      "GitHub": "https://github.com/Kohze/kleitman-west-sparse-rank-reduction"
+    },
+    "pages": "12 pages"
+  },
+  {
+    "id": "kleitman-west-fixed-rank-frequency",
+    "title": "The frequency of signed-order failures at every fixed rank",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/kleitman-west-fixed-rank-frequency/",
+    "doi": "10.5281/zenodo.25806922",
+    "keywords": "Preprint 2026-12-30 kleitman-west-fixed-rank-frequency 10.5281/zenodo.25806922 Johnson graphs Kleitman–West problem signed lexicographic orders fixed rank asymptotic frequency 05D05 05C35",
+    "links": {
+      "PDF": "https://research.gounder.com/kleitman-west-fixed-rank-frequency/kleitman-west-fixed-rank-frequency.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806922",
+      "GitHub": "https://github.com/Kohze/kleitman-west-fixed-rank-frequency"
+    },
+    "pages": "12 pages"
+  },
+  {
+    "id": "kleitman-west-triples-frequency",
+    "title": "How often signed orders fail for triples",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/kleitman-west-triples-frequency/",
+    "doi": "10.5281/zenodo.25806914",
+    "keywords": "Preprint 2026-12-30 kleitman-west-triples-frequency 10.5281/zenodo.25806914 Johnson graphs triple systems signed lexicographic orders edge isoperimetry asymptotic enumeration 05D05 05C35 05C65",
+    "links": {
+      "PDF": "https://research.gounder.com/kleitman-west-triples-frequency/kleitman-west-triples-frequency.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806914",
+      "GitHub": "https://github.com/Kohze/kleitman-west-triples-frequency"
+    },
+    "pages": "7 pages"
+  },
+  {
+    "id": "rare-perturbations-transport",
+    "title": "Rare perturbations of quadratic transport recover the law of a summand",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/rare-perturbations-transport/",
+    "doi": "10.5281/zenodo.25806911",
+    "keywords": "Preprint 2026-12-30 rare-perturbations-transport 10.5281/zenodo.25806911 Central limit theorem Wasserstein distance Optimal transport",
+    "links": {
+      "PDF": "https://research.gounder.com/rare-perturbations-transport/rare-perturbations-transport.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806911",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/8",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/8/Rare-Shifts.tex"
+    },
+    "pages": "14 pages"
+  },
+  {
+    "id": "kleitman-west-star-unions",
+    "title": "Exact nesting near unions of stars in the Kleitman-West problem",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/kleitman-west-star-unions/",
+    "doi": "10.5281/zenodo.25806910",
+    "keywords": "Preprint 2026-12-30 kleitman-west-star-unions 10.5281/zenodo.25806910 Johnson graphs Kleitman–West problem unions of stars nesting spectral stability 05D05 05C35 05C50",
+    "links": {
+      "PDF": "https://research.gounder.com/kleitman-west-star-unions/kleitman-west-star-unions.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806910",
+      "GitHub": "https://github.com/Kohze/kleitman-west-star-unions"
+    },
+    "pages": "7 pages"
+  },
+  {
+    "id": "kleitman-west-repeated-failures",
+    "title": "Repeated failures of signed orders at positive density",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/kleitman-west-repeated-failures/",
+    "doi": "10.5281/zenodo.25806904",
+    "keywords": "Preprint 2026-12-30 kleitman-west-repeated-failures 10.5281/zenodo.25806904 Johnson graphs signed lexicographic orders threshold families cancellation trades 05D05 05C35 05C65",
+    "links": {
+      "PDF": "https://research.gounder.com/kleitman-west-repeated-failures/kleitman-west-repeated-failures.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806904",
+      "GitHub": "https://github.com/Kohze/kleitman-west-repeated-failures"
+    },
+    "pages": "13 pages"
+  },
+  {
+    "id": "lattice-orbits-transport",
+    "title": "Recovering lattice orbits from two transport costs in the central limit theorem",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/lattice-orbits-transport/",
+    "doi": "10.5281/zenodo.25806899",
+    "keywords": "Preprint 2026-12-30 lattice-orbits-transport 10.5281/zenodo.25806899 Central limit theorem Wasserstein distance Optimal transport",
+    "links": {
+      "PDF": "https://research.gounder.com/lattice-orbits-transport/lattice-orbits-transport.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806899",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/7",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/7/Transport-Orbits.tex"
+    },
+    "pages": "26 pages"
+  },
+  {
+    "id": "kleitman-west-dense-recursion",
+    "title": "Exact recursion at positive density in the Kleitman-West problem",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/kleitman-west-dense-recursion/",
+    "doi": "10.5281/zenodo.25806893",
+    "keywords": "Preprint 2026-12-30 kleitman-west-dense-recursion 10.5281/zenodo.25806893 Johnson graphs Kleitman–West problem positive density rank recursion stability 05D05 05C35",
+    "links": {
+      "PDF": "https://research.gounder.com/kleitman-west-dense-recursion/kleitman-west-dense-recursion.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806893",
+      "GitHub": "https://github.com/Kohze/kleitman-west-dense-recursion"
+    },
+    "pages": "9 pages"
+  },
+  {
+    "id": "kleitman-west-triples",
+    "title": "The Kleitman-West problem for triples",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/kleitman-west-triples/",
+    "doi": "10.5281/zenodo.25806891",
+    "keywords": "Preprint 2026-12-30 kleitman-west-triples 10.5281/zenodo.25806891 Kleitman–West problem triple systems Johnson graphs edge isoperimetry exact recurrence 05D05 05C35 05C65",
+    "links": {
+      "PDF": "https://research.gounder.com/kleitman-west-triples/kleitman-west-triples.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806891",
+      "GitHub": "https://github.com/Kohze/kleitman-west-triples"
+    },
+    "pages": "8 pages"
+  },
+  {
+    "id": "least-dilations",
+    "title": "Least dilations on the Dirichlet fibre of the intermediate spectrum",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/least-dilations/",
+    "doi": "10.5281/zenodo.25806889",
+    "keywords": "Preprint 2026-12-30 least-dilations 10.5281/zenodo.25806889 Diophantine approximation Intermediate exponents Geometry of numbers",
+    "links": {
+      "PDF": "https://research.gounder.com/least-dilations/least-dilations.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806889",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/5",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/5/Open-Dilation.tex"
+    },
+    "pages": "22 pages"
+  },
+  {
+    "id": "kleitman-west-signed-orders",
+    "title": "When every signed lexicographic order loses on the middle slice",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/kleitman-west-signed-orders/",
+    "doi": "10.5281/zenodo.25806883",
+    "keywords": "Preprint 2026-12-30 kleitman-west-signed-orders 10.5281/zenodo.25806883 Johnson graphs middle slice signed lexicographic orders edge isoperimetry optimality certificates 05D05 05C35 05C85",
+    "links": {
+      "PDF": "https://research.gounder.com/kleitman-west-signed-orders/kleitman-west-signed-orders.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806883",
+      "GitHub": "https://github.com/Kohze/kleitman-west-signed-orders"
+    },
+    "pages": "10 pages"
+  },
+  {
+    "id": "sparse-prime-sets",
+    "title": "Sparse prime sets determine almost every real number up to rational affine maps",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/sparse-prime-sets/",
+    "doi": "10.5281/zenodo.25806881",
+    "keywords": "Preprint 2026-12-30 sparse-prime-sets 10.5281/zenodo.25806881 Diophantine approximation Prime divisibility Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/sparse-prime-sets/sparse-prime-sets.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806881",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/38",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/38/Sparse-Primes.tex"
+    },
+    "pages": "7 pages"
+  },
+  {
+    "id": "kleitman-west-between-stars",
+    "title": "Between consecutive full stars in the Kleitman-West problem",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/kleitman-west-between-stars/",
+    "doi": "10.5281/zenodo.25806879",
+    "keywords": "Preprint 2026-12-30 kleitman-west-between-stars 10.5281/zenodo.25806879 Johnson graphs edge isoperimetry full stars Takagi function stability 05C35 05D05",
+    "links": {
+      "PDF": "https://research.gounder.com/kleitman-west-between-stars/kleitman-west-between-stars.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806879",
+      "GitHub": "https://github.com/Kohze/kleitman-west-between-stars"
+    },
+    "pages": "21 pages"
+  },
+  {
+    "id": "kleitman-west-stability",
+    "title": "Stability and sharp deficits for the Kleitman-West problem",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/kleitman-west-stability/",
+    "doi": "10.5281/zenodo.25806875",
+    "keywords": "Preprint 2026-12-30 kleitman-west-stability 10.5281/zenodo.25806875 Johnson graphs Kleitman–West problem quantitative stability edge deficit compressions 05D05 05C35 05C50",
+    "links": {
+      "PDF": "https://research.gounder.com/kleitman-west-stability/kleitman-west-stability.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806875",
+      "GitHub": "https://github.com/Kohze/kleitman-west-stability"
+    },
+    "pages": "11 pages"
+  },
+  {
+    "id": "sharp-boundaries-johnson-graphs",
+    "title": "Sharp boundary estimates on the slice",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/sharp-boundaries-johnson-graphs/",
+    "doi": "10.5281/zenodo.25806873",
+    "keywords": "Preprint 2026-12-30 sharp-boundaries-johnson-graphs 10.5281/zenodo.25806873 Johnson graphs edge boundary relative entropy biased cube small-set expansion 05C35 05D05 94A17",
+    "links": {
+      "PDF": "https://research.gounder.com/sharp-boundaries-johnson-graphs/sharp-boundaries-johnson-graphs.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806873",
+      "GitHub": "https://github.com/Kohze/sharp-boundaries-johnson-graphs"
+    },
+    "pages": "12 pages"
+  },
+  {
+    "id": "standard-dimension-solan",
+    "title": "Standard dimension of trajectory sets and a conjecture of Solan",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/standard-dimension-solan/",
+    "doi": "10.5281/zenodo.25806871",
+    "keywords": "Preprint 2026-12-30 standard-dimension-solan 10.5281/zenodo.25806871 Diophantine approximation Diagonal flows Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/standard-dimension-solan/standard-dimension-solan.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806871",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/24",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/24/Standard-Dimension.tex"
+    },
+    "pages": "6 pages"
+  },
+  {
+    "id": "kleitman-west-uniform-quadratic-range",
+    "title": "The Kleitman-West problem in a uniform quadratic range",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/kleitman-west-uniform-quadratic-range/",
+    "doi": "10.5281/zenodo.25806869",
+    "keywords": "Preprint 2026-12-30 kleitman-west-uniform-quadratic-range 10.5281/zenodo.25806869 Johnson graphs Kleitman–West problem lexicographic order edge isoperimetry second extremal value 05D05 05C35",
+    "links": {
+      "PDF": "https://research.gounder.com/kleitman-west-uniform-quadratic-range/kleitman-west-uniform-quadratic-range.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806869",
+      "GitHub": "https://github.com/Kohze/kleitman-west-uniform-quadratic-range"
+    },
+    "pages": "11 pages"
+  },
+  {
+    "id": "kleitman-west-binomial-bound",
+    "title": "A sharp binomial bound for the Kleitman-West problem",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/kleitman-west-binomial-bound/",
+    "doi": "10.5281/zenodo.25806863",
+    "keywords": "Preprint 2026-12-30 kleitman-west-binomial-bound 10.5281/zenodo.25806863 Johnson graphs Kleitman–West problem binomial inequality shifting equality cases 05D05 05C35",
+    "links": {
+      "PDF": "https://research.gounder.com/kleitman-west-binomial-bound/kleitman-west-binomial-bound.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806863",
+      "GitHub": "https://github.com/Kohze/kleitman-west-binomial-bound"
+    },
+    "pages": "9 pages"
+  },
+  {
+    "id": "kleitman-west-all-ranks",
+    "title": "The Kleitman-West problem at all ranks and sizes",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/kleitman-west-all-ranks/",
+    "doi": "10.5281/zenodo.25806859",
+    "keywords": "Preprint 2026-12-30 kleitman-west-all-ranks 10.5281/zenodo.25806859 Johnson graphs Kleitman–West problem edge isoperimetry entropy uniform asymptotics 05C35 05D05 94A17",
+    "links": {
+      "PDF": "https://research.gounder.com/kleitman-west-all-ranks/kleitman-west-all-ranks.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806859",
+      "GitHub": "https://github.com/Kohze/kleitman-west-all-ranks"
+    },
+    "pages": "10 pages"
+  },
+  {
+    "id": "hamming-ball-transition",
+    "title": "The Hamming ball transition for products of symmetric sets",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/hamming-ball-transition/",
+    "doi": "10.5281/zenodo.25806857",
+    "keywords": "Preprint 2026-12-30 hamming-ball-transition 10.5281/zenodo.25806857 Hamming balls spectral radius Cartesian products Krawtchouk polynomials Airy function 05C50 05C76 33C10",
+    "links": {
+      "PDF": "https://research.gounder.com/hamming-ball-transition/hamming-ball-transition.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806857",
+      "GitHub": "https://github.com/Kohze/hamming-ball-transition"
+    },
+    "pages": "21 pages"
+  },
+  {
+    "id": "hamming-balls-linear-radii",
+    "title": "Exact spectral optimality of Hamming balls at linear radii",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/hamming-balls-linear-radii/",
+    "doi": "10.5281/zenodo.25806853",
+    "keywords": "Preprint 2026-12-30 hamming-balls-linear-radii 10.5281/zenodo.25806853 Hamming balls spectral radius discrete Faber–Krahn inequality harmonic chains stability 05C50 05C35 05D05",
+    "links": {
+      "PDF": "https://research.gounder.com/hamming-balls-linear-radii/hamming-balls-linear-radii.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806853",
+      "GitHub": "https://github.com/Kohze/hamming-balls-linear-radii"
+    },
+    "pages": "35 pages"
+  },
+  {
+    "id": "hamming-balls-below-half",
+    "title": "Spectral optimality of Hamming balls below half the dimension",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-30",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/hamming-balls-below-half/",
+    "doi": "10.5281/zenodo.25806841",
+    "keywords": "Preprint 2026-12-30 hamming-balls-below-half 10.5281/zenodo.25806841 Hamming balls spectral radius binary cube quantitative stability edge isoperimetry 05C50 05C35 05D05",
+    "links": {
+      "PDF": "https://research.gounder.com/hamming-balls-below-half/hamming-balls-below-half.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806841",
+      "GitHub": "https://github.com/Kohze/hamming-balls-below-half"
+    },
+    "pages": "34 pages"
+  },
+  {
+    "id": "critical-directions-empty-subsequences",
+    "title": "Which critical directions can have empty subsequences of primitive points?",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-29",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/critical-directions-empty-subsequences/",
+    "doi": "10.5281/zenodo.25806944",
+    "keywords": "Preprint 2026-12-29 critical-directions-empty-subsequences 10.5281/zenodo.25806944 Diophantine approximation Primitive lattice points Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/critical-directions-empty-subsequences/critical-directions-empty-subsequences.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806944",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/16",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/16/Critical-Directions.tex"
+    },
+    "pages": "13 pages"
+  },
+  {
+    "id": "prescribed-accuracy-minima",
+    "title": "The dimension of directions with successive minima prescribed to a given accuracy",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-29",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/prescribed-accuracy-minima/",
+    "doi": "10.5281/zenodo.25806936",
+    "keywords": "Preprint 2026-12-29 prescribed-accuracy-minima 10.5281/zenodo.25806936 Diophantine approximation Successive minima Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/prescribed-accuracy-minima/prescribed-accuracy-minima.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806936",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/14",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/14/Accuracy.tex"
+    },
+    "pages": "9 pages"
+  },
+  {
+    "id": "limiting-trajectories-minima",
+    "title": "Hausdorff and packing dimension from limiting trajectories of successive minima",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-29",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/limiting-trajectories-minima/",
+    "doi": "10.5281/zenodo.25806926",
+    "keywords": "Preprint 2026-12-29 limiting-trajectories-minima 10.5281/zenodo.25806926 Diophantine approximation Successive minima Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/limiting-trajectories-minima/limiting-trajectories-minima.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806926",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/12",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/12/Trajectory-Dimension.tex"
+    },
+    "pages": "11 pages"
+  },
+  {
+    "id": "successive-minima-recurrence",
+    "title": "Recurrence and logarithmic frequencies of successive minima",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-29",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/successive-minima-recurrence/",
+    "doi": "10.5281/zenodo.25806920",
+    "keywords": "Preprint 2026-12-29 successive-minima-recurrence 10.5281/zenodo.25806920 Diophantine approximation Successive minima Geometry of numbers",
+    "links": {
+      "PDF": "https://research.gounder.com/successive-minima-recurrence/successive-minima-recurrence.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806920",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/11",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/11/Recurrence.tex"
+    },
+    "pages": "11 pages"
+  },
+  {
+    "id": "prime-divisible-grids",
+    "title": "Counting rational approximations on prime-divisible grids",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-29",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/prime-divisible-grids/",
+    "doi": "10.5281/zenodo.25806865",
+    "keywords": "Preprint 2026-12-29 prime-divisible-grids 10.5281/zenodo.25806865 Diophantine approximation Prime divisibility Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/prime-divisible-grids/prime-divisible-grids.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806865",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/9",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/9/Prime-Grids.tex"
+    },
+    "pages": "17 pages"
+  },
+  {
+    "id": "all-prime-mixed-approximation",
+    "title": "Exact ordinary and mixed approximation at all primes",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-29",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/all-prime-mixed-approximation/",
+    "doi": "10.5281/zenodo.25806851",
+    "keywords": "Preprint 2026-12-29 all-prime-mixed-approximation 10.5281/zenodo.25806851 Diophantine approximation Mixed approximation Hausdorff dimension",
+    "links": {
+      "PDF": "https://research.gounder.com/all-prime-mixed-approximation/all-prime-mixed-approximation.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25806851",
+      "GitHub": "https://github.com/Kohze/approximation-and-transport-2026-12-29/tree/v1.52.2/preprints/1",
+      "LaTeX": "https://github.com/Kohze/approximation-and-transport-2026-12-29/blob/v1.52.2/preprints/1/Exact-Mixed.tex"
+    },
+    "pages": "11 pages"
+  },
+  {
+    "id": "annotation-stability-rankings",
+    "title": "The choice of starting gene pairs can reverse the stability ranking of two annotations",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-28",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/annotation-stability-rankings/",
+    "doi": "10.5281/zenodo.25732234",
+    "keywords": "Preprint 2026-12-28 annotation-stability-rankings 10.5281/zenodo.25732234 GENCODE gene annotation stability selection RNA sequencing",
+    "links": {
+      "PDF": "https://research.gounder.com/annotation-stability-rankings/annotation-stability-rankings.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25732234",
+      "GitHub": "https://github.com/Kohze/annotation-stability-rankings/releases/tag/preprint-2026-12-29-disclosure"
+    },
+    "pages": "9 pages"
+  },
+  {
+    "id": "strand-mixing-sensitivity",
+    "title": "Which gene-pair reversals withstand uneven strand mixing?",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-28",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/strand-mixing-sensitivity/",
+    "doi": "10.5281/zenodo.25732232",
+    "keywords": "Preprint 2026-12-28 strand-mixing-sensitivity 10.5281/zenodo.25732232 RNA sequencing strand specificity gene annotation sensitivity analysis",
+    "links": {
+      "PDF": "https://research.gounder.com/strand-mixing-sensitivity/strand-mixing-sensitivity.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25732232",
+      "GitHub": "https://github.com/Kohze/strand-mixing-sensitivity/releases/tag/preprint-2026-12-29-disclosure"
+    },
+    "pages": "9 pages"
+  },
+  {
+    "id": "blood-atlas-detection-depth",
+    "title": "Cell sampling limits the recurrence of depth-sensitive gene pairs across blood atlases",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-28",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/blood-atlas-detection-depth/",
+    "doi": "10.5281/zenodo.25732229",
+    "keywords": "Preprint 2026-12-28 blood-atlas-detection-depth 10.5281/zenodo.25732229 single-cell RNA sequencing blood cell sampling detection depth",
+    "links": {
+      "PDF": "https://research.gounder.com/blood-atlas-detection-depth/blood-atlas-detection-depth.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25732229",
+      "GitHub": "https://github.com/Kohze/blood-atlas-detection-depth/releases/tag/preprint-2026-12-29-disclosure"
+    },
+    "pages": "9 pages"
+  },
+  {
+    "id": "reference-weighting-invariance",
+    "title": "Reference weighting can change the order of molecular effects when only the units change",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-28",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/reference-weighting-invariance/",
+    "doi": "10.5281/zenodo.25732227",
+    "keywords": "Preprint 2026-12-28 reference-weighting-invariance 10.5281/zenodo.25732227 reference materials batch correction scale invariance gene expression proteomics",
+    "links": {
+      "PDF": "https://research.gounder.com/reference-weighting-invariance/reference-weighting-invariance.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25732227",
+      "GitHub": "https://github.com/Kohze/reference-weighting-invariance/releases/tag/preprint-2026-12-29-disclosure"
+    },
+    "pages": "12 pages"
+  },
+  {
+    "id": "annotation-reversal-gene-sets",
+    "title": "A set of 231 genes covers 19 million reversals in relative expression across annotations",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-28",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/annotation-reversal-gene-sets/",
+    "doi": "10.5281/zenodo.25732220",
+    "keywords": "Preprint 2026-12-28 annotation-reversal-gene-sets 10.5281/zenodo.25732220 gene annotation relative expression RNA sequencing gene sets GTEx",
+    "links": {
+      "PDF": "https://research.gounder.com/annotation-reversal-gene-sets/annotation-reversal-gene-sets.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25732220",
+      "GitHub": "https://github.com/Kohze/annotation-reversal-gene-sets/releases/tag/preprint-2026-12-29-disclosure"
+    },
+    "pages": "11 pages"
+  },
+  {
+    "id": "paired-forecast-validation",
+    "title": "Holding out two people together changes the validation score of identical forecasts",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-28",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/paired-forecast-validation/",
+    "doi": "10.5281/zenodo.25732217",
+    "keywords": "Preprint 2026-12-28 paired-forecast-validation 10.5281/zenodo.25732217 cross-validation paired forecasts data leakage gene expression",
+    "links": {
+      "PDF": "https://research.gounder.com/paired-forecast-validation/paired-forecast-validation.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25732217",
+      "GitHub": "https://github.com/Kohze/paired-forecast-validation/releases/tag/preprint-2026-12-29-disclosure"
+    },
+    "pages": "9 pages"
+  },
+  {
+    "id": "calibration-reuse-replication",
+    "title": "Reusing calibration readings can raise or lower apparent replication across sequencing sites",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-28",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/calibration-reuse-replication/",
+    "doi": "10.5281/zenodo.25732215",
+    "keywords": "Preprint 2026-12-28 calibration-reuse-replication 10.5281/zenodo.25732215 calibration replication reference materials RNA sequencing proteomics",
+    "links": {
+      "PDF": "https://research.gounder.com/calibration-reuse-replication/calibration-reuse-replication.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25732215",
+      "GitHub": "https://github.com/Kohze/calibration-reuse-replication/releases/tag/preprint-2026-12-29-disclosure"
+    },
+    "pages": "9 pages"
+  },
+  {
+    "id": "selective-rna-verification",
+    "title": "Verifying reversals in RNA measurements without rebuilding the expression table",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-28",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/selective-rna-verification/",
+    "doi": "10.5281/zenodo.25732213",
+    "keywords": "Preprint 2026-12-28 selective-rna-verification 10.5281/zenodo.25732213 RNA sequencing gene annotation selective verification coverage BigWig",
+    "links": {
+      "PDF": "https://research.gounder.com/selective-rna-verification/selective-rna-verification.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25732213",
+      "GitHub": "https://github.com/Kohze/selective-rna-verification/releases/tag/preprint-2026-12-29-disclosure"
+    },
+    "pages": "12 pages"
+  },
+  {
+    "id": "epic-v2-probe-coverage",
+    "title": "Cell-line detection scores predict missing DNA methylation measurements in epidermis and archived lymphoid tissue",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-27",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/epic-v2-probe-coverage/",
+    "doi": "10.5281/zenodo.25697278",
+    "keywords": "Preprint 2026-12-27 epic-v2-probe-coverage 10.5281/zenodo.25697278 DNA methylation EPIC v2 detection missing data epidermis lymphoma probe selection",
+    "links": {
+      "PDF": "https://research.gounder.com/epic-v2-probe-coverage/epic-v2-probe-coverage.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25697278",
+      "GitHub": "https://github.com/Kohze/epic-v2-probe-coverage/releases/tag/preprint-2026-12-29-disclosure"
+    },
+    "pages": "11 pages"
+  },
+  {
+    "id": "human-skin-h3k9-ageing",
+    "title": "Genomic distance and window selection shape associations between H3K9 reference profiles and methylation in ageing human skin",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-27",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/human-skin-h3k9-ageing/",
+    "doi": "10.5281/zenodo.25697276",
+    "keywords": "Preprint 2026-12-27 human-skin-h3k9-ageing 10.5281/zenodo.25697276 epidermal ageing H3K9me3 H3K9me1 DNA methylation chromatin genomic distance",
+    "links": {
+      "PDF": "https://research.gounder.com/human-skin-h3k9-ageing/human-skin-h3k9-ageing.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25697276",
+      "GitHub": "https://github.com/Kohze/human-skin-h3k9-ageing/releases/tag/preprint-2026-12-29-disclosure"
+    },
+    "pages": "20 pages"
+  },
+  {
+    "id": "mouse-skin-spatial-averaging",
+    "title": "Spatial averaging changes how sequence and chromatin predict methylation differences in mouse skin",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-27",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/mouse-skin-spatial-averaging/",
+    "doi": "10.5281/zenodo.25697274",
+    "keywords": "Preprint 2026-12-27 mouse-skin-spatial-averaging 10.5281/zenodo.25697274 epidermis ageing inflammatory memory DNA methylation H3K9me2 spatial averaging",
+    "links": {
+      "PDF": "https://research.gounder.com/mouse-skin-spatial-averaging/mouse-skin-spatial-averaging.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25697274",
+      "GitHub": "https://github.com/Kohze/mouse-skin-spatial-averaging/releases/tag/preprint-2026-12-29-disclosure"
+    },
+    "pages": "20 pages"
+  },
+  {
+    "id": "yeast-uorf-boundaries",
+    "title": "How often do yeast messenger RNAs carry an upstream reading frame?",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-24",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/yeast-uorf-boundaries/",
+    "doi": "10.5281/zenodo.25598320",
+    "keywords": "Preprint 2026-12-24 yeast-uorf-boundaries 10.5281/zenodo.25598320 transcript boundaries upstream open reading frames TIF-seq long-read sequencing Saccharomyces cerevisiae",
+    "links": {
+      "PDF": "https://research.gounder.com/yeast-uorf-boundaries/yeast-uorf-boundaries.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25598320",
+      "GitHub": "https://github.com/Kohze/yeast-uorf-boundaries/releases/tag/preprint-2026-12-29"
+    },
+    "pages": "17 pages"
+  },
+  {
+    "id": "mouse-isoform-translation",
+    "title": "Transcript length and shared loci predict isoform translation scores in mouse muscle",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-24",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/mouse-isoform-translation/",
+    "doi": "10.5281/zenodo.25598288",
+    "keywords": "Preprint 2026-12-24 mouse-isoform-translation 10.5281/zenodo.25598288 polysome profiling isoform translation untranslated regions transcript length mouse muscle predictive validation",
+    "links": {
+      "PDF": "https://research.gounder.com/mouse-isoform-translation/mouse-isoform-translation.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25598288",
+      "GitHub": "https://github.com/Kohze/mouse-isoform-translation/releases/tag/preprint-2026-12-29"
+    },
+    "pages": "21 pages"
+  },
+  {
+    "id": "uorf-scanning-mixtures",
+    "title": "When can ordered scanning and mixtures of independent inhibitors explain the same translation responses?",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-24",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/uorf-scanning-mixtures/",
+    "doi": "10.5281/zenodo.25598277",
+    "keywords": "Preprint 2026-12-24 uorf-scanning-mixtures 10.5281/zenodo.25598277 upstream open reading frames ribosome scanning translation initiation reinitiation identifiability reporter assays",
+    "links": {
+      "PDF": "https://research.gounder.com/uorf-scanning-mixtures/uorf-scanning-mixtures.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25598277",
+      "GitHub": "https://github.com/Kohze/uorf-scanning-mixtures/releases/tag/preprint-2026-12-29"
+    },
+    "pages": "28 pages"
+  },
+  {
+    "id": "yeast-aug-inclusion",
+    "title": "Transcript inclusion and the depletion of AUG-forming variants in yeast leaders",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-24",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/yeast-aug-inclusion/",
+    "doi": "10.5281/zenodo.25585075",
+    "keywords": "Preprint 2026-12-24 yeast-aug-inclusion 10.5281/zenodo.25585075 population genetics upstream AUGs transcript inclusion transcription start sites Saccharomyces cerevisiae",
+    "links": {
+      "PDF": "https://research.gounder.com/yeast-aug-inclusion/yeast-aug-inclusion.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25585075",
+      "GitHub": "https://github.com/Kohze/yeast-aug-inclusion/releases/tag/preprint-2026-12-29-disclosure"
+    },
+    "pages": "20 pages"
+  },
+  {
+    "id": "shared-rna-measurements",
+    "title": "Reusing coding RNA can reverse the measured association between transcript leaders and ribosome occupancy",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-24",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/shared-rna-measurements/",
+    "doi": "10.5281/zenodo.25585071",
+    "keywords": "Preprint 2026-12-24 shared-rna-measurements 10.5281/zenodo.25585071 ribosome profiling coding RNA shared denominators nonsense-mediated decay replicate dependence",
+    "links": {
+      "PDF": "https://research.gounder.com/shared-rna-measurements/shared-rna-measurements.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25585071",
+      "GitHub": "https://github.com/Kohze/shared-rna-measurements/releases/tag/preprint-2026-12-29"
+    },
+    "pages": "12 pages"
+  },
+  {
+    "id": "lbr-tm7sf2",
+    "title": "Medium restoration and simvastatin shift the LBR/TM7SF2 RNA ratio in opposite directions",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-21",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/lbr-tm7sf2/",
+    "doi": "10.5281/zenodo.25498239",
+    "keywords": "Zenodo 2026-12-21 lbr-tm7sf2 10.5281/zenodo.25498239 lamin B receptor TM7SF2 sterol Δ14-reductase E2F1 cell-cycle re-entry simvastatin cholesterol synthesis",
+    "links": {
+      "PDF": "https://research.gounder.com/lbr-tm7sf2/lbr-tm7sf2.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25498239",
+      "GitHub": "https://github.com/Kohze/lbr-tm7sf2/releases/tag/preprint-2026-12-29-disclosure"
+    },
+    "pages": "22 pages"
+  },
+  {
+    "id": "short-exon-sequence-audit",
+    "title": "Short-exon calls in mouse cortex diverge from the sequence of the original reads",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-21",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/short-exon-sequence-audit/",
+    "doi": "10.5281/zenodo.25498237",
+    "keywords": "Zenodo 2026-12-21 short-exon-sequence-audit 10.5281/zenodo.25498237 Nanopore exon inclusion microexons alternative splicing mouse cortex long reads identification bounds",
+    "links": {
+      "PDF": "https://research.gounder.com/short-exon-sequence-audit/short-exon-sequence-audit.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25498237",
+      "GitHub": "https://github.com/Kohze/short-exon-sequence-audit/releases/tag/preprint-2026-12-29-disclosure"
+    },
+    "pages": "16 pages"
+  },
+  {
+    "id": "wasserstein-cancellation",
+    "title": "Cancellation across Wasserstein orders in the central limit theorem",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-22",
+    "venue": "Report",
+    "url": "https://research.gounder.com/wasserstein-cancellation/",
+    "doi": "10.5281/zenodo.25507467",
+    "keywords": "Published research report 22 December 2026 2026-12-22 central limit theorem Wasserstein distance Diophantine approximation exact asymptotics inverse problems log-periodic tails transport",
+    "links": {
+      "PDF": "https://research.gounder.com/wasserstein-cancellation/wasserstein-cancellation.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25507467",
+      "GitHub": "https://github.com/Kohze/wasserstein-cancellation/releases/tag/v1.0.1"
+    },
+    "pages": "50 pages"
+  },
+  {
+    "id": "polynomial-rates-exact-transport",
+    "title": "Polynomial rates and exact costs in the multivariate central limit theorem",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-22",
+    "venue": "Report",
+    "url": "https://research.gounder.com/polynomial-rates-exact-transport/",
+    "doi": "10.5281/zenodo.25507583",
+    "keywords": "Published research report 22 December 2026 2026-12-22 central limit theorem Wasserstein distance Gaussian approximation lattice laws Edgeworth expansion optimal transport transport",
+    "links": {
+      "PDF": "https://research.gounder.com/polynomial-rates-exact-transport/polynomial-rates-exact-transport.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25507583",
+      "GitHub": "https://github.com/Kohze/polynomial-rates-exact-transport/releases/tag/v1.0.1"
+    },
+    "pages": "35 pages"
+  },
+  {
+    "id": "golden-ratio-transport-threshold",
+    "title": "The golden-ratio threshold and its rational approximations",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-22",
+    "venue": "Report",
+    "url": "https://research.gounder.com/golden-ratio-transport-threshold/",
+    "doi": "10.5281/zenodo.25504538",
+    "keywords": "Published research report 22 December 2026 2026-12-22 Gaussian approximation golden ratio interval arithmetic rational approximation transport",
+    "links": {
+      "PDF": "https://research.gounder.com/golden-ratio-transport-threshold/golden-ratio-transport-threshold.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25504538",
+      "GitHub": "https://github.com/Kohze/golden-ratio-transport-threshold/releases/tag/v1.1.1"
+    },
+    "pages": "4 pages"
+  },
+  {
+    "id": "golden-threshold-logarithmic-mean",
+    "title": "The golden-ratio cancellation threshold and the logarithmic mean",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-22",
+    "venue": "Report",
+    "url": "https://research.gounder.com/golden-threshold-logarithmic-mean/",
+    "doi": "10.5281/zenodo.25504865",
+    "keywords": "Published research report 22 December 2026 2026-12-22 central limit theorem quadratic Wasserstein distance heavy tails golden ratio transport",
+    "links": {
+      "PDF": "https://research.gounder.com/golden-threshold-logarithmic-mean/golden-threshold-logarithmic-mean.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25504865",
+      "GitHub": "https://github.com/Kohze/golden-threshold-logarithmic-mean/releases/tag/v1.1.1"
+    },
+    "pages": "7 pages"
+  },
+  {
+    "id": "scalar-transport-spectrum",
+    "title": "Exact scalar transport and the distribution of central limit errors",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-22",
+    "venue": "Report",
+    "url": "https://research.gounder.com/scalar-transport-spectrum/",
+    "doi": "10.5281/zenodo.25504971",
+    "keywords": "Published research report 22 December 2026 2026-12-22 arithmetic distributions quantiles logarithm laws Wasserstein distance transport",
+    "links": {
+      "PDF": "https://research.gounder.com/scalar-transport-spectrum/scalar-transport-spectrum.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25504971",
+      "GitHub": "https://github.com/Kohze/scalar-transport-spectrum/releases/tag/v1.1.1"
+    },
+    "pages": "20 pages"
+  },
+  {
+    "id": "transport-spectra-accumulation",
+    "title": "The first accumulation point of two transport spectra",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-22",
+    "venue": "Report",
+    "url": "https://research.gounder.com/transport-spectra-accumulation/",
+    "doi": "10.5281/zenodo.25505178",
+    "keywords": "Published research report 22 December 2026 2026-12-22 continued fractions Wasserstein distance Lagrange spectrum Hausdorff dimension transport",
+    "links": {
+      "PDF": "https://research.gounder.com/transport-spectra-accumulation/transport-spectra-accumulation.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25505178",
+      "GitHub": "https://github.com/Kohze/transport-spectra-accumulation/releases/tag/v1.1.1"
+    },
+    "pages": "22 pages"
+  },
+  {
+    "id": "independent-array-transport",
+    "title": "Rates and exact transport costs for independent arrays",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-22",
+    "venue": "Report",
+    "url": "https://research.gounder.com/independent-array-transport/",
+    "doi": "10.5281/zenodo.25504879",
+    "keywords": "Published research report 22 December 2026 2026-12-22 central limit theorem transport distance triangular arrays Edgeworth approximation transport",
+    "links": {
+      "PDF": "https://research.gounder.com/independent-array-transport/independent-array-transport.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25504879",
+      "GitHub": "https://github.com/Kohze/independent-array-transport/releases/tag/v1.0.1"
+    },
+    "pages": "23 pages"
+  },
+  {
+    "id": "projection-loss-clt",
+    "title": "Projection loss in the finite-support central limit theorem",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-22",
+    "venue": "Report",
+    "url": "https://research.gounder.com/projection-loss-clt/",
+    "doi": "10.5281/zenodo.25504867",
+    "keywords": "Published research report 22 December 2026 2026-12-22 Wasserstein distance projections finite support Diophantine approximation transport",
+    "links": {
+      "PDF": "https://research.gounder.com/projection-loss-clt/projection-loss-clt.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25504867",
+      "GitHub": "https://github.com/Kohze/projection-loss-clt/releases/tag/v1.0.1"
+    },
+    "pages": "16 pages"
+  },
+  {
+    "id": "typical-projection-loss",
+    "title": "Typical projection loss and Gaussian limits of optimal transport displacements",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-22",
+    "venue": "Report",
+    "url": "https://research.gounder.com/typical-projection-loss/",
+    "doi": "10.5281/zenodo.25504871",
+    "keywords": "Published research report 22 December 2026 2026-12-22 projections optimal couplings lattice dynamics central limit theorem transport",
+    "links": {
+      "PDF": "https://research.gounder.com/typical-projection-loss/typical-projection-loss.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25504871",
+      "GitHub": "https://github.com/Kohze/typical-projection-loss/releases/tag/v1.0.1"
+    },
+    "pages": "14 pages"
+  },
+  {
+    "id": "ordered-gaussian-costs",
+    "title": "Ordered Gaussian costs in the finite-support central limit theorem",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-22",
+    "venue": "Report",
+    "url": "https://research.gounder.com/ordered-gaussian-costs/",
+    "doi": "10.5281/zenodo.25504884",
+    "keywords": "Published research report 22 December 2026 2026-12-22 Gaussian couplings conditional distributions Wasserstein distance finite support transport",
+    "links": {
+      "PDF": "https://research.gounder.com/ordered-gaussian-costs/ordered-gaussian-costs.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25504884",
+      "GitHub": "https://github.com/Kohze/ordered-gaussian-costs/releases/tag/v1.0.1"
+    },
+    "pages": "17 pages"
+  },
+  {
+    "id": "two-scale-vector-transport",
+    "title": "An exact two-scale formula for finite-support transport costs",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-22",
+    "venue": "Report",
+    "url": "https://research.gounder.com/two-scale-vector-transport/",
+    "doi": "10.5281/zenodo.25505011",
+    "keywords": "Published research report 22 December 2026 2026-12-22 optimal transport multiscale limits central limit theorem compact groups transport",
+    "links": {
+      "PDF": "https://research.gounder.com/two-scale-vector-transport/two-scale-vector-transport.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25505011",
+      "GitHub": "https://github.com/Kohze/two-scale-vector-transport/releases/tag/v1.0.1"
+    },
+    "pages": "19 pages"
+  },
+  {
+    "id": "amplified-transport-costs",
+    "title": "Exact transport costs for amplified central limit errors",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-22",
+    "venue": "Report",
+    "url": "https://research.gounder.com/amplified-transport-costs/",
+    "doi": "10.5281/zenodo.25505016",
+    "keywords": "Published research report 22 December 2026 2026-12-22 central limit theorem Gaussian random measures martingale couplings transport costs transport",
+    "links": {
+      "PDF": "https://research.gounder.com/amplified-transport-costs/amplified-transport-costs.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25505016",
+      "GitHub": "https://github.com/Kohze/amplified-transport-costs/releases/tag/v1.0.1"
+    },
+    "pages": "29 pages"
+  },
+  {
+    "id": "transport-extremes",
+    "title": "Extreme values and stable laws for finite-support transport costs",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-22",
+    "venue": "Report",
+    "url": "https://research.gounder.com/transport-extremes/",
+    "doi": "10.5281/zenodo.25505022",
+    "keywords": "Published research report 22 December 2026 2026-12-22 extreme values stable laws Poisson processes lattice dynamics transport costs transport",
+    "links": {
+      "PDF": "https://research.gounder.com/transport-extremes/transport-extremes.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25505022",
+      "GitHub": "https://github.com/Kohze/transport-extremes/releases/tag/v1.0.1"
+    },
+    "pages": "44 pages"
+  },
+  {
+    "id": "transport-periods-number-fields",
+    "title": "Almost periodic transport costs and number fields",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-22",
+    "venue": "Report",
+    "url": "https://research.gounder.com/transport-periods-number-fields/",
+    "doi": "10.5281/zenodo.25505111",
+    "keywords": "Published research report 22 December 2026 2026-12-22 almost periodic functions transport costs algebraic number fields inverse problems transport",
+    "links": {
+      "PDF": "https://research.gounder.com/transport-periods-number-fields/transport-periods-number-fields.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25505111",
+      "GitHub": "https://github.com/Kohze/transport-periods-number-fields/releases/tag/v1.0.1"
+    },
+    "pages": "35 pages"
+  },
+  {
+    "id": "sharp-moment-atom-counts",
+    "title": "Sharp atom counts for moment matching and Gaussian transport",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-22",
+    "venue": "Report",
+    "url": "https://research.gounder.com/sharp-moment-atom-counts/",
+    "doi": "10.5281/zenodo.25505130",
+    "keywords": "Published research report 22 December 2026 2026-12-22 positive cubature moment matching optimal transport lattice representations transport",
+    "links": {
+      "PDF": "https://research.gounder.com/sharp-moment-atom-counts/sharp-moment-atom-counts.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25505130",
+      "GitHub": "https://github.com/Kohze/sharp-moment-atom-counts/releases/tag/v1.0.1"
+    },
+    "pages": "53 pages"
+  },
+  {
+    "id": "simultaneous-hall-rays",
+    "title": "Simultaneous Hall rays for weighted lattice sums",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-22",
+    "venue": "Report",
+    "url": "https://research.gounder.com/simultaneous-hall-rays/",
+    "doi": "10.5281/zenodo.25505259",
+    "keywords": "Published research report 22 December 2026 2026-12-22 Lagrange spectrum continued fractions lattice sums Hall rays Hausdorff dimension ",
+    "links": {
+      "PDF": "https://research.gounder.com/simultaneous-hall-rays/simultaneous-hall-rays.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25505259",
+      "GitHub": "https://github.com/Kohze/simultaneous-hall-rays/releases/tag/v1.0.1"
+    },
+    "pages": "12 pages"
+  },
+  {
+    "id": "wilson-spin-bounds",
+    "title": "Fourier bounds for SU(2) Wilson lattice gauge theory",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-22",
+    "venue": "Report",
+    "url": "https://research.gounder.com/wilson-spin-bounds/",
+    "doi": "10.5281/zenodo.25505284",
+    "keywords": "Published research report 22 December 2026 2026-12-22 lattice gauge theory Fourier analysis Wilson action zero-free regions strong coupling Wilson lattice gauge theory",
+    "links": {
+      "PDF": "https://research.gounder.com/wilson-spin-bounds/wilson-spin-bounds.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25505284",
+      "GitHub": "https://github.com/Kohze/wilson-spin-bounds/releases/tag/v1.1.1"
+    },
+    "pages": "11 pages"
+  },
+  {
+    "id": "matched-plane-trace",
+    "title": "Matched-plane observations and the Wilson trace defect",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-22",
+    "venue": "Report",
+    "url": "https://research.gounder.com/matched-plane-trace/",
+    "doi": "10.5281/zenodo.25505276",
+    "keywords": "Published research report 22 December 2026 2026-12-22 Wilson lattice gauge theory transfer operators posterior covariance Gaussian observations Wilson lattice gauge theory",
+    "links": {
+      "PDF": "https://research.gounder.com/matched-plane-trace/matched-plane-trace.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25505276",
+      "GitHub": "https://github.com/Kohze/matched-plane-trace/releases/tag/v1.1.1"
+    },
+    "pages": "7 pages"
+  },
+  {
+    "id": "random-lacunary-codings",
+    "title": "A tail dichotomy for random lacunary codings",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-17",
+    "venue": "Preprint",
+    "url": "https://research.gounder.com/random-lacunary-codings/",
+    "doi": "10.5281/zenodo.25498220",
+    "keywords": "10.5281/zenodo.25498220 ",
+    "links": {
+      "PDF": "https://research.gounder.com/random-lacunary-codings/random-lacunary-codings.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25498220",
+      "GitHub": "https://github.com/Kohze/random-lacunary-codings/releases/tag/v1.0.0"
+    },
+    "pages": "37 pages"
+  },
+  {
+    "id": "paralog-context",
+    "title": "Cell-line signals in predictions of paralog synthetic lethality are shared across partners",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-15",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/paralog-context/",
+    "doi": "10.5281/zenodo.25255419",
+    "keywords": "Zenodo 2026-12-15 paralog-context 10.5281/zenodo.25598321 paralogs synthetic lethality genetic interaction cell-line specificity combinatorial screens model evaluation",
+    "links": {
+      "PDF": "https://research.gounder.com/paralog-context/paralog-context.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25255419",
+      "GitHub": "https://github.com/Kohze/paralog-context/releases/tag/preprint-2026-12-29"
+    },
+    "pages": "21 pages",
+    "releaseHistory": [
+      {
+        "date": "2026-12-15",
+        "platform": "GitHub",
+        "url": "https://github.com/Kohze/paralog-context/releases/tag/preprint-v1"
+      },
+      {
+        "date": "2026-12-24",
+        "platform": "Zenodo",
+        "url": "https://doi.org/10.5281/zenodo.25255419"
+      }
+    ]
+  },
+  {
+    "id": "two-planes-dimension-five",
+    "title": "The spectrum of approximation by two-planes in dimension five",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-15",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/two-planes-dimension-five/",
+    "doi": "10.5281/zenodo.25255437",
+    "keywords": "",
+    "links": {
+      "PDF": "https://research.gounder.com/two-planes-dimension-five/two-planes-dimension-five.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25255437",
+      "GitHub": "https://github.com/Kohze/two-planes-dimension-five/releases/tag/v1.0.1"
+    },
+    "pages": "15 pages"
+  },
+  {
+    "id": "uniform-intermediate-exponents",
+    "title": "The joint spectrum of uniform intermediate exponents",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-14",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/uniform-intermediate-exponents/",
+    "doi": "10.5281/zenodo.25255441",
+    "keywords": "",
+    "links": {
+      "PDF": "https://research.gounder.com/uniform-intermediate-exponents/uniform-intermediate-exponents.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25255441",
+      "GitHub": "https://github.com/Kohze/uniform-intermediate-exponents/releases/tag/v1.0.0"
+    },
+    "pages": "13 pages"
+  },
+  {
+    "id": "dph5-rna-surveillance",
+    "title": "A human DPH5 exon responds differently to RNA surveillance inhibition on two splice backgrounds",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-14",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/dph5-rna-surveillance/",
+    "doi": "10.5281/zenodo.25255443",
+    "keywords": "Zenodo 2026-12-14 dph5-rna-surveillance 10.5281/zenodo.25255443 alternative splicing nonsense-mediated mRNA decay DPH5 exon junctions SMG1 UPF1 long-read RNA sequencing",
+    "links": {
+      "PDF": "https://research.gounder.com/dph5-rna-surveillance/dph5-rna-surveillance.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25255443",
+      "GitHub": "https://github.com/Kohze/dph5-rna-surveillance/releases/tag/preprint-2026-12-29"
+    },
+    "pages": "20 pages"
+  },
+  {
+    "id": "bhv-direct",
+    "title": "Ordinary and mixed approximation exponents differ on a set of full dimension",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-14",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/bhv-direct/",
+    "doi": "10.5281/zenodo.25255445",
+    "keywords": "",
+    "links": {
+      "PDF": "https://research.gounder.com/bhv-direct/bhv-direct.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25255445",
+      "GitHub": "https://github.com/Kohze/bhv-direct/releases/tag/v1.0.2"
+    },
+    "pages": "4 pages"
+  },
+  {
+    "id": "regular-polygons-entropy",
+    "title": "Regular polygons minimize the entropy of random cuts for sufficiently many vertices",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-13",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/regular-polygons-entropy/",
+    "doi": "10.5281/zenodo.25255447",
+    "keywords": "",
+    "links": {
+      "PDF": "https://research.gounder.com/regular-polygons-entropy/regular-polygons-entropy.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25255447",
+      "GitHub": "https://github.com/Kohze/regular-polygons-entropy/releases/tag/v1.0.0"
+    },
+    "pages": "14 pages"
+  },
+  {
+    "id": "gibbs-entropy",
+    "title": "Polynomial relations among marginal entropies of finite Gibbs fields",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-13",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/gibbs-entropy/",
+    "doi": "10.5281/zenodo.25255449",
+    "keywords": "",
+    "links": {
+      "PDF": "https://research.gounder.com/gibbs-entropy/gibbs-entropy.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25255449",
+      "GitHub": "https://github.com/Kohze/gibbs-entropy/releases/tag/v1.0.0"
+    },
+    "pages": "53 pages"
+  },
+  {
+    "id": "developmental-cpg-exon-prediction",
+    "title": "Do CpG measurements improve developmental exon-inclusion predictions beyond earlier RNA?",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-13",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/developmental-cpg-exon-prediction/",
+    "doi": "10.5281/zenodo.25255452",
+    "keywords": "",
+    "links": {
+      "PDF": "https://research.gounder.com/developmental-cpg-exon-prediction/developmental-cpg-exon-prediction.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25255452",
+      "GitHub": "https://github.com/Kohze/developmental-cpg-exon-prediction/releases/tag/preprint-v1"
+    },
+    "pages": "16 pages"
+  },
+  {
+    "id": "developmental-terminal-exon-dtu",
+    "title": "Distinguishing internal splice choice from RNA end usage in developmental transcript switching",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-13",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/developmental-terminal-exon-dtu/",
+    "doi": "10.5281/zenodo.25255457",
+    "keywords": "",
+    "links": {
+      "PDF": "https://research.gounder.com/developmental-terminal-exon-dtu/developmental-terminal-exon-dtu.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25255457",
+      "GitHub": "https://github.com/Kohze/developmental-terminal-exon-dtu/releases/tag/preprint-v1"
+    },
+    "pages": "17 pages"
+  },
+  {
+    "id": "fn1-edb-prc2",
+    "title": "Fn1 EDB inclusion falls after PRC2 disruption and recovers after EZH2 reconstitution in mouse embryonic stem cells",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-13",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/fn1-edb-prc2/",
+    "doi": "10.5281/zenodo.25255463",
+    "keywords": "",
+    "links": {
+      "PDF": "https://research.gounder.com/fn1-edb-prc2/fn1-edb-prc2.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25255463",
+      "GitHub": "https://github.com/Kohze/fn1-edb-prc2/releases/tag/preprint-v1"
+    },
+    "pages": "43 pages"
+  },
+  {
+    "id": "dtu-below-the-leading-transcript",
+    "title": "Developmental transcript redistribution beneath a stable leading isoform in the mouse brain",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-13",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/dtu-below-the-leading-transcript/",
+    "doi": "10.5281/zenodo.25255465",
+    "keywords": "Zenodo 2026-12-13 dtu-below-the-leading-transcript 10.5281/zenodo.25255465 differential transcript usage dominant isoforms minor isoforms alternative splicing mouse brain development Hellinger distance",
+    "links": {
+      "PDF": "https://research.gounder.com/dtu-below-the-leading-transcript/dtu-below-the-leading-transcript.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25255465",
+      "GitHub": "https://github.com/Kohze/dtu-below-the-leading-transcript/releases/tag/preprint-2026-12-29"
+    },
+    "pages": "21 pages"
+  },
+  {
+    "id": "dtu-first-exon-and-cassette-phase",
+    "title": "Testing first-exon and cassette coupling against original read sequences in mouse cortex",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-13",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/dtu-first-exon-and-cassette-phase/",
+    "doi": "10.5281/zenodo.25255490",
+    "keywords": "",
+    "links": {
+      "PDF": "https://research.gounder.com/dtu-first-exon-and-cassette-phase/dtu-first-exon-and-cassette-phase.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25255490",
+      "GitHub": "https://github.com/Kohze/dtu-first-exon-and-cassette-phase/releases/tag/preprint-v1"
+    },
+    "pages": "12 pages"
+  },
+  {
+    "id": "dtu-paired-promoters-and-chromatin",
+    "title": "When does a first-exon junction identify a changing promoter in the developing mouse brain?",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-13",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/dtu-paired-promoters-and-chromatin/",
+    "doi": "10.5281/zenodo.25255492",
+    "keywords": "Zenodo 2026-12-13 dtu-paired-promoters-and-chromatin 10.5281/zenodo.25255492 alternative promoters transcription start sites first-exon usage DNA methylation H3K27ac mouse brain development Evl",
+    "links": {
+      "PDF": "https://research.gounder.com/dtu-paired-promoters-and-chromatin/dtu-paired-promoters-and-chromatin.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25255492",
+      "GitHub": "https://github.com/Kohze/dtu-paired-promoters-and-chromatin/releases/tag/preprint-2026-12-29"
+    },
+    "pages": "20 pages"
+  },
+  {
+    "id": "dtu-neural-compartments-and-surveillance",
+    "title": "UPF2 loss increases the relative abundance of predicted decay-sensitive splice routes in developing mouse cortex",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-13",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/dtu-neural-compartments-and-surveillance/",
+    "doi": "10.5281/zenodo.25255494",
+    "keywords": "Zenodo 2026-12-13 dtu-neural-compartments-and-surveillance 10.5281/zenodo.25255494 nonsense-mediated decay UPF2 alternative splicing RNA surveillance subcellular RNA localization mouse cortical development",
+    "links": {
+      "PDF": "https://research.gounder.com/dtu-neural-compartments-and-surveillance/dtu-neural-compartments-and-surveillance.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25255494",
+      "GitHub": "https://github.com/Kohze/dtu-neural-compartments-and-surveillance/releases/tag/preprint-2026-12-29"
+    },
+    "pages": "15 pages"
+  },
+  {
+    "id": "dtu-ints10-and-nova2",
+    "title": "NOVA2-sensitive splice routes and coordinated use of two INTS10 exons in mouse brain",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-13",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/dtu-ints10-and-nova2/",
+    "doi": "10.5281/zenodo.25255498",
+    "keywords": "Zenodo 2026-12-13 dtu-ints10-and-nova2 10.5281/zenodo.25255498 NOVA2 INTS10 alternative splicing exon co-inclusion neurons and glia long-read RNA sequencing mouse brain",
+    "links": {
+      "PDF": "https://research.gounder.com/dtu-ints10-and-nova2/dtu-ints10-and-nova2.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25255498",
+      "GitHub": "https://github.com/Kohze/dtu-ints10-and-nova2/releases/tag/preprint-2026-12-29"
+    },
+    "pages": "21 pages"
+  },
+  {
+    "id": "dlk1-adipocyte-rna",
+    "title": "Early redistribution of Dlk1 splice junctions and later enrichment of distal RNA during adipogenesis",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-12",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/dlk1-adipocyte-rna/",
+    "doi": "10.5281/zenodo.25255500",
+    "keywords": "Zenodo 2026-12-12 dlk1-adipocyte-rna 10.5281/zenodo.25255500 DLK1 Pref-1 3T3-L1 adipogenesis alternative splicing RNA stability transcript ends DNA methylation",
+    "links": {
+      "PDF": "https://research.gounder.com/dlk1-adipocyte-rna/dlk1-adipocyte-rna.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25255500",
+      "GitHub": "https://github.com/Kohze/dlk1-adipocyte-rna/releases/tag/preprint-2026-12-29"
+    },
+    "pages": "34 pages"
+  },
+  {
+    "id": "dlk1-domain-dosage",
+    "title": "Developmental redistribution of RNA dosage after maternal IG-TRE deletion at the mouse Dlk1–Dio3 domain",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-12",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/dlk1-domain-dosage/",
+    "doi": "10.5281/zenodo.25255502",
+    "keywords": "Zenodo 2026-12-12 dlk1-domain-dosage 10.5281/zenodo.25255502 genomic imprinting Dlk1 Gtl2 IG-TRE allelic expression brain development cell composition",
+    "links": {
+      "PDF": "https://research.gounder.com/dlk1-domain-dosage/dlk1-domain-dosage.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25255502",
+      "GitHub": "https://github.com/Kohze/dlk1-domain-dosage/releases/tag/preprint-2026-12-29"
+    },
+    "pages": "20 pages"
+  },
+  {
+    "id": "dlk1-protein-inference",
+    "title": "Can peptide measurements distinguish mouse DLK1 splice products that differ at the ACVR2B interface?",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-12",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/dlk1-protein-inference/",
+    "doi": "10.5281/zenodo.25255506",
+    "keywords": "Zenodo 2026-12-12 dlk1-protein-inference 10.5281/zenodo.25255506 DLK1 Pref-1 proteogenomics alternative splicing peptide inference ACVR2B receptor recognition",
+    "links": {
+      "PDF": "https://research.gounder.com/dlk1-protein-inference/dlk1-protein-inference.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25255506",
+      "GitHub": "https://github.com/Kohze/dlk1-protein-inference/releases/tag/preprint-2026-12-29-dlk1"
+    },
+    "pages": "18 pages"
+  },
+  {
+    "id": "dlk1-donor-acceptor",
+    "title": "Donor choice predicts distal splice acceptor use within fetal liver cells and across mouse Dlk1 RNA datasets",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-12",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/dlk1-donor-acceptor/",
+    "doi": "10.5281/zenodo.25255508",
+    "keywords": "Zenodo 2026-12-12 dlk1-donor-acceptor 10.5281/zenodo.25255508 DLK1 alternative splicing splice-site pairing splice donor choice splice acceptor choice fetal liver development single-cell RNA sequencing",
+    "links": {
+      "PDF": "https://research.gounder.com/dlk1-donor-acceptor/dlk1-donor-acceptor.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25255508",
+      "GitHub": "https://github.com/Kohze/dlk1-donor-acceptor/releases/tag/preprint-2026-12-29"
+    },
+    "pages": "35 pages"
+  },
+  {
+    "id": "dlk1-transcript-ends",
+    "title": "Transcript-end annotation can reverse the inferred ranking of two splice acceptors at mouse Dlk1",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026-12-12",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/dlk1-transcript-ends/",
+    "doi": "10.5281/zenodo.25255517",
+    "keywords": "",
+    "links": {
+      "PDF": "https://research.gounder.com/dlk1-transcript-ends/dlk1-transcript-ends.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25255517",
+      "GitHub": "https://github.com/Kohze/dlk1-transcript-ends/releases/tag/preprint-v1"
+    },
+    "pages": "59 pages"
+  },
+  {
+    "id": "doi-10.2139-ssrn.7688762",
+    "title": "Experimental Context Limits Transfer of Microprotein Sequence Scores",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2026",
+    "venue": "SSRN",
+    "url": "https://doi.org/10.2139/ssrn.7688762",
+    "doi": "10.2139/ssrn.7688762",
+    "keywords": "",
+    "links": {
+      "DOI": "https://doi.org/10.2139/ssrn.7688762",
+      "Scholar": "https://scholar.google.com/citations?user=jFUaxcwAAAAJ&hl=en&view_op=view_citation&citation_for_view=jFUaxcwAAAAJ:9yKSN-GCB0IC"
+    }
+  },
+  {
+    "id": "doi-10.2139-ssrn.7594539",
+    "title": "Beyond Point-Generated Product-Join Constructions for Projection-Body Volume",
+    "field": "Mathematics",
+    "authors": "Robin Gounder",
+    "date": "2026",
+    "venue": "SSRN",
+    "url": "https://doi.org/10.2139/ssrn.7594539",
+    "doi": "10.2139/ssrn.7594539",
+    "keywords": "",
+    "links": {
+      "DOI": "https://doi.org/10.2139/ssrn.7594539",
+      "Scholar": "https://scholar.google.com/citations?user=jFUaxcwAAAAJ&hl=en&view_op=view_citation&citation_for_view=jFUaxcwAAAAJ:UeHWp8X0CEIC"
+    }
+  },
+  {
+    "id": "doi-10.2139-ssrn.7589458",
+    "title": "Proof Architecture in the OpenAI Lean Library: Representation, Locality, and Semantic Transport",
+    "field": "Mathematics",
+    "authors": "Robin Gounder",
+    "date": "2026",
+    "venue": "SSRN",
+    "url": "https://doi.org/10.2139/ssrn.7589458",
+    "doi": "10.2139/ssrn.7589458",
+    "keywords": "",
+    "links": {
+      "DOI": "https://doi.org/10.2139/ssrn.7589458",
+      "Scholar": "https://scholar.google.com/citations?user=jFUaxcwAAAAJ&hl=en&view_op=view_citation&citation_for_view=jFUaxcwAAAAJ:2osOgNQ5qMEC"
+    }
+  },
+  {
+    "id": "doi-10.2139-ssrn.7576420",
+    "title": "Approximate Counting and Uniform Sampling: A Critical Review of Matroid Intersections, Contingency Tables, and Graph Switch Chains",
+    "field": "Mathematics",
+    "authors": "Robin Gounder",
+    "date": "2026",
+    "venue": "SSRN",
+    "url": "https://doi.org/10.2139/ssrn.7576420",
+    "doi": "10.2139/ssrn.7576420",
+    "keywords": "",
+    "links": {
+      "DOI": "https://doi.org/10.2139/ssrn.7576420",
+      "Scholar": "https://scholar.google.com/citations?user=jFUaxcwAAAAJ&hl=en&view_op=view_citation&citation_for_view=jFUaxcwAAAAJ:d1gkVwhDpl0C"
+    }
+  },
+  {
+    "id": "doi-10.2139-ssrn.7579158",
+    "title": "Mathematical Frontiers in the OpenAI Research Release: Cancellation, Positivity, and Changes of Representation",
+    "field": "Mathematics",
+    "authors": "Robin Gounder",
+    "date": "2026",
+    "venue": "SSRN",
+    "url": "https://doi.org/10.2139/ssrn.7579158",
+    "doi": "10.2139/ssrn.7579158",
+    "keywords": "",
+    "links": {
+      "DOI": "https://doi.org/10.2139/ssrn.7579158",
+      "Scholar": "https://scholar.google.com/citations?user=jFUaxcwAAAAJ&hl=en&view_op=view_citation&citation_for_view=jFUaxcwAAAAJ:u5HHmVD_uO8C"
+    }
+  },
+  {
+    "id": "doi-10.17863-CAM.129295",
+    "title": "The Elusive Dynamic of the Genome: Novel Sequence Patterns, Splicing and Regulation",
+    "field": "Biology",
+    "authors": "Robin Gounder",
+    "date": "2026",
+    "venue": "PhD thesis · University of Cambridge",
+    "url": "https://doi.org/10.17863/CAM.129295",
+    "doi": "10.17863/CAM.129295",
+    "keywords": "",
+    "links": {
+      "DOI": "https://doi.org/10.17863/CAM.129295",
+      "Scholar": "https://scholar.google.com/citations?user=jFUaxcwAAAAJ&hl=en&view_op=view_citation&citation_for_view=jFUaxcwAAAAJ:u-x6o8ySG0sC"
+    }
+  },
+  {
+    "id": "doi-10.1101-gr.263202.120",
+    "title": "A platform for curated products from novel open reading frames prompts reinterpretation of disease variants",
+    "field": "Biology",
+    "authors": "Matthew D.C. Neville, Robin Kohze, Chaitanya Erady, Narendra Meena, Matthew Hayden, David N. Cooper, Matthew Mort, Sudhakaran Prabakaran",
+    "date": "2021",
+    "venue": "Genome Research",
+    "url": "https://doi.org/10.1101/gr.263202.120",
+    "doi": "10.1101/gr.263202.120",
+    "keywords": "nORFs",
+    "links": {
+      "DOI": "https://doi.org/10.1101/gr.263202.120",
+      "Scholar": "https://scholar.google.com/citations?user=jFUaxcwAAAAJ&hl=en&view_op=view_citation&citation_for_view=jFUaxcwAAAAJ:zYLM7Y9cAGgC"
+    },
+    "alternates": {
+      "2020 record": "https://scholar.google.com/citations?user=jFUaxcwAAAAJ&hl=en&view_op=view_citation&citation_for_view=jFUaxcwAAAAJ:Y0pCki6q_DkC",
+      "2021 alternate record": "https://scholar.google.com/citations?user=jFUaxcwAAAAJ&hl=en&view_op=view_citation&citation_for_view=jFUaxcwAAAAJ:Tyk-4Ss8FVUC"
+    }
+  },
+  {
+    "id": "doi-10.1002-cyto.a.23172",
+    "title": "Frapbot: An open‐source application for FRAP data",
+    "field": "Biology",
+    "authors": "Robin Kohze, Cindy E.J. Dieteren, Werner J.H. Koopman, Roland Brock, Samuel Schmidt",
+    "date": "2017",
+    "venue": "Cytometry Part A",
+    "url": "https://doi.org/10.1002/cyto.a.23172",
+    "doi": "10.1002/cyto.a.23172",
+    "keywords": "",
+    "links": {
+      "DOI": "https://doi.org/10.1002/cyto.a.23172",
+      "Scholar": "https://scholar.google.com/citations?user=jFUaxcwAAAAJ&hl=en&view_op=view_citation&citation_for_view=jFUaxcwAAAAJ:IjCSPb-OGe4C"
+    }
+  },
+  {
+    "id": "doi-10.1021-acs.bioconjchem.6b00535",
+    "title": "Identification of Short Hydrophobic Cell-Penetrating Peptides for Cytosolic Peptide Delivery by Rational Design",
+    "field": "Biology",
+    "authors": "Samuel Schmidt, Merel J. W. Adjobo-Hermans, Robin Kohze, Thilo Enderle, Roland Brock, Francesca Milletti",
+    "date": "2017",
+    "venue": "Bioconjugate Chemistry",
+    "url": "https://doi.org/10.1021/acs.bioconjchem.6b00535",
+    "doi": "10.1021/acs.bioconjchem.6b00535",
+    "keywords": "",
+    "links": {
+      "DOI": "https://doi.org/10.1021/acs.bioconjchem.6b00535",
+      "Scholar": "https://scholar.google.com/citations?user=jFUaxcwAAAAJ&hl=en&view_op=view_citation&citation_for_view=jFUaxcwAAAAJ:qjMakFHDy7sC"
+    }
+  }
+]

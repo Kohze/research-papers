@@ -3844,7 +3844,7 @@
     "doi": "10.5281/zenodo.25807007",
     "pdf": "https://research.gounder.com/single-size-gcd-matrix-criterion/single-size-gcd-matrix-criterion.pdf",
     "abstract": "We give an eventual inequality equivalent to the Riemann hypothesis using the largest eigenvalue of a finite rational matrix chosen from an explicit family. At each size the benchmark depends only on ordinary real integrals and $15/\\pi^2$. A prescribed Rayleigh quotient on a single set of divisors suffices. For any fixed positive integer $k$ it suffices to test sizes $N=2^{m^k}$ for all sufficiently large integers $m$. If the hypothesis fails, the inequality changes direction infinitely often even along these sizes. The growth exponent of the discrepancy recovers the supremum of the real parts of the nontrivial zeta zeros. We also show that all sufficiently large fixed matrix exponents produce both signs unconditionally.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/single-size-gcd-matrix-criterion/main/A-Single-Size-GCD-Matrix-Criterion-for-the-Riemann-Hypothesis.tex",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/single-size-gcd-matrix-criterion/6c5252e597106002174af4a10979004f097f2706/A-Single-Size-GCD-Matrix-Criterion-for-the-Riemann-Hypothesis.tex",
     "plainLanguage": {
       "question": "What can a table of shared divisors tell us about the Riemann hypothesis?",
       "answer": "Build a matrix from whole numbers and the factors they share. The paper proposes a comparison between a score from this matrix and a benchmark computed from integrals. The comparison holding for all sufficiently large sizes would be equivalent to the Riemann hypothesis. Checking any finite list of sizes leaves that question open."
@@ -4025,7 +4025,7 @@
     "doi": "10.5281/zenodo.25806993",
     "pdf": "https://research.gounder.com/zeta-zeros-extremal-gal-matrices/zeta-zeros-extremal-gal-matrices.pdf",
     "abstract": "Let $\\Lambda_s(N)$ be the supremum of the spectral radius over sets of $N$ squarefree integers for the kernel $(\\gcd(m,n)^2/mn)^s$. For each fixed $1/2<s<1$ we give two eventual inequalities equivalent to the Riemann hypothesis. One compares a penalized spectral discrepancy with its running mean. The other compares individual matrix sizes after subtracting a continuous model. A transform of the extremal sequence recovers the nontrivial zeta zeros with multiplicity. The main estimate localizes an entropy optimizer at information width $(X/\\log X)^{1/3}$ by averaging Rayleigh inequalities over the centers. A second argument gives the same precision at prescribed size and an Airy upper bound on the loss when $s\\ge2/3$. We also obtain a growth criterion for the Dirichlet generalized Riemann hypothesis using only primes in the identity class.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/zeta-zeros-extremal-gal-matrices/main/Zeta-Zeros-from-Extremal-Gal-Matrices.tex",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/zeta-zeros-extremal-gal-matrices/0a0ebc27f2ab3be5c838117428f7d81c039a4900/Zeta-Zeros-from-Extremal-Gal-Matrices.tex",
     "plainLanguage": {
       "question": "How could the zeros of a function affect a table of integers?",
       "answer": "The table measures how strongly pairs of numbers are linked by common divisors. The authors study the largest score possible when the numbers have no repeated prime factors. They connect the behaviour of that score at large sizes to the zeros of the Riemann zeta function. The resulting tests still require a proof across infinitely many sizes."
@@ -4126,7 +4126,7 @@
     "doi": "10.5281/zenodo.25806985",
     "pdf": "https://research.gounder.com/airy-corrections-gal-matrices/airy-corrections-gal-matrices.pdf",
     "abstract": "We study the largest adjacency eigenvalue attainable on a prescribed number of vertices of the binary cube. At exponential sizes with fixed interior density parameter, we obtain the first correction to the entropy bound, of order $n^{1/3}$ with an explicit Airy constant. The upper estimate applies to arbitrary supports. For near extremizers the logarithms of the squared amplitudes have a limiting distribution given by a squared Airy function. The proof compares conditional probabilities given the past with those given all other coordinates. A reflection argument for varying norms transfers the estimate to tensor products. For squarefree Gál matrices the resulting two-sided expansion holds for every fixed $s>1/2$. Subtraction of a correction computed from the extremal sequence extends a prime-zeta transform across the prime-cube singularity.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/airy-corrections-gal-matrices/main/Sharp-Airy-Corrections-for-Cube-Spectra-and-Extremal-Gal-Matrices.tex",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/airy-corrections-gal-matrices/678490f7514f16d226e8e0faf1be5ea3c40bdf87/Sharp-Airy-Corrections-for-Cube-Spectra-and-Extremal-Gal-Matrices.tex",
     "plainLanguage": {
       "question": "How close is a simple estimate of network connectivity?",
       "answer": "Choose a fixed number of binary strings and connect pairs that differ in one bit. A measure of information gives an upper limit on the strongest possible connectivity score. The authors calculate the first correction to that estimate for selections growing exponentially with string length. They also apply the comparison to tables of common divisors."
@@ -4325,7 +4325,7 @@
     "doi": "10.5281/zenodo.25806977",
     "pdf": "https://research.gounder.com/spectral-extrema-cartesian-powers/spectral-extrema-cartesian-powers.pdf",
     "abstract": "Let $G$ be a fixed finite connected graph. We ask how large the top adjacency eigenvalue of an induced subgraph of $G^{\\square n}$ can be at a given exponential size. Below the entropy of the squared Perron vector we obtain an explicit Airy correction of order $n^{1/3}$ to the concave entropy profile. Its coefficient is a second optimization over the one-coordinate maximizers. A stopping argument allows these maximizers to have different entropies and different gradient costs. We also obtain a limiting law for the amplitudes of near optimizers. At the Perron entropy of an irregular graph the loss is of constant order and converges to the first Dirichlet eigenvalue of a Gaussian half-space with an anisotropic quadratic form. Its far-tail expansion recovers the Airy coefficient. We also treat sparse rates. In the binary cube the ball and the optimum share their first correction whenever the radius diverges and the ball occupies a vanishing fraction of the cube. At every fixed limiting fraction in $(0,1)$, balls in every Hamming graph fall short by a positive constant. Binary balls are strictly suboptimal throughout $n/2-cn^{2/3}\\le j\\le n/2$ for some $c>0$.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/spectral-extrema-cartesian-powers/main/Airy-and-Gaussian-Limits-for-Spectral-Extrema-on-Cartesian-Powers.tex",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/spectral-extrema-cartesian-powers/ebee330a91746826531c6a8c0e2a2bf3170a1ec3/Airy-and-Gaussian-Limits-for-Spectral-Extrema-on-Cartesian-Powers.tex",
     "plainLanguage": {
       "question": "Does the same connectivity rule work for every repeated network?",
       "answer": "Start with a small network and build a larger one by repeating it in many coordinates. The paper asks how connected a selection of its vertices can be. Below a size threshold the authors calculate a correction to the usual estimate. At the threshold, networks with uneven numbers of neighbours lead to a different problem involving a bell curve."
@@ -4492,7 +4492,7 @@
     "doi": "10.5281/zenodo.25806971",
     "pdf": "https://research.gounder.com/kleitman-west-line-concentration/kleitman-west-line-concentration.pdf",
     "abstract": "We study shifted optimal families of $r$-sets just above a complete family on $k$ letters. At a scale of order at least $k^j$ and less than order $k^{j+1}$, the first refinement specifies the smallest $r-j-1$ letters and the largest one. For each fixed rank, all but boundedly many of its full cells lie on at most $j+2$ coordinate lines. We show that the last line can be needed only in a specific range above $jd$ cells, with $d=n-k$. This gives a bounded first frontier at every such scale and improves the exponent in a subexponential exact search. A comparison of two diagrams keeps the distant part of a sparse remainder in place. A direct count bounds the lost exchanges. The nearby part is controlled by superadditivity and a full star.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-line-concentration/main/Concentration-on-Lines-Near-Complete-Johnson-Families.tex",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-line-concentration/511d7dbf1041c5135efae7f77dd16197cb2d6e59/Concentration-on-Lines-Near-Complete-Johnson-Families.tex",
     "plainLanguage": {
       "question": "Where do the extra sets go when a complete collection grows?",
       "answer": "Start with every team of a given size drawn from a fixed pool of people. Add more teams while keeping as many pairs as possible one swap apart. The paper shows that, for the ordered collections and sizes studied, most of the fully occupied groups of choices line up along just a few directions. That narrows the search for the best additions."
@@ -4559,7 +4559,7 @@
     "doi": "10.5281/zenodo.25806967",
     "pdf": "https://research.gounder.com/kleitman-west-clique-extensions/kleitman-west-clique-extensions.pdf",
     "abstract": "Let $F$ be a shifted family of $r$-sets. The maximum number of neighbors in $F$ of a word outside it is the largest weight of a minimal missing word. When membership is decided at the two ends of the word and one position is free, a whole line can attain this maximum. We give an exact finite extension formula and an equality criterion. We then resolve the last scale of a recursive decomposition for the fixed-rank Kleitman–West problem. The final change can always be made with a clique, and in fact must be a clique for every shifted optimizer. This improves the bound on either frontier of such an optimizer from $O_r(n^{1-1/r!})$ to $O_r(n^{1-1/(r-1)!})$.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-clique-extensions/main/Optimal-Clique-Extensions-in-Johnson-Graphs.tex",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-clique-extensions/7f56b20e5c2c60a25e576e304516549a5510d959/Optimal-Clique-Extensions-in-Johnson-Graphs.tex",
     "plainLanguage": {
       "question": "Which new team would have the most neighbours?",
       "answer": "Two teams are neighbours if one substitution turns one into the other. In an ordered family, the authors show how to find the biggest gain from adding a missing team by checking a limited set of candidates along the boundary. They also identify conditions under which an entire line of choices ties for the best gain."
@@ -4662,7 +4662,7 @@
     "doi": "10.5281/zenodo.25806961",
     "pdf": "https://research.gounder.com/kleitman-west-subexponential/kleitman-west-subexponential.pdf",
     "abstract": "For each fixed rank $r\\ge2$ we bound the number of maximal tuples of a shifted optimal family in the Johnson graph $J(n,r)$ by $O_r(n^{1-1/r!})$, uniformly in its size. The same bound holds for the number of minimal missing tuples. It follows that for all sufficiently large $n$ one can compute the entire edge-isoperimetric function exactly in $\\exp(O_r(n^{1-1/r!}\\log^2 n))$ time. The algorithm requires no asymptotic constants. The starting dimension for its guarantee is not effective. We refine a description by extreme coordinates, reducing the number of free positions at each step. An antichain estimate controls the effect of a linear number of changes at the final scale.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-subexponential/main/A-Subexponential-Algorithm-for-the-Kleitman-West-Problem.tex",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-subexponential/4f11f03a6e19b9859d5481477dad06b053b99224/A-Subexponential-Algorithm-for-the-Kleitman-West-Problem.tex",
     "plainLanguage": {
       "question": "Can we find the best collection without checking every possibility?",
       "answer": "Consider teams of equal size, linked when one member can be swapped to get from one team to another. The paper bounds how complicated the boundary of an optimally connected, ordered collection can be. For a fixed team size and a large enough pool, this leads to an exact search that grows more slowly than an exponential in the pool size."
@@ -4738,7 +4738,7 @@
     "doi": "10.5281/zenodo.25806957",
     "pdf": "https://research.gounder.com/kleitman-west-bounded-rank-four/kleitman-west-bounded-rank-four.pdf",
     "abstract": "At rank four we bound the number of maximal members and minimal missing members of every shifted optimal family in a Johnson graph by an absolute constant. In particular the edge-isoperimetric function of $J(n,4)$ has a polynomial-time algorithm in the ground size, with an unspecified constant exponent. We give a uniform search with an explicit quasipolynomial running time and an ineffective starting dimension. The proof uses two reductions. We compare changes in a diagram with two free letters, including the effect of letters beyond its support. The next diagram has three specified letters and is compared with unions of lines at each of a bounded number of minimal missing pairs.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-bounded-rank-four/main/Bounded-Frontiers-at-Rank-Four.tex",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-bounded-rank-four/85e28e5c3fe3b5c051fae427cd8068bb6df2ac22/Bounded-Frontiers-at-Rank-Four.tex",
     "plainLanguage": {
       "question": "How many teams describe the boundary of a winning collection of four-person teams?",
       "answer": "Count a connection when two teams differ by one player. After arranging teams in a standard order, a bounded list of teams just inside and outside the collection describes any best arrangement. That gives a polynomial search, although the exponent could be very large."
@@ -4905,7 +4905,7 @@
     "doi": "10.5281/zenodo.25806949",
     "pdf": "https://research.gounder.com/kleitman-west-bounded-triples/kleitman-west-bounded-triples.pdf",
     "abstract": "We show that every shifted optimum for the edge-isoperimetric problem in the Johnson graph $J(n,3)$ has a bounded number of maximal triples and minimal missing triples, with a bound independent of $n$ and the family size. For each fixed rank $r\\ge3$, in any fixed density interval strictly above half, $\\Omega(n^{r-1})$ sizes admit two nonisomorphic shifted optima. Both have $r$ maximal members, but one has $r$ minimal missing members and the other has $r+1$. We give an explicit lower bound for the count. At $\\Omega(n^{r-1})$ sizes one can obtain three nonisomorphic optima, and at $\\Omega(n^{r-2})$ sizes one can obtain four. Near a complete family we obtain a more explicit description. After rounding the cells specified by their smallest and largest letters, the diagram is a hook or has at most two rows. The difference from the actual family is a single clique addition or deletion. We give a version of this description at every fixed rank in the same range of increments.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-bounded-triples/main/Bounded-Frontiers-for-Optimal-Triple-Systems.tex",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-bounded-triples/a95f97a1ad4ab899a4cdcbb15117a9ebce384bd9/Bounded-Frontiers-for-Optimal-Triple-Systems.tex",
     "plainLanguage": {
       "question": "Can a short list describe every best collection of triples?",
       "answer": "Two triples are neighbors if they share two members. For collections arranged in a standard order, only a bounded number of boundary triples are needed to describe a winner, even as the pool grows. Different shapes can still tie for first place."
@@ -4989,7 +4989,7 @@
     "doi": "10.5281/zenodo.25806940",
     "pdf": "https://research.gounder.com/kleitman-west-logarithmic-refinement/kleitman-west-logarithmic-refinement.pdf",
     "abstract": "For each fixed rank we bound the numbers of maximal members and minimal missing members of every shifted family maximizing induced edges in a Johnson graph. The bound is independent of dimension and family size. We give an explicit, very large bound for all sufficiently large dimensions. This yields a polynomial search at fixed rank, with no effective starting dimension here. Using earlier localization results, we compare diagrams of whole cells while keeping the distant part of a signed remainder in place. We count the exchanges lost by doing so. A finite packing argument then bounds the number of long coordinate lines, including lines supported by several earlier regions.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-logarithmic-refinement/main/A-Logarithmic-Bound-at-the-Last-Johnson-Refinement.tex",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-logarithmic-refinement/57566a6fc010c0c9328af52380315f83f30911d8/A-Logarithmic-Bound-at-the-Last-Johnson-Refinement.tex",
     "plainLanguage": {
       "question": "Does the description of a winning collection grow with the player pool?",
       "answer": "Fix the team size and maximize the number of pairs that differ by one player. In a standard ordering, the number of boundary teams needed to specify a winner stays bounded. This makes a polynomial search possible in principle, though the bound is too large to promise a fast implementation."
@@ -5070,7 +5070,7 @@
     "doi": "10.5281/zenodo.25806938",
     "pdf": "https://research.gounder.com/kleitman-west-mixed-shapes/kleitman-west-mixed-shapes.pdf",
     "abstract": "We study the maximum number of edges in a Johnson graph at sizes just above a binomial coefficient. At rank at least five there are intervals on which the best extension of the complete family beats both a single exterior link and every extension through a common inner element. The leading optimal shape has one long row and one long column in a diagram indexed by the extreme letters. We give an asymptotic formula through the square root scale in the number of cells, including the case of a limited number of exterior letters. A signed lexicographic order attains the resulting second-order value when the unconstrained optimum has two long arms.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-mixed-shapes/main/Mixed-Extremal-Shapes-Near-Complete-Johnson-Families.tex",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-mixed-shapes/6b1852549754eacdd4313b9184db7f3157697dab/Mixed-Extremal-Shapes-Near-Complete-Johnson-Families.tex",
     "plainLanguage": {
       "question": "How should you expand a complete league of teams?",
       "answer": "Start with every possible team from one pool and admit a few more teams to maximize one-player swaps. For teams of at least five, some sizes favor combining two expansion patterns. Plotted as a table of choices, the leading shape has both a long row and a long column."
@@ -5134,7 +5134,7 @@
     "doi": "10.5281/zenodo.25806932",
     "pdf": "https://research.gounder.com/kleitman-west-common-elements/kleitman-west-common-elements.pdf",
     "abstract": "Fix $r\\ge2$ and let $n$ be sufficiently large. Among optimal families of $m$ vertices of the Johnson graph $J(n,r)$ we determine every possible size of the common intersection. The largest feasible intersection is attained, and a smaller one occurs at exactly $\\binom r2$ exceptional cardinalities. At each such size the optimizers with smaller intersection are unique up to relabeling. We also prove a dimension-free bound on the number of connected components across coordinate sections in terms of edge deficit. In particular every optimal family induces an isometric subgraph, which permits passage from shifted equality cases to arbitrary families.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-common-elements/main/Common-Elements-in-Optimal-Johnson-Families.tex",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-common-elements/e0dbb525127d1298b7e19b9b7a427fd14d377282/Common-Elements-in-Optimal-Johnson-Families.tex",
     "plainLanguage": {
       "question": "How many players must appear on every team in a winning collection?",
       "answer": "The goal is to maximize pairs of teams differing by one player. For fixed team size and a large enough pool, a winner can always have the largest possible shared core. A smaller core ties only at a precise list of collection sizes, one size per possible pair of team positions."
@@ -5203,7 +5203,7 @@
     "doi": "10.5281/zenodo.25806924",
     "pdf": "https://research.gounder.com/kleitman-west-sparse-rank-reduction/kleitman-west-sparse-rank-reduction.pdf",
     "abstract": "Let $M_r(n,m)$ be the largest induced edge count at size $m$ in the Johnson graph $J(n,r)$. For every fixed $r\\ge3$ and all sufficiently large $n$ we prove that $M_r(n,m)=M_{r-1}(n-1,m)$ for the entire range $0\\le m\\le\\binom{n-1}{r-1}$. Thus there exists an optimum with a common element whenever a family of that size can have one. Iteration gives an optimum with the largest possible number of common elements. We also obtain superadditivity with the additive term $\\min(s,t)$ for all feasible splits in every sufficiently large fixed-rank Johnson graph. A boundary calculation compares families close to consecutive unions of stars. It accounts for the dimension lost when pieces are moved to disjoint sets of vertices.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-sparse-rank-reduction/main/Exact-Rank-Reduction-for-Sparse-Johnson-Families.tex",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-sparse-rank-reduction/7bc1e9417c21fb07e436b8f82a7d2e90e6b53928/Exact-Rank-Reduction-for-Sparse-Johnson-Families.tex",
     "plainLanguage": {
       "question": "When can every team share a player without losing connections?",
       "answer": "Suppose the requested number of teams fits into a collection with one player in common. For fixed team size and a large enough pool, an arrangement maximizing one-player swaps can always share that player. Removing the shared player then gives a smaller problem with the same best score."
@@ -5277,7 +5277,7 @@
     "doi": "10.5281/zenodo.25806922",
     "pdf": "https://research.gounder.com/kleitman-west-fixed-rank-frequency/kleitman-west-fixed-rank-frequency.pdf",
     "abstract": "Fix $r\\ge3$. We give an asymptotic formula for the number of sizes at which every signed lexicographic segment in $J(n,r)$ has fewer edges than the unrestricted optimum. It is $(\\lambda_r+o(1))n^{r-1/3}$ with an explicit positive coefficient. The coefficient has two contributions. Some failures are inherited from a link of rank $r-1$. Others occur when the extra words above a complete family concentrate on an inner letter instead of an exterior letter. We prove a concentration and insertion estimate for sparse families and then compare two rounded binomial profiles. The proof uses Zeng's fixed-rank asymptotics and companion results on dense recursion and triples.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-fixed-rank-frequency/main/The-Frequency-of-Signed-Order-Failures-at-Every-Fixed-Rank.tex",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-fixed-rank-frequency/1d02e9be7651715f0809ab3dd04c6b58f36570f2/The-Frequency-of-Signed-Order-Failures-at-Every-Fixed-Rank.tex",
     "plainLanguage": {
       "question": "How often do dictionary-style team lists miss the best score?",
       "answer": "Take a fixed number of teams from the start of an ordered list and count pairs differing by one player. Even allowing reversals in the ordering, some sizes defeat every such list. The paper calculates how fast the number of failures grows and separates failures inherited from smaller teams from new ones."
@@ -5356,7 +5356,7 @@
     "doi": "10.5281/zenodo.25806914",
     "pdf": "https://research.gounder.com/kleitman-west-triples-frequency/kleitman-west-triples-frequency.pdf",
     "abstract": "Let $F_r(n)$ count the sizes for which no signed lexicographic segment maximizes the number of edges in the Johnson graph $J(n,r)$. We obtain $F_3(n)\\sim c n^{8/3}$ with an explicit positive constant, and $F_r(n)=\\Omega_r(n^{r-1/3})$ at every fixed rank $r\\ge4$. For triples we reduce the recursion of a companion paper to a single split and determine exactly when two graph scores suffice near a complete family. The same local edge value governs subquadratic additions at every fixed rank at least three. The proofs use the companion estimates on dense recursion, signed failures and triples.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-triples-frequency/main/How-Often-Signed-Orders-Fail-for-Triples.tex",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-triples-frequency/f84a476c6f93d4630450c261c8b693ac9442010f/How-Often-Signed-Orders-Fail-for-Triples.tex",
     "plainLanguage": {
       "question": "How often does sorting triples fail to put the most neighbors together?",
       "answer": "Two triples count as neighbors when two members agree. The paper estimates the number of collection sizes where even the best of a family of dictionary-style orderings misses the optimum. For triples it gives the leading constant, and for larger teams it gives a lower bound."
@@ -5501,7 +5501,7 @@
     "doi": "10.5281/zenodo.25806910",
     "pdf": "https://research.gounder.com/kleitman-west-star-unions/kleitman-west-star-unions.pdf",
     "abstract": "Let $\\U_D$ consist of all $r$-sets meeting a given $d$-set $D$. For each fixed $r\\ge2$ and all $1\\le d\\le c_r n$ we give an explicit window of radius $\\delta_r n^{r-1}$ around $|\\U_D|$ in which every family maximizing the number of adjacent pairs is nested with such a union. Each replacement needed to achieve nesting costs at least $n/20$ edges in the deficit. The proof uses the first two nonzero Laplacian eigenvalues, then deletes groups by prescribing letters at a scale set by the smaller error family. It allows $d$ to grow linearly with $n$. As an application, at each fixed rank at least four we obtain an infinite sequence of sizes where the best signed lexicographic order loses exactly $n-r-7$ edges.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-star-unions/main/Exact-Nesting-Near-Unions-of-Stars.tex",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-star-unions/16e3b417c0b6b73f6e0e551cf63df2ce31bb3f7d/Exact-Nesting-Near-Unions-of-Stars.tex",
     "plainLanguage": {
       "question": "When should teams include someone from a designated group?",
       "answer": "Start with every team containing at least one member of a small group. For sizes close to that total, every collection maximizing one-player swaps contains such a collection or sits inside one. The paper also bounds how many connections are lost when teams have to be replaced to achieve this fit."
@@ -5562,7 +5562,7 @@
     "doi": "10.5281/zenodo.25806904",
     "pdf": "https://research.gounder.com/kleitman-west-repeated-failures/kleitman-west-repeated-failures.pdf",
     "abstract": "Fix a rank $r\\ge4$. For each fixed $q\\ge2$ we determine an interval of sizes at positive density where every signed lexicographic order loses in the Kleitman–West problem. Write the size as $\\binom kr+qB+f$ with $B=k-r+2$. In the interior of a row, the gap is the positive part of $\\binom q2(B-q-1)-q^2 f$. Here the complete family on $k$ letters has density bounded above one half by a fixed gap and there are at least $q+1$ unused letters. Thus the fraction of a row where signed orders lose tends to $(q-1)/(2q)$. We also prove exact nesting near binomial sizes throughout this density range. Counting witnesses across growing rows yields at least a constant times $n^{8/3}$ failures in every fixed density interval strictly above half and below one. In each such interval we further obtain $\\Omega(n^{r-4/3})$ sizes at which every optimizer violates cancellation on two sets, excluding all additive threshold representations. The proofs use the local estimates of the companion paper on exact recursion.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-repeated-failures/main/Repeated-Failures-of-Signed-Orders-at-Positive-Density.tex",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-repeated-failures/2ba828c0b3a4d14ae0ad7f35abf2b02a863fe22a/Repeated-Failures-of-Signed-Orders-at-Positive-Density.tex",
     "plainLanguage": {
       "question": "Where does a dictionary-style ordering lose connections even in a dense collection?",
       "answer": "Select teams to maximize the number of pairs differing by one player. For team sizes of four or more, the authors locate intervals where all the tested dictionary-style orderings lose. Within parts of each interval they calculate the exact number of missed connections as more teams are added."
@@ -5745,7 +5745,7 @@
     "doi": "10.5281/zenodo.25806893",
     "pdf": "https://research.gounder.com/kleitman-west-dense-recursion/kleitman-west-dense-recursion.pdf",
     "abstract": "Fix the rank $r\\ge3$. At density at least $1/2+\\eps$ for fixed $\\eps>0$ we determine the structure of every edge maximizer in a Johnson graph whenever the size lies a fixed proportion of the way between consecutive binomial coefficients. The answer consists of a complete family and an optimal link of rank $r-1$. Consequently a signed lexicographic order is optimal for a proportion tending to one of all sizes. We also obtain an additive $o(n^r)$ formula at positive density, including the competition at one half. At a binomial size at least half the slice, the complete family is the unique type of optimizer for all sufficiently large $n$, with its complement allowed in case of equality. We use Zeng's uniform asymptotic theorem and a strict form of the equality analysis in the continuous problem.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-dense-recursion/main/Exact-Recursion-at-Positive-Density.tex",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-dense-recursion/8f0411c959bffba119bd2f2b9e6c1d1f9d16d886/Exact-Recursion-at-Positive-Density.tex",
     "plainLanguage": {
       "question": "What does a winning collection look like when most possible teams are present?",
       "answer": "Count pairs that differ by one player. Well above half of all teams, and away from sizes that complete a whole pool, every optimum has a common structure. It takes all teams from one pool and fills the remainder by solving a smaller team problem."
@@ -5799,7 +5799,7 @@
     "doi": "10.5281/zenodo.25806891",
     "pdf": "https://research.gounder.com/kleitman-west-triples/kleitman-west-triples.pdf",
     "abstract": "Let $M_3(n,m)$ be the largest number of pairs of triples with two common elements among $m$ distinct triples on $n$ elements. We give a recurrence for $M_3(n,m)$ valid simultaneously at all sizes for sufficiently large $n$. It constructs an optimizer, uses ordinary graph calculations and reduces the number of remaining triples by at least a factor of two at each recursive step. The main new ingredient is an exact reduction for a small family added to a complete triple system. After shifting we compress the added triples into a diagram of full rows with at most one partial row. If the single graph link bound is beaten, the widest row of the diagram supports the next recursive step. We use the continuous and local estimates from the companion papers on dense recursion and repeated failures of signed orders.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-triples/main/The-Kleitman-West-Problem-for-Triples.tex",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-triples/0b7d671c8239f3e066e606f481d009ade5541aa8/The-Kleitman-West-Problem-for-Triples.tex",
     "plainLanguage": {
       "question": "Can the best possible collection of triples be built piece by piece?",
       "answer": "For a large enough pool, the paper gives a rule for choosing any requested number of triples to maximize pairs sharing two members. Each stage uses ordinary graph calculations and at least halves the number of triples still to choose. The rule produces an actual collection as well as a score."
@@ -5942,7 +5942,7 @@
     "doi": "10.5281/zenodo.25806883",
     "pdf": "https://research.gounder.com/kleitman-west-signed-orders/kleitman-west-signed-orders.pdf",
     "abstract": "Let $N=\\binom{2b-2}{b}$ and take $N+s$ vertices of the Johnson graph $J(2b,b)$. Using two earlier preprints, for all sufficiently large $b$ we determine the maximum number of induced edges throughout $|s|\\le b^2/500$. Starting at $s=2b+1$, the best signed lexicographic segment loses exactly $b-7-4(s-2b-1)$ edges while this is positive. It is optimal everywhere else in the stated range. In this interval no optimal family even has a constant coordinate. We describe all optimal families there. A direct argument proves strict failure of signed orders throughout this interval already for $b\\ge8$. A separate search classifies all failures and their maximizers through dimension thirteen. The first is at rank four and size $227$ in dimension twelve.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-signed-orders/main/When-Every-Signed-Lexicographic-Order-Loses-on-the-Middle-Slice.tex",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-signed-orders/199c9b69860e10976dbc26015f9d0f0fbdcd4248/When-Every-Signed-Lexicographic-Order-Loses-on-the-Middle-Slice.tex",
     "plainLanguage": {
       "question": "How soon can an ordered list lose after a complete block of teams?",
       "answer": "Each team contains exactly half the available players. Near one particular block size, the paper calculates the best number of one-player swaps and compares it with the best dictionary-style list. For large teams the list loses in a short interval, and the formula tracks how the gap closes."
@@ -6080,7 +6080,7 @@
     "doi": "10.5281/zenodo.25806879",
     "pdf": "https://research.gounder.com/kleitman-west-between-stars/kleitman-west-between-stars.pdf",
     "abstract": "We propose an additive asymptotic for the maximum average degree of an induced subgraph of a Johnson graph at exponential sizes. At an effective rank strictly below the middle, the answer involves the isoperimetric profile of a biased product measure at successively smaller densities. At the middle, a one-variable minimization of a Takagi function describes the additional freedom to prescribe both letters. On the balanced slice the transition occurs at codimension of order the square root of the rank. We also obtain an exact threshold, away from its critical value, for optimality of faces with both free counts asymptotic to the rank. At the threshold we identify two separated forms of near maximizers and show that either can occur along sequences of exact maximizers. When one subcritical face size is closer by a fixed factor than its competitors, we prove exact containment for additions. For deletions we find a further sharp restriction. Exceptional sizes arise when a smaller face is almost completely deleted and a few words are better placed outside. The proof uses entropy loss under restriction to separate families of bounded deficit, then compares positive-density pieces inside faces. The argument assumes the earlier binomial and slice boundary results.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-between-stars/main/Between-Consecutive-Full-Stars.tex",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-between-stars/63bf87d415522f9c737535c0a62d9a47d9a5eea1/Between-Consecutive-Full-Stars.tex",
     "plainLanguage": {
       "question": "How many neighbors can a very large collection of teams have on average?",
       "answer": "A neighbor differs by one player. For collections whose size grows exponentially, the paper proposes a formula for the best average count. It uses different calculations near the middle team size and below it, so the proposed correction depends on how large a share of the pool each team uses."
@@ -6163,7 +6163,7 @@
     "doi": "10.5281/zenodo.25806875",
     "pdf": "https://research.gounder.com/kleitman-west-stability/kleitman-west-stability.pdf",
     "abstract": "We study stability of the sharp binomial bound for induced edges of a Johnson graph. At exponential sizes, a family with average degree within $o(n)$ of the bound differs in a vanishing fraction of words from a family obtained by prescribing ones and zeros. We determine the cost of the prescribed coordinates and the sharp leading cost of a small edit, including exponentially small relative edits. As a consequence we give the first nonzero term of the optimal deficit at sizes approaching those of full stars. Near the middle slice, prescribing both values can be necessary. The proof uses a random restriction stopped when an extreme marginal moves, and a spectral argument for reversing compressions.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-stability/main/Stability-and-Sharp-Deficits-for-the-Kleitman-West-Problem.tex",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-stability/6430f23a51f28d6383c7775ff70b589238b0b8a4/Stability-and-Sharp-Deficits-for-the-Kleitman-West-Problem.tex",
     "plainLanguage": {
       "question": "If a team collection nearly reaches an upper bound, must it have a simple shape?",
       "answer": "Write each team as a row of yes or no answers about membership. At exponential collection sizes, getting sufficiently close to the bound on one-player swaps forces almost all rows to fit a pattern with some answers fixed. The paper quantifies how much small changes to that pattern cost."
@@ -6234,7 +6234,7 @@
     "doi": "10.5281/zenodo.25806873",
     "pdf": "https://research.gounder.com/sharp-boundaries-johnson-graphs/sharp-boundaries-johnson-graphs.pdf",
     "abstract": "We study the least number of edges leaving a family of fixed size in a Johnson graph. For growing rank $r\\le n/2$ we obtain a relative entropy bound whose error vanishes with the edge boundary. This gives a sharp comparison with the lexicographic family when the negative logarithm of the density is large compared with $\\log(n/r)$. If $r/n\\to0$, a different profile occurs at densities comparable with fixed powers of $r/n$. It is given by full stars and one residual problem, whose limiting solution uses a set of distinguished letters. These formulas yield explicit relative asymptotics along every sequence with $r\\to\\infty$ and $r=o(n)$. At fixed positive limiting rank proportion and density we give a variational limit on a product space.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/sharp-boundaries-johnson-graphs/main/Sharp-Boundary-Estimates-on-the-Slice.tex",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/sharp-boundaries-johnson-graphs/cf17985f704f69f383b86eadae42021bc8507efe/Sharp-Boundary-Estimates-on-the-Slice.tex",
     "plainLanguage": {
       "question": "How few one-player swaps can lead out of a collection?",
       "answer": "A swap leaves the collection if the new team is missing from the list. The paper uses a measure of how rare membership is to bound the number of exits as team size grows. For sufficiently sparse collections this gives a sharp comparison with taking the first teams in dictionary order."
@@ -6373,7 +6373,7 @@
     "doi": "10.5281/zenodo.25806869",
     "pdf": "https://research.gounder.com/kleitman-west-uniform-quadratic-range/kleitman-west-uniform-quadratic-range.pdf",
     "abstract": "Let $2\\le r\\le n/2$ and $N=n-r+1$. Among families of $h$ distinct $r$-sets on $n$ points, the first $h$ sets in lexicographic order maximize the number of pairs intersecting in $r-1$ points whenever $h\\le N^2/500$. In fact the maximum equals the largest possible number of adjacent pairs of edges in a graph on $N+1$ vertices with $h$ edges. The constant and the range are independent of $r$. We extract stars and families contained in one $(r+1)$-set by the same greedy algorithm. Missing edges between earlier and later groups allow us to reduce the group sizes to a strictly decreasing sequence. This sequence is realized by rows of an ordinary graph. We classify equality cases and find the second largest value throughout the nontrivial range.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-uniform-quadratic-range/main/The-Kleitman-West-Problem-in-a-Uniform-Quadratic-Range.tex",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-uniform-quadratic-range/4819c7aa7419387feb381dc8c2ac9b2ded32ccee/The-Kleitman-West-Problem-in-a-Uniform-Quadratic-Range.tex",
     "plainLanguage": {
       "question": "When does taking the first teams in dictionary order work exactly?",
       "answer": "The aim is to maximize pairs of teams that differ by a single player. Up to an explicit size limit depending on the pool and team size, the first teams in dictionary order are optimal. Within that range the score can also be found by counting pairs of edges that meet in a simpler graph."
@@ -6434,7 +6434,7 @@
     "doi": "10.5281/zenodo.25806863",
     "pdf": "https://research.gounder.com/kleitman-west-binomial-bound/kleitman-west-binomial-bound.pdf",
     "abstract": "Let a family of $r$-sets on $n$ points have induced average degree $d$ in the Johnson graph, and put $b=n-r\\ge r$. We prove that the family has at least $\\binom{b+d/b}{b}$ members. Equality holds for the full stars and, when $r=b$, also for their images under complementation of the individual sets. This determines the exact maximum number of adjacent pairs and all extremizers at each size $\\binom{b+k}{b}$, $0\\le k\\le r$. The proof uses two endpoint coordinates of a shifted family. A small part of the proof consists of finite interval calculations with rational arithmetic, for which we give a reproducible certificate procedure.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-binomial-bound/main/A-Sharp-Binomial-Bound-for-the-Kleitman-West-Problem.tex",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-binomial-bound/b4740b43916df638afef3d06568a0f330b930eef/A-Sharp-Binomial-Bound-for-the-Kleitman-West-Problem.tex",
     "plainLanguage": {
       "question": "How many teams do you need to sustain a given number of swaps?",
       "answer": "Count how many other teams each team can reach by replacing one player, then average the counts. The paper turns that average into a lower bound on the number of teams. Taking every team with a prescribed core reaches the bound at particular sizes."
@@ -6503,7 +6503,7 @@
     "doi": "10.5281/zenodo.25806859",
     "pdf": "https://research.gounder.com/kleitman-west-all-ranks/kleitman-west-all-ranks.pdf",
     "abstract": "We determine the maximum number of edges induced by a given number of vertices of a Johnson graph, up to a relative error tending uniformly to zero over all ranks and all nontrivial family sizes. The formula uses a real parameter determined by a binomial coefficient. When this parameter grows, the initial segment in lexicographic order is asymptotically optimal. The proof in that range removes one occupied and one vacant coordinate at random. A convex function of the normalized edge count pays for the correlation between the remaining edges and the information revealed. For families of polynomial size, a decomposition of partitions in a rectangle reduces the problem to bounded rank, where we use the fixed-rank theorem of Zeng.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-all-ranks/main/The-Kleitman-West-Problem-at-All-Ranks-and-Sizes.tex",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-all-ranks/e98a9bebf71fd296706964cb0953ac454c9e571d/The-Kleitman-West-Problem-at-All-Ranks-and-Sizes.tex",
     "plainLanguage": {
       "question": "Can one estimate cover both tiny and enormous collections of teams?",
       "answer": "A single formula estimates the most pairs that can differ by one player across all team sizes and collection sizes. Its relative error shrinks as the pool grows. In a broad range, simply taking the first teams in dictionary order gets close to that score."
@@ -6567,7 +6567,7 @@
     "doi": "10.5281/zenodo.25806857",
     "pdf": "https://research.gounder.com/hamming-ball-transition/hamming-ball-transition.pdf",
     "abstract": "For which radii does a Hamming ball maximize the top adjacency eigenvalue among subsets of the binary cube of the same size? We determine the asymptotic dividing constant for competitors that are Cartesian products of symmetric sets, allowing arbitrary unions of layers in each block. At distance $c n^{2/3}$ below the middle layer the constant is $(3/2)^{1/3}$. On the central side we give a strict improvement, hence disprove optimality even in the unrestricted problem. In the transition regime one ball on fewer coordinates with the remaining bits free suffices. On the other side no such product improves the full-dimensional ball for all sufficiently large dimensions at a fixed separation from the transition. We find an Airy correction of order $n^{4/9}$ to the dividing radius, the leading gain in eigenvalue and the dimension of the active block. The proof differentiates a continuous interpolation of the tridiagonal matrix and uses a discrete virial identity to cancel its leading derivative. For arbitrary subsets matching the ball we obtain a lower bound on the product of their coordinate projection sizes.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/hamming-ball-transition/main/The-Hamming-Ball-Transition-for-Products-of-Symmetric-Sets.tex",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/hamming-ball-transition/b10afbfa8e724d35a498631ebdf0b8c6cc0d03e3/The-Hamming-Ball-Transition-for-Products-of-Symmetric-Sets.tex",
     "plainLanguage": {
       "question": "When do round neighborhoods stop being the most strongly connected shape?",
       "answer": "A point is a string of bits, and a single flip joins two points. The authors locate a transition near the middle of the cube where a ball can lose to shapes built from separate blocks of bits. The threshold concerns a particular class of competitors and a score based on repeated walks."
@@ -6659,7 +6659,7 @@
     "doi": "10.5281/zenodo.25806853",
     "pdf": "https://research.gounder.com/hamming-balls-linear-radii/hamming-balls-linear-radii.pdf",
     "abstract": "Let $B_r$ be the radius $r$ ball in the binary cube of dimension $n$. We show that for some absolute $c>0$ and all $r\\le cn$, the adjacency spectral radius of an induced subgraph on at most $|B_r|$ vertices is maximized uniquely by a ball, up to translation. This includes every sequence $r=o(n)$. For arbitrary sets the deficit controls the relative distance to a ball and the squared distance of maximizing vectors to radial vectors. For $r\\to\\infty$, $r=o(n)$ the costs of removing and adding the same number of vertices have ratio asymptotic to $n/(4r)$ when the relative change tends to zero more slowly than $r/n$. The proof splits the cube into harmonic chains. Extending a chain past the ball boundary can increase its Rayleigh quotient. We bound these extensions using a restriction estimate for harmonic polynomials on small families and a trace estimate for the radial recurrence. At smaller changes in size we obtain a sequence of reciprocal constants indexed by the harmonic degree. We classify all maximizers after $O(n)$ additions or deletions in the growing sparse regime, including cases with different optimal arrangements on the two sides. We do not give a sharp value for the admissible proportion.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/hamming-balls-linear-radii/main/Exact-Spectral-Optimality-of-Hamming-Balls-at-Linear-Radii.tex",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/hamming-balls-linear-radii/e0a1e3a2ade60b6fda7d83f6993e58b453dca553/Exact-Spectral-Optimality-of-Hamming-Balls-at-Linear-Radii.tex",
     "plainLanguage": {
       "question": "What shape makes it easiest to keep walking by flipping one bit at a time?",
       "answer": "Keep a fixed number of binary strings and allow only steps between them. For the size of a small ball, the best score for sustained walks comes uniquely from taking all strings within a given number of flips of a center. The score also reveals how far a near winner can be from a ball."
@@ -6722,7 +6722,7 @@
     "doi": "10.5281/zenodo.25806841",
     "pdf": "https://research.gounder.com/hamming-balls-below-half/hamming-balls-below-half.pdf",
     "abstract": "Let $0<\\delta<1/4$. We show that for all sufficiently large $n$ and $\\delta n\\le r\\le(1/2-\\delta)n$, a Hamming ball of radius $r$ in the binary cube uniquely maximizes the largest adjacency eigenvalue among induced subgraphs of at most its order, up to translation. The deficit controls both the distance of the family to a ball and the squared distance of its maximizing vector to the radial one. The constants may depend on $\\delta$. The proof compares the last occupied level of a random chain to an angular amplitude measured inside the ball. A lift to a product probability space gives an entropy bound with a strict improvement for decreasing functions. To make the comparison uniform for arbitrarily small modifications we remove large relative densities by a second, localized entropy estimate. We extend exact optimality to $n(1-2r/n)^{14}\\to\\infty$ with $r/n$ bounded below by a positive constant and $r/n<1/2$. In this range we give explicit powers of $1-2r/n$ in the stability estimate. The sharp transition remains open.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/hamming-balls-below-half/main/Hamming-Balls-Below-Half-the-Dimension.tex",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/hamming-balls-below-half/1e84d3c47ef71af95e231a51619f1334955efbda/Hamming-Balls-Below-Half-the-Dimension.tex",
     "plainLanguage": {
       "question": "Does a ball still win when its radius grows with the number of bits?",
       "answer": "Connect strings that differ in one bit and score a collection by the growth of walks inside it. In large dimensions, for radii a fixed fraction away from zero and halfway, balls uniquely win at their size. A small drop in score limits how different the collection can look."
