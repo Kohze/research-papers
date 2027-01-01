@@ -1019,7 +1019,9 @@
       {
         "text": "J. Kahn, G. Kalai and N. Linial, The influence of variables on Boolean functions, 29th IEEE Symposium on Foundations of Computer Science (1988), 68–80.",
         "page": 169,
-        "links": []
+        "links": [
+          "https://doi.org/10.1109/SFCS.1988.21923"
+        ]
       },
       {
         "text": "M. Talagrand, On Russo’s approximate zero-one law, Ann. Probab. 22 (1994), 1576–1587.",
@@ -1050,7 +1052,18 @@
       "https://research.gounder.com/higher-influences-cube-detection/",
       "https://research.gounder.com/biased-cube-isoperimetry/",
       "https://research.gounder.com/average-hamming-distance-extremal/"
-    ]
+    ],
+    "githubRevision": {
+      "release": "https://github.com/Kohze/sharp-influence-inequality-cube/releases/tag/fixed-mean-kkl-2027-01-01",
+      "date": "2027-01-01",
+      "pdf": "https://research.gounder.com/sharp-influence-inequality-cube/fixed-mean-kkl-2027-01-01.pdf",
+      "bibtex": "https://research.gounder.com/sharp-influence-inequality-cube/fixed-mean-kkl-2027-01-01.bib",
+      "sha256": "7402e49e2452274973552759187af08a24e0be6eae2ce610908c16db00e4c5e1",
+      "verification": [
+        "https://github.com/Kohze/sharp-influence-lean/releases/tag/v1.1.0",
+        "https://github.com/Kohze/sharp-influence-lean/releases/tag/v1.2.0"
+      ]
+    }
   },
   {
     "title": "Extremal sets for the average Hamming distance problem",

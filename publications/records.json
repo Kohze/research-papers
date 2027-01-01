@@ -77,11 +77,13 @@
     "venue": "Preprint",
     "url": "https://research.gounder.com/sharp-influence-inequality-cube/",
     "doi": "10.5281/zenodo.25870053",
-    "keywords": "Preprint 2026-12-31 sharp-influence-inequality-cube 10.5281/zenodo.25870053 Boolean functions influences discrete cube variance entropy edge isoperimetry 05D05 60C05 42C10 martingale entropy reveal orders",
+    "keywords": "Preprint 2026-12-31 sharp-influence-inequality-cube 10.5281/zenodo.25870053 Boolean functions influences discrete cube variance entropy edge isoperimetry 05D05 60C05 42C10 martingale entropy reveal orders KKL fixed mean exact balance Sinha Gounder Schmidt Falik Samorodnitsky 3.3 Lean",
     "links": {
       "PDF": "https://research.gounder.com/sharp-influence-inequality-cube/sharp-influence-inequality-cube.pdf",
       "DOI": "https://doi.org/10.5281/zenodo.25870053",
-      "GitHub": "https://github.com/Kohze/sharp-influence-inequality-cube/releases/tag/conjecture-3.3-2027-01-01"
+      "GitHub": "https://github.com/Kohze/sharp-influence-inequality-cube/releases/tag/fixed-mean-kkl-2027-01-01",
+      "Revised PDF": "https://research.gounder.com/sharp-influence-inequality-cube/fixed-mean-kkl-2027-01-01.pdf",
+      "Lean": "https://github.com/Kohze/sharp-influence-lean/releases/tag/v1.2.0"
     },
     "pages": "170 pages"
   },
