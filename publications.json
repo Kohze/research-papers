@@ -700,13 +700,13 @@
     "updated": "2027-01-01",
     "doi": "10.5281/zenodo.25845798",
     "pdf": "https://research.gounder.com/sharp-influence-inequality-cube/sharp-influence-inequality-cube.pdf",
-    "abstract": "Let $I_i$ be the probability that flipping bit $i$ changes a Boolean function with values in $\\{0,1\\}$. We bound its variance by the sum of $I_i(1-I_i/2)/(2\\log_2(2/I_i))$ over all positive influences. The nonconstant equality cases are subcubes and their complements. This yields sharp constants in Talagrand's influence inequality and the variance-uniform Kahn–Kalai–Linial bound. At exact balance let $a_n$ be $n$ times the minimum power mean of influences of any fixed order greater than one, including the maximum. The limit points of $a_n-\\log n+\\log\\log n$ form the interval $[0,\\log(4/3)]$. A bound in terms of the Takagi function gives the corresponding result at interior means. For cyclic functions in prime dimensions the minimum at balance is $\\log n+O(1)$ in the same normalization. We also characterize the feasible interior counts. At the optimal leading constant the rescaled Fourier level converges to a Poisson variable conditioned to be positive, and the output process has an immigration and death description. Yet balanced extremizing sequences can be asymptotically at distance $1/2$ from every unate function. We prove the exponential influence bound of Falik and Samorodnitsky and disprove their stronger conjecture about martingale differences in a prescribed order. The latter holds on average over orders. A finite counterexample uses an address followed by weighted data bits. Further examples have all influences equal. Some finite inequalities in this paper use interval computations.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/sharp-influence-inequality-cube/v1.0.0/Talagrand.tex",
+    "abstract": "We study the influences of Boolean functions on the uniform cube. Arnav Sinha's earlier Lean proof of the sharp Falik–Samorodnitsky inequality contains the variance bound used here. The sharp Talagrand and variance-uniform Kahn–Kalai–Linial bounds follow from it. We give another proof, classify equality and determine the optimal leading constant at each fixed mean. At exact balance let $a_n$ be $n$ times the minimum power mean of influences of any fixed order greater than one, including the maximum. The limit points of $a_n-\\log n+\\log\\log n$ form the interval $[0,\\log(4/3)]$. A bound in terms of the Takagi function gives the corresponding result at interior means. For cyclic functions in prime dimensions the minimum at balance is $\\log n+O(1)$ in the same normalization. We also characterize the feasible interior counts. At the optimal leading constant the rescaled Fourier level converges to a Poisson variable conditioned to be positive, and the output process has an immigration and death description. Yet balanced extremizing sequences can be asymptotically at distance $1/2$ from every unate function. We disprove the stronger conjecture of Falik and Samorodnitsky about martingale differences in a prescribed order and prove it on average over orders. A finite counterexample uses an address followed by weighted data bits. Further examples have all influences equal. Some finite inequalities use interval computations.",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/sharp-influence-inequality-cube/attribution-2027-01-01/Talagrand.tex",
     "plainLanguage": {
       "question": "How much can a single switch matter?",
-      "answer": "Imagine a decision made by a row of on/off switches. Each switch has an influence, the chance that flipping it changes the decision. The paper puts a tight limit on how much the result can vary given those influences. A rule requiring several particular switches to be set a certain way reaches the limit."
+      "answer": "Each switch has an influence, the chance that flipping it changes a decision. Arnav Sinha proved a sharp bound on how much the result can vary. This paper studies when equality holds and how the best influence bound changes with the probability of a yes."
     },
-    "method": "The authors compare two ways to measure a decision rule. One asks how often the output varies. The other changes one input at a time and records when the answer flips. Testing a rule with several required settings shows why the proposed bound cannot be tightened.",
+    "method": "The authors give another proof of the variance inequality and analyze rules with a fixed probability of passing. They also show that a proposed bound on how much each revealed vote tells us can fail in a fixed order, although it holds when averaged over random orders.",
     "references": [
       {
         "text": "M. Ben-Or and N. Linial, Collective coin flipping, robust voting schemes and minima of Banzhaf values, 26th IEEE Symposium on Foundations of Computer Science (1985), 408–416.",
@@ -767,7 +767,7 @@
       },
       {
         "text": "M. Talagrand, On Russo’s approximate zero-one law, Ann. Probab. 22 (1994), 1576–1587.",
-        "page": 169,
+        "page": 170,
         "links": []
       },
       {
@@ -781,6 +781,13 @@
         "text": "P. Maga, Classical analytic number theory, lecture notes, Corollary 3.5.6.",
         "page": 170,
         "links": []
+      },
+      {
+        "text": "A. Sinha, Sharp Squared-Influence Inequality on the Uniform Boolean Cube (Lean 4 Formalization), Zenodo, 27 December 2026.",
+        "page": 170,
+        "links": [
+          "https://doi.org/10.5281/zenodo.25690331"
+        ]
       }
     ],
     "related": [
@@ -6974,13 +6981,13 @@
     "updated": "2027-01-01",
     "doi": "10.5281/zenodo.25806859",
     "pdf": "https://research.gounder.com/kleitman-west-all-ranks/kleitman-west-all-ranks.pdf",
-    "abstract": "We determine the maximum number of edges induced by a given number of vertices of a Johnson graph, up to a relative error tending uniformly to zero over all ranks and all nontrivial family sizes. The formula uses a real parameter determined by a binomial coefficient. When this parameter grows, the initial segment in lexicographic order is asymptotically optimal. The proof in that range removes one occupied and one vacant coordinate at random. A convex function of the normalized edge count pays for the correlation between the remaining edges and the information revealed. For families of polynomial size, a decomposition of partitions in a rectangle reduces the problem to bounded rank, where we use the fixed-rank theorem of Zeng.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-all-ranks/e98a9bebf71fd296706964cb0953ac454c9e571d/The-Kleitman-West-Problem-at-All-Ranks-and-Sizes.tex",
+    "abstract": "Wren Aquila obtained a uniform asymptotic formula for the largest induced edge count in Johnson graphs over all ranks and family sizes. We give another proof and quantitative estimates. When the effective rank grows, random deletion of an occupied and a vacant coordinate gives a bound in terms of entropy and an explicit estimate for lexicographic families. A convex function of the normalized edge count controls the effect of conditioning on the two deleted positions. For polynomial family sizes we use partitions in a rectangle to bound the relative cost of reducing the rank to a constant. The reduced rank depends only on the exponent of the polynomial bound. We then apply the fixed-rank theorem of Zeng.",
+    "abstractSource": "https://raw.githubusercontent.com/Kohze/kleitman-west-all-ranks/attribution-2027-01-01/The-Kleitman-West-Problem-at-All-Ranks-and-Sizes.tex",
     "plainLanguage": {
       "question": "Can one estimate cover both tiny and enormous collections of teams?",
-      "answer": "A single formula estimates the most pairs that can differ by one player across all team sizes and collection sizes. Its relative error shrinks as the pool grows. In a broad range, simply taking the first teams in dictionary order gets close to that score."
+      "answer": "Wren Aquila found a formula estimating how many pairs of teams can differ by one player. This paper gives another way to obtain that estimate and bounds the error when a large team problem is reduced to a smaller one."
     },
-    "method": "The estimate translates the requested number of teams into an effective pool size using the formula for counting combinations. The authors compare the resulting score with the true optimum over many regimes. Uniform control of relative error is what makes a single formula useful.",
+    "method": "The proof removes one randomly chosen player and one player outside the team. An entropy estimate controls the effect on the edge count. For collections of polynomial size, a second argument bounds the cost of reducing the team size to a constant.",
     "references": [
       {
         "text": "R. Ahlswede and G. O. H. Katona, Graphs with maximal number of adjacent pairs of edges, Acta Math. Acad. Sci. Hungar. 32 (1978), 97–120.",
@@ -7002,6 +7009,13 @@
         "page": 10,
         "links": [
           "https://arxiv.org/abs/2611.05162"
+        ]
+      },
+      {
+        "text": "W. Aquila, The Kleitman–West edge count at all ranks, Hexagon 2612.09758v1, 28 December 2026.",
+        "page": 10,
+        "links": [
+          "https://hexagonmath.org/2612.09758v1"
         ]
       }
     ],
