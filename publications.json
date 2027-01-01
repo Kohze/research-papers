@@ -27,7 +27,7 @@
     "doi": "10.5281/zenodo.25873488",
     "pdf": "https://research.gounder.com/canonical-thresholds-common-prime-divisors/canonical-thresholds-common-prime-divisors.pdf",
     "abstract": "Let g be the gcd of several fixed integer polynomials at a uniform point in a cube of side X. Record g and the point modulo g. For common zero sets of codimension at least two with canonical threshold γ<1, the total variation distance from the independent local model is asymptotic to C X^(−γ)(log X)^(b−1). Here C>0 and b counts critical divisors over the ground field. At γ=1 in codimension at least three, the logarithmic power increases to b. Every positive integer b occurs in three variables. We characterize the least normalized coefficient by uniformity of local coordinate projections and prove density of the coefficients on a half-line. We also obtain periodic corrections for γ>1 and treat simultaneous gcds and smooth sampling. The coefficient problem leads to limit laws for counts of reduced residues in intervals. Averaging over lengths gives Brownian motion on a random time scale determined by the divisors of the modulus. Its measure has dimension log 2 for the uniform-integer ensemble. Prescribing a power of the modulus as the length adds an independent normal fluctuation conditional on the time change. For a common length H=H(Y) → ∞, H ≤  Y^A with A fixed, the count at a uniform starting point has variance asymptotic to φ(m)/(6m) times the number of squarefree divisors of m up to H for almost all m ≤  Y. We give a joint normal approximation at any fixed number of such lengths. On one record, fitting the cumulative counts by a line gives asymptotically standard normal studentized residuals and estimates half the terminal variance. At any fixed length exponent strictly between zero and one, the residual law holds uniformly over every start. At start one we prove a temporal normal law at every prescribed length tending to infinity. A Gaussian transition describes failure at the worst start for short records. From one binary record of length n with up to E arbitrary errors, the full divisor distribution is consistently estimable at every start if and only if liminf log(n/(E+1))/log Y ≥ 1/2. The number of retained bits can diverge arbitrarily slowly. Finally a time change estimated from a single record at an interior exponent gives a Brownian limit for the empirical distribution of paths, uniformly over starting points.",
-    "abstractSource": "https://github.com/Kohze/canonical-thresholds-common-prime-divisors/blob/v1.10.1/Canonical-Thresholds.tex",
+    "abstractSource": "https://github.com/Kohze/canonical-thresholds-common-prime-divisors/blob/v1.10.2/Canonical-Thresholds.tex",
     "plainLanguage": {
       "question": "What can a string of zeros and ones tell us about a hidden number?",
       "answer": "Pick a number and keep it secret. For each integer in a row, write 1 if it shares no prime factor with your number and 0 otherwise. The paper shows how, for most choices of the hidden number, a long enough record reveals how its divisors are distributed by size."
@@ -206,11 +206,11 @@
         ]
       },
       {
-        "text": "T. Rudd, Working Notes in Mathematics and Statistics, version 0.224.0, January 2027, chapters One-Bit Recovery of Zeros and Prime-Square Poles from One Block and Dependence and Time Reversal in Pooled Cosine Signs on a Haar Subtorus, doi:10.5281/zenodo.25574602 (collection).",
+        "text": "Tavis Rudd, Working Notes in Mathematics and Statistics, working notes, January 2027, DOI 10.5281/zenodo.25574602.",
         "page": 68,
         "links": [
-          "https://github.com/tavisrudd/init-working-notes/tree/341da3f1d3211990c907aac048d789441f11d678",
-          "https://doi.org/10.5281/zenodo.25574602"
+          "https://doi.org/10.5281/zenodo.25574602",
+          "https://github.com/tavisrudd/init-working-notes/tree/341da3f1d3211990c907aac048d789441f11d678"
         ]
       },
       {
