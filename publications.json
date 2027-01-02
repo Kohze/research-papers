@@ -1,5 +1,184 @@
 [
   {
+    "title": "Extrema of fixed-order martingale entropy",
+    "url": "https://research.gounder.com/extrema-fixed-order-entropy/",
+    "field": "Mathematics",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Robin Gounder",
+        "url": "https://research.gounder.com/authors/robin-gounder/",
+        "sameAs": [
+          "https://orcid.org/0009-0008-7755-7081",
+          "https://scholar.google.com/citations?user=jFUaxcwAAAAJ&hl=en"
+        ]
+      },
+      {
+        "@type": "Person",
+        "name": "Samuel Schmidt",
+        "url": "https://research.gounder.com/authors/samuel-schmidt/",
+        "sameAs": [
+          "https://orcid.org/0000-0001-9001-7970"
+        ]
+      }
+    ],
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "doi": "10.5281/zenodo.25895646",
+    "pdf": "https://research.gounder.com/extrema-fixed-order-entropy/extrema-fixed-order-entropy.pdf",
+    "abstract": "We determine the minimum positive entropy and the minimum positive values of both influence-normalized ratios in every dimension at least two. Changing one output of parity or its complement gives all ratio minimizers. We prove a sharp bias inequality with stability, reduce the entropy maximum in sufficiently large dimensions to a discrete optimization and calculate the minimum at each minority size through 32 in any dimension. The two global upper coefficients remain open.",
+    "abstractSource": "https://doi.org/10.5281/zenodo.25895646",
+    "plainLanguage": {
+      "question": "Which voting rules come closest to zero entropy without reaching it?",
+      "answer": "A parity rule asks whether the number of yes votes is odd. Change the outcome on just one ballot. This gives the smallest positive value of both ratios comparing entropy to influence, in every dimension from two onward."
+    },
+    "method": "The proof separates the entropy calculation from a boundary count on the cube. It also shows why the rules maximizing entropy in large dimensions cannot maximize the two normalized ratios. An integer calculation treats every minority size through 32.",
+    "references": [
+      {
+        "text": "D. Falik and A. Samorodnitsky, Edge-isoperimetric inequalities and influences, Combinatorics, Probability and Computing 16 (2007), 693–712.",
+        "links": [
+          "https://arxiv.org/abs/math/0512636"
+        ],
+        "page": 14
+      },
+      {
+        "text": "R. Gounder and S. Schmidt, A counterexample to the Falik–Samorodnitsky entropy conjecture on the discrete cube, Zenodo (2027).",
+        "links": [
+          "https://doi.org/10.5281/zenodo.25895615"
+        ],
+        "page": 14
+      },
+      {
+        "text": "R. Gounder and S. Schmidt, Fixed-order martingale entropy on the discrete cube, Zenodo (2027).",
+        "links": [
+          "https://doi.org/10.5281/zenodo.25895640"
+        ],
+        "page": 14
+      }
+    ],
+    "related": [
+      "https://research.gounder.com/fixed-order-martingale-entropy/",
+      "https://research.gounder.com/sharp-influence-inequality-cube/"
+    ]
+  },
+  {
+    "title": "Fixed-order martingale entropy on the discrete cube",
+    "url": "https://research.gounder.com/fixed-order-martingale-entropy/",
+    "field": "Mathematics",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Robin Gounder",
+        "url": "https://research.gounder.com/authors/robin-gounder/",
+        "sameAs": [
+          "https://orcid.org/0009-0008-7755-7081",
+          "https://scholar.google.com/citations?user=jFUaxcwAAAAJ&hl=en"
+        ]
+      },
+      {
+        "@type": "Person",
+        "name": "Samuel Schmidt",
+        "url": "https://research.gounder.com/authors/samuel-schmidt/",
+        "sameAs": [
+          "https://orcid.org/0000-0001-9001-7970"
+        ]
+      }
+    ],
+    "published": "2027-01-01",
+    "updated": "2027-01-02",
+    "doi": "10.5281/zenodo.25895640",
+    "pdf": "https://research.gounder.com/fixed-order-martingale-entropy/fixed-order-martingale-entropy.pdf",
+    "abstract": "We study the entropy of squared martingale differences in a prescribed coordinate order. The sharp coefficient for a single Boolean split is π²/4 − π/2. For the entire order we obtain upper coefficients 0.87972 and 0.89195 for the ordinary and variance-subtracted ratios, respectively. Finite examples and Gaussian constructions give lower bounds. Both optimal global coefficients remain open.",
+    "abstractSource": "https://doi.org/10.5281/zenodo.25895640",
+    "plainLanguage": {
+      "question": "How much can the order of the votes change what we learn?",
+      "answer": "Imagine uncovering votes one at a time. Some votes change your prediction only in rare situations. The paper measures how concentrated those changes are. A sharp bound for one reveal turns out to leave room for improvement over a complete sequence."
+    },
+    "method": "The authors calculate the exact cost of a single split and bound the whole sequence by tracking how the conditional mean changes. Explicit Boolean examples and Gaussian constructions give lower bounds. Both optimal global coefficients remain open.",
+    "references": [
+      {
+        "text": "D. Falik and A. Samorodnitsky, Edge-isoperimetric inequalities and influences, Combinatorics, Probability and Computing 16 (2007), 693–712.",
+        "links": [
+          "https://arxiv.org/abs/math/0512636"
+        ],
+        "page": 18
+      },
+      {
+        "text": "R. Gounder and S. Schmidt, A counterexample to the Falik–Samorodnitsky entropy conjecture on the discrete cube, Zenodo (2027).",
+        "links": [
+          "https://doi.org/10.5281/zenodo.25895615"
+        ],
+        "page": 18
+      }
+    ],
+    "related": [
+      "https://research.gounder.com/sharp-influence-inequality-cube/",
+      "https://research.gounder.com/extrema-fixed-order-entropy/"
+    ]
+  },
+  {
+    "title": "Sharp influence at every attainable density",
+    "url": "https://research.gounder.com/sharp-influence-attainable-density/",
+    "field": "Mathematics",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Robin Gounder",
+        "url": "https://research.gounder.com/authors/robin-gounder/",
+        "sameAs": [
+          "https://orcid.org/0009-0008-7755-7081",
+          "https://scholar.google.com/citations?user=jFUaxcwAAAAJ&hl=en"
+        ]
+      },
+      {
+        "@type": "Person",
+        "name": "Samuel Schmidt",
+        "url": "https://research.gounder.com/authors/samuel-schmidt/",
+        "sameAs": [
+          "https://orcid.org/0000-0001-9001-7970"
+        ]
+      }
+    ],
+    "published": "2027-01-01",
+    "updated": "2027-01-02",
+    "doi": "10.5281/zenodo.25895638",
+    "pdf": "https://research.gounder.com/sharp-influence-attainable-density/sharp-influence-attainable-density.pdf",
+    "abstract": "Among Boolean functions with a prescribed number of accepting inputs, we determine the least possible largest influence to leading order, with uniform relative error over every nontrivial count. The same asymptotic holds for the root mean square and every fixed power mean of order greater than one. The accompanying proof appendix develops the weighted profile used in the formalization.",
+    "abstractSource": "https://doi.org/10.5281/zenodo.25895638",
+    "plainLanguage": {
+      "question": "How little power can the most influential voter have?",
+      "answer": "Suppose a voting rule must pass on exactly a given number of ballots. A voter has influence when changing that one vote changes the outcome. The paper finds the smallest possible influence of the most powerful voter to leading order, even when very few ballots pass."
+    },
+    "method": "The proof combines a weighted influence estimate with constructions that meet the exact ballot count. The appendix explains the argument behind the Lean formalization. Sinha’s earlier variance bound already gives the leading lower estimate when the smaller mass tends to zero.",
+    "references": [
+      {
+        "text": "J. Kahn, G. Kalai and N. Linial, The influence of variables on Boolean functions, FOCS (1988), 68–80.",
+        "links": [
+          "https://doi.org/10.1109/SFCS.1988.21923"
+        ],
+        "page": 3
+      },
+      {
+        "text": "A. Sinha, Sharp Squared-Influence Inequality on the Uniform Boolean Cube (Lean 4 Formalization), Zenodo (2026).",
+        "links": [
+          "https://doi.org/10.5281/zenodo.25690331"
+        ],
+        "page": 3
+      },
+      {
+        "text": "R. Gounder and S. Schmidt, A counterexample to the Falik–Samorodnitsky entropy conjecture on the discrete cube, Zenodo (2027).",
+        "links": [
+          "https://doi.org/10.5281/zenodo.25895615"
+        ],
+        "page": 3
+      }
+    ],
+    "related": [
+      "https://research.gounder.com/sharp-influence-inequality-cube/",
+      "https://research.gounder.com/fixed-order-martingale-entropy/"
+    ]
+  },
+  {
     "title": "Canonical thresholds and the distribution of common prime divisors",
     "url": "https://research.gounder.com/canonical-thresholds-common-prime-divisors/",
     "field": "Mathematics",
@@ -953,11 +1132,11 @@
       }
     ],
     "published": "2026-12-31",
-    "updated": "2027-01-01",
-    "doi": "10.5281/zenodo.25870053",
-    "pdf": "https://research.gounder.com/sharp-influence-inequality-cube/sharp-influence-inequality-cube.pdf",
+    "updated": "2027-01-02",
+    "doi": "10.5281/zenodo.25895615",
+    "pdf": "https://research.gounder.com/sharp-influence-inequality-cube/zenodo-25895615.pdf",
     "abstract": "We disprove Conjecture 3.3 of Falik and Samorodnitsky (2005) on the entropy of squared martingale differences of a Boolean function. A finite counterexample reveals address bits before the data bits they select. The inequality holds with the conjectured sharp constant when the coordinates are revealed in a uniformly random order. In fact, it holds separately for each coordinate after averaging. We also construct counterexamples with equal influences. We give another proof of Sinha's variance bound, classify equality and determine the optimal leading constant for the largest influence at each fixed mean. At exact balance let $a_n$ be $n$ times the minimum power mean of influences of any fixed order greater than one, including the maximum. The limit points of $a_n-\\log n+\\log\\log n$ form the interval $[0,\\log(4/3)]$. At interior means the corresponding result involves the Takagi function. At the optimal leading constant the rescaled Fourier level converges to a Poisson variable conditioned to be positive. Balanced extremizing sequences can nevertheless be asymptotically at distance $1/2$ from every unate function. Some finite inequalities use interval computations.",
-    "abstractSource": "https://raw.githubusercontent.com/Kohze/sharp-influence-inequality-cube/conjecture-3.3-2027-01-01/Talagrand.tex",
+    "abstractSource": "https://doi.org/10.5281/zenodo.25895615",
     "plainLanguage": {
       "question": "Does the order of counting votes matter?",
       "answer": "The final tally stays the same, but the prediction can change very differently along the way. Gounder and Schmidt disprove a 21-year-old conjecture about those changes. They also prove that the proposed bound holds on average when all counting orders are equally likely."
@@ -1046,9 +1225,26 @@
         "links": [
           "https://doi.org/10.5281/zenodo.25690331"
         ]
+      },
+      {
+        "text": "R. Gounder and S. Schmidt, Sharp influence inequalities on the cube in Lean (2027).",
+        "links": [
+          "https://github.com/Kohze/sharp-influence-lean/releases/tag/v1.3.0"
+        ],
+        "page": 170
+      },
+      {
+        "text": "R. Gounder and S. Schmidt, Sharp influence at every attainable density, technical note and proof appendix (2027).",
+        "links": [
+          "https://github.com/Kohze/sharp-influence-inequality-cube/releases/tag/full-range-kkl-2027-01-01"
+        ],
+        "page": 170
       }
     ],
     "related": [
+      "https://research.gounder.com/sharp-influence-attainable-density/",
+      "https://research.gounder.com/fixed-order-martingale-entropy/",
+      "https://research.gounder.com/extrema-fixed-order-entropy/",
       "https://research.gounder.com/higher-influences-cube-detection/",
       "https://research.gounder.com/biased-cube-isoperimetry/",
       "https://research.gounder.com/average-hamming-distance-extremal/"

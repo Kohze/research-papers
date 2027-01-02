@@ -1,5 +1,56 @@
 [
   {
+    "id": "extrema-fixed-order-entropy",
+    "title": "Extrema of fixed-order martingale entropy",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2027-01-02",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/extrema-fixed-order-entropy/",
+    "doi": "10.5281/zenodo.25895646",
+    "keywords": "Boolean functions, martingale entropy, influences, discrete cube, extremizers, stability",
+    "links": {
+      "PDF": "https://research.gounder.com/extrema-fixed-order-entropy/extrema-fixed-order-entropy.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25895646",
+      "GitHub": "https://github.com/Kohze/sharp-influence-inequality-cube/releases/tag/fixed-order-extrema-2027-01-02"
+    },
+    "pages": "14 pages"
+  },
+  {
+    "id": "fixed-order-martingale-entropy",
+    "title": "Fixed-order martingale entropy on the discrete cube",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2027-01-01",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/fixed-order-martingale-entropy/",
+    "doi": "10.5281/zenodo.25895640",
+    "keywords": "martingale entropy, fixed order, Boolean functions, discrete cube, Gaussian scores, influences",
+    "links": {
+      "PDF": "https://research.gounder.com/fixed-order-martingale-entropy/fixed-order-martingale-entropy.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25895640",
+      "GitHub": "https://github.com/Kohze/sharp-influence-inequality-cube/releases/tag/fixed-order-entropy-2027-01-01"
+    },
+    "pages": "18 pages"
+  },
+  {
+    "id": "sharp-influence-attainable-density",
+    "title": "Sharp influence at every attainable density",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2027-01-01",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/sharp-influence-attainable-density/",
+    "doi": "10.5281/zenodo.25895638",
+    "keywords": "Boolean functions, KKL inequality, exact cardinality, influences, discrete cube, Lean formalization",
+    "links": {
+      "PDF": "https://research.gounder.com/sharp-influence-attainable-density/sharp-influence-attainable-density.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25895638",
+      "GitHub": "https://github.com/Kohze/sharp-influence-inequality-cube/releases/tag/full-range-kkl-2027-01-01"
+    },
+    "pages": "3 pages"
+  },
+  {
     "id": "canonical-thresholds-common-prime-divisors",
     "title": "Canonical thresholds and the distribution of common prime divisors",
     "field": "Mathematics",
@@ -76,14 +127,13 @@
     "date": "2026-12-31",
     "venue": "Preprint",
     "url": "https://research.gounder.com/sharp-influence-inequality-cube/",
-    "doi": "10.5281/zenodo.25870053",
-    "keywords": "Preprint 2026-12-31 sharp-influence-inequality-cube 10.5281/zenodo.25870053 Boolean functions influences discrete cube variance entropy edge isoperimetry 05D05 60C05 42C10 martingale entropy reveal orders KKL fixed mean exact balance Sinha Gounder Schmidt Falik Samorodnitsky 3.3 Lean",
+    "doi": "10.5281/zenodo.25895615",
+    "keywords": "Preprint 2026-12-31 sharp-influence-inequality-cube 10.5281/zenodo.25895615 Boolean functions influences discrete cube variance entropy edge isoperimetry 05D05 60C05 42C10 martingale entropy reveal orders KKL fixed mean exact balance Sinha Gounder Schmidt Falik Samorodnitsky 3.3 Lean",
     "links": {
-      "PDF": "https://research.gounder.com/sharp-influence-inequality-cube/sharp-influence-inequality-cube.pdf",
-      "DOI": "https://doi.org/10.5281/zenodo.25870053",
+      "PDF": "https://research.gounder.com/sharp-influence-inequality-cube/zenodo-25895615.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25895615",
       "GitHub": "https://github.com/Kohze/sharp-influence-inequality-cube/releases/tag/fixed-mean-kkl-2027-01-01",
-      "Revised PDF": "https://research.gounder.com/sharp-influence-inequality-cube/fixed-mean-kkl-2027-01-01.pdf",
-      "Lean": "https://github.com/Kohze/sharp-influence-lean/releases/tag/v1.2.0"
+      "Lean": "https://github.com/Kohze/sharp-influence-lean/releases/tag/v1.3.0"
     },
     "pages": "170 pages"
   },
