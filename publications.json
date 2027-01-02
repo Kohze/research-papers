@@ -1,5 +1,198 @@
 [
   {
+    "title": "Divisors and unions of blocks in the symmetric intersection problem",
+    "url": "https://research.gounder.com/divisors-symmetric-intersection/",
+    "field": "Mathematics",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Robin Gounder",
+        "url": "https://research.gounder.com/authors/robin-gounder/",
+        "sameAs": [
+          "https://orcid.org/0009-0008-7755-7081",
+          "https://scholar.google.com/citations?user=jFUaxcwAAAAJ&hl=en"
+        ]
+      },
+      {
+        "@type": "Person",
+        "name": "Samuel Schmidt",
+        "url": "https://research.gounder.com/authors/samuel-schmidt/",
+        "sameAs": [
+          "https://orcid.org/0000-0001-9001-7970"
+        ]
+      }
+    ],
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "doi": "10.5281/zenodo.25906268",
+    "pdf": "https://research.gounder.com/divisors-symmetric-intersection/divisors-symmetric-intersection.pdf",
+    "abstract": "We study how divisors of the ground-set size affect the maximum density of a symmetric intersecting family. We minimize a cost over block sizes and numbers of consecutive blocks. In a sparse regime where this construction improves sufficiently on the interval bound, the minimum determines the scaled logarithmic deficit up to a vanishing additive error. We construct intermediate asymptotics, derive a local law for changing the layer and describe the forced coordinates of near-optimal families.",
+    "abstractSource": "https://doi.org/10.5281/zenodo.25906268",
+    "plainLanguage": {
+      "question": "How many equal blocks should a set completely fill?",
+      "answer": "When teams have to overlap, splitting the population into equal blocks can help. Filling more consecutive blocks uses up more team members, but it also makes it easier for another team to meet that part of the population. The paper compares the possible block sizes and how many blocks to fill. Sometimes a few small blocks work better than a single large one."
+    },
+    "method": "The paper minimizes a cost over the divisors of the population size and the number of consecutive blocks. When the improvement over the interval bound exceeds the threshold in Theorem 1.1, the minimum determines the scaled logarithmic deficit up to an error tending to zero. The proof shows how the coordinates forced to be present approximate a union of orbits.",
+    "references": [
+      {
+        "text": "D. Ellis, G. Kalai and B. Narayanan, On symmetric intersecting families, European Journal of Combinatorics 86 (2020), 103094, Sections 3 and 5.",
+        "links": [
+          "https://arxiv.org/abs/1702.02607v8"
+        ],
+        "page": 8
+      },
+      {
+        "text": "R. Gounder and S. Schmidt, Prime and block layers in the symmetric intersection problem, preprint, 2 January 2027, Sections 2, 5 and 6.",
+        "links": [
+          "https://github.com/Kohze/sparse-transitive-intersecting-families/releases/tag/prime-block-preprint-2027-01-02"
+        ],
+        "page": 8
+      },
+      {
+        "text": "E. Mossel, J. Niles-Weed, N. Sun and I. Zadik, A second moment proof of the spread lemma, arXiv:2209.11347, Theorem 1.2.",
+        "links": [
+          "https://arxiv.org/abs/2209.11347"
+        ],
+        "page": 8
+      }
+    ],
+    "related": [
+      "https://research.gounder.com/sparse-transitive-intersecting-families/",
+      "https://research.gounder.com/prime-and-block-layers/"
+    ]
+  },
+  {
+    "title": "Prime and block layers in the symmetric intersection problem",
+    "url": "https://research.gounder.com/prime-and-block-layers/",
+    "field": "Mathematics",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Robin Gounder",
+        "url": "https://research.gounder.com/authors/robin-gounder/",
+        "sameAs": [
+          "https://orcid.org/0009-0008-7755-7081",
+          "https://scholar.google.com/citations?user=jFUaxcwAAAAJ&hl=en"
+        ]
+      },
+      {
+        "@type": "Person",
+        "name": "Samuel Schmidt",
+        "url": "https://research.gounder.com/authors/samuel-schmidt/",
+        "sameAs": [
+          "https://orcid.org/0000-0001-9001-7970"
+        ]
+      }
+    ],
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "doi": "10.5281/zenodo.25906223",
+    "pdf": "https://research.gounder.com/prime-and-block-layers/prime-and-block-layers.pdf",
+    "abstract": "We study the largest transitive intersecting family of sets of a given size. In a sparse range we determine the scaled logarithmic deficit up to a vanishing additive error on prime ground sets and on dimensions with a matching divisor. We prove that such a divisor is necessary to attain the smaller endpoint and describe near-optimal families. We also obtain a leading asymptotic below the transition and a variational bound attained on suitable sequences at the transition.",
+    "abstractSource": "https://doi.org/10.5281/zenodo.25906223",
+    "plainLanguage": {
+      "question": "Why does it matter whether the number of points is prime?",
+      "answer": "Suppose every pair of teams must share a member and the rules treat every person symmetrically. If the population splits into equal groups, teams can qualify by filling one group and meeting a prescribed selection of others. A prime population has no such division into equal groups of intermediate size. In the sparse range studied here, that restriction changes how large the collection can be."
+    },
+    "method": "In a specified sparse regime the paper finds both endpoints for a scaled logarithm of the reciprocal density. Prime sizes attain the larger deficit. A divisor of the right size is necessary and sufficient for attaining the smaller one. The proof uses Pollard’s theorem on prime cycles and shows that almost every member of a family attaining the smaller deficit nearly fills a block.",
+    "references": [
+      {
+        "text": "D. Ellis, G. Kalai and B. Narayanan, On symmetric intersecting families, European Journal of Combinatorics 86 (2020), 103094, Sections 3 and 5.",
+        "links": [
+          "https://arxiv.org/abs/1702.02607v8"
+        ],
+        "page": 9
+      },
+      {
+        "text": "R. Gounder and S. Schmidt, Sparse transitive intersecting families and the cost of an empty block, preprint, 2 January 2027.",
+        "links": [
+          "https://github.com/Kohze/sparse-transitive-intersecting-families/releases/tag/sparse-preprint-2027-01-02"
+        ],
+        "page": 9
+      },
+      {
+        "text": "E. Mossel, J. Niles-Weed, N. Sun and I. Zadik, A second moment proof of the spread lemma, arXiv:2209.11347, Theorem 1.2.",
+        "links": [
+          "https://arxiv.org/abs/2209.11347"
+        ],
+        "page": 9
+      },
+      {
+        "text": "J. M. Pollard, A generalisation of the theorem of Cauchy and Davenport, J. London Math. Soc. (2) 8 (1974), 460–462.",
+        "links": [
+          "https://doi.org/10.1112/jlms/s2-8.3.460"
+        ],
+        "page": 9
+      }
+    ],
+    "related": [
+      "https://research.gounder.com/sparse-transitive-intersecting-families/",
+      "https://research.gounder.com/divisors-symmetric-intersection/"
+    ]
+  },
+  {
+    "title": "Sparse transitive intersecting families and the cost of an empty block",
+    "url": "https://research.gounder.com/sparse-transitive-intersecting-families/",
+    "field": "Mathematics",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Robin Gounder",
+        "url": "https://research.gounder.com/authors/robin-gounder/",
+        "sameAs": [
+          "https://orcid.org/0009-0008-7755-7081",
+          "https://scholar.google.com/citations?user=jFUaxcwAAAAJ&hl=en"
+        ]
+      },
+      {
+        "@type": "Person",
+        "name": "Samuel Schmidt",
+        "url": "https://research.gounder.com/authors/samuel-schmidt/",
+        "sameAs": [
+          "https://orcid.org/0000-0001-9001-7970"
+        ]
+      }
+    ],
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "doi": "10.5281/zenodo.25906211",
+    "pdf": "https://research.gounder.com/sparse-transitive-intersecting-families/sparse-transitive-intersecting-families.pdf",
+    "abstract": "We give a counterexample to the longest-run conjecture of Ellis, Kalai and Narayanan. At every fixed density strictly between zero and one half, there are dimensions in which an equal-block family beats the cyclic run family by an unbounded factor, even if all ties are counted for the latter. For sparse layers we derive a leading asymptotic for the logarithm of the reciprocal extremal density in a specified range. A coupling reduces the required spread estimate to a scale set by the log probability.",
+    "abstractSource": "https://doi.org/10.5281/zenodo.25906211",
+    "plainLanguage": {
+      "question": "Can a rule based on blocks beat the longest run around a circle?",
+      "answer": "Arrange seats around a circle. We want a large collection of seating plans with the same number of occupied seats. Any two plans must share at least one occupied seat, and every seat must play the same role. One rule asks for a longer run of occupied seats than of empty seats. Dividing the seats into equal blocks, filling one block and using at least one seat in every other block can admit many more plans. The full block in one plan must meet every other plan."
+    },
+    "method": "For every fixed density strictly between zero and one half, the ratio of the two counts grows without bound along suitable dimensions. This gives counterexamples to the exact conjecture of Ellis, Kalai and Narayanan even if ties are given to the circular rule. A separate argument estimates the largest possible family when the occupied fraction tends to zero.",
+    "references": [
+      {
+        "text": "D. Ellis, G. Kalai and B. Narayanan, On symmetric intersecting families, European Journal of Combinatorics 86 (2020), 103094. We use Sections 3 and 5 of arXiv version 8.",
+        "links": [
+          "https://arxiv.org/abs/1702.02607v8"
+        ],
+        "page": 5
+      },
+      {
+        "text": "R. Gounder and S. Schmidt, Sharp threshold widths and influences in product spaces, Zenodo (2027).",
+        "links": [
+          "https://doi.org/10.5281/zenodo.25902999"
+        ],
+        "page": 5
+      },
+      {
+        "text": "E. Mossel, J. Niles-Weed, N. Sun and I. Zadik, A second moment proof of the spread lemma, arXiv:2209.11347, Theorem 1.2.",
+        "links": [
+          "https://arxiv.org/abs/2209.11347"
+        ],
+        "page": 5
+      }
+    ],
+    "related": [
+      "https://research.gounder.com/prime-and-block-layers/",
+      "https://research.gounder.com/divisors-symmetric-intersection/"
+    ]
+  },
+  {
     "title": "Juntas and disjoint cylinders at small edge excess",
     "url": "https://research.gounder.com/juntas-small-edge-excess/",
     "field": "Mathematics",

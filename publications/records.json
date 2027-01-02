@@ -1,5 +1,56 @@
 [
   {
+    "id": "divisors-symmetric-intersection",
+    "title": "Divisors and unions of blocks in the symmetric intersection problem",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2027-01-02",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/divisors-symmetric-intersection/",
+    "doi": "10.5281/zenodo.25906268",
+    "keywords": "Symmetric intersecting families, divisors, permutation groups, block systems, relative entropy, extremal combinatorics",
+    "links": {
+      "PDF": "https://research.gounder.com/divisors-symmetric-intersection/divisors-symmetric-intersection.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25906268",
+      "GitHub": "https://github.com/Kohze/sparse-transitive-intersecting-families/releases/tag/divisors-preprint-2027-01-02"
+    },
+    "pages": "8 pages"
+  },
+  {
+    "id": "prime-and-block-layers",
+    "title": "Prime and block layers in the symmetric intersection problem",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2027-01-02",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/prime-and-block-layers/",
+    "doi": "10.5281/zenodo.25906223",
+    "keywords": "Symmetric intersecting families, prime cycles, Pollard’s theorem, block systems, sharp thresholds, relative entropy",
+    "links": {
+      "PDF": "https://research.gounder.com/prime-and-block-layers/prime-and-block-layers.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25906223",
+      "GitHub": "https://github.com/Kohze/sparse-transitive-intersecting-families/releases/tag/prime-block-preprint-2027-01-02"
+    },
+    "pages": "9 pages"
+  },
+  {
+    "id": "sparse-transitive-intersecting-families",
+    "title": "Sparse transitive intersecting families and the cost of an empty block",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2027-01-02",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/sparse-transitive-intersecting-families/",
+    "doi": "10.5281/zenodo.25906211",
+    "keywords": "Intersecting families, transitive groups, extremal set theory, spread lemma, cyclic runs, Boolean cube",
+    "links": {
+      "PDF": "https://research.gounder.com/sparse-transitive-intersecting-families/sparse-transitive-intersecting-families.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25906211",
+      "GitHub": "https://github.com/Kohze/sparse-transitive-intersecting-families/releases/tag/sparse-preprint-2027-01-02"
+    },
+    "pages": "5 pages"
+  },
+  {
     "id": "juntas-small-edge-excess",
     "title": "Juntas and disjoint cylinders at small edge excess",
     "field": "Mathematics",
