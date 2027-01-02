@@ -1,5 +1,268 @@
 [
   {
+    "title": "Juntas and disjoint cylinders at small edge excess",
+    "url": "https://research.gounder.com/juntas-small-edge-excess/",
+    "field": "Mathematics",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Robin Gounder",
+        "url": "https://research.gounder.com/authors/robin-gounder/",
+        "sameAs": [
+          "https://orcid.org/0009-0008-7755-7081",
+          "https://scholar.google.com/citations?user=jFUaxcwAAAAJ&hl=en"
+        ]
+      },
+      {
+        "@type": "Person",
+        "name": "Samuel Schmidt",
+        "url": "https://research.gounder.com/authors/samuel-schmidt/",
+        "sameAs": [
+          "https://orcid.org/0000-0001-9001-7970"
+        ]
+      }
+    ],
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "doi": "10.5281/zenodo.25903008",
+    "pdf": "https://research.gounder.com/juntas-small-edge-excess/juntas-small-edge-excess.pdf",
+    "abstract": "We study approximation of Boolean functions with small excess edge boundary. At relative error ε and excess M on the uniform cube, we obtain a junta size bound of 3(log₂(1/p) + M) exp(1.98936 M/ε), where p is the probability of the event. This establishes the proposed dependence in Keller and Lifshitz’s Conjecture 6.1 up to a constant in the exponent. An address construction rules out the literal coefficient in the displayed conjecture. The paper treats varying finite product measures and gives matching leading rates for the number of disjoint cylinders in the stated asymptotic regime.",
+    "abstractSource": "https://doi.org/10.5281/zenodo.25903008",
+    "plainLanguage": {
+      "question": "How many inputs do we need to predict a rare outcome?",
+      "answer": "Suppose a rare outcome depends on many yes-or-no inputs. If changing one input seldom changes the outcome, a shorter list may predict it well. The paper bounds the length of that list. An example in which some bits select which other bit to read shows why the proposed list could be too short."
+    },
+    "method": "Keller and Lifshitz proposed a bound on the number of inputs needed. The paper establishes the proposed growth rate up to a constant in the exponent. The address example rules out the exact factor printed in Conjecture 6.1. The proof also gives bounds for approximations that split the inputs into disjoint cases.",
+    "references": [
+      {
+        "text": "Y. Filmus and D. Minzer, On the proof of Friedgut's DNF conjecture, arXiv:2611.40054.",
+        "links": [
+          "https://arxiv.org/abs/2611.40054"
+        ],
+        "page": 13
+      },
+      {
+        "text": "E. Friedgut, Boolean functions with low average sensitivity depend on few coordinates, Combinatorica 18 (1998), 27–35.",
+        "links": [],
+        "page": 13
+      },
+      {
+        "text": "R. Gounder and S. Schmidt, Fixed-order martingale entropy on the discrete cube, doi:10.5281/zenodo.25895640.",
+        "links": [
+          "https://doi.org/10.5281/zenodo.25895640"
+        ],
+        "page": 13
+      },
+      {
+        "text": "R. Gounder and S. Schmidt, Sharp influence constants on finite products and noise stability of small sets, doi:10.5281/zenodo.25845834.",
+        "links": [
+          "https://doi.org/10.5281/zenodo.25845834"
+        ],
+        "page": 13
+      },
+      {
+        "text": "R. Gounder and S. Schmidt, Distance from a subcube and excess edge boundary, companion manuscript.",
+        "links": [
+          "https://github.com/Kohze/subcube-distance-edge-boundary/releases/tag/v1.0.0"
+        ],
+        "page": 13
+      },
+      {
+        "text": "R. Gounder and S. Schmidt, A counterexample to the Falik–Samorodnitsky entropy conjecture on the discrete cube, doi:10.5281/zenodo.25895615.",
+        "links": [
+          "https://doi.org/10.5281/zenodo.25895615"
+        ],
+        "page": 13
+      },
+      {
+        "text": "R. Gounder and S. Schmidt, Sharp threshold widths and influences in product spaces, companion manuscript.",
+        "links": [
+          "https://doi.org/10.5281/zenodo.25902999"
+        ],
+        "page": 13
+      },
+      {
+        "text": "P. Keevash and E. Long, A stability result for the cube edge isoperimetric inequality, J. Combin. Theory Ser. A 155 (2018), 360–375.",
+        "links": [
+          "https://people.maths.ox.ac.uk/keevash/papers/EdgeIsoJournal.pdf"
+        ],
+        "page": 13
+      },
+      {
+        "text": "C. Liu and B. Meng, Bounded relative boundary implies narrow DNF approximation, arXiv:2609.00240.",
+        "links": [
+          "https://arxiv.org/abs/2609.00240"
+        ],
+        "page": 13
+      },
+      {
+        "text": "N. Keller and N. Lifshitz, Approximation of biased Boolean functions of small total influence by DNF's, arXiv:1703.10116v1.",
+        "links": [
+          "https://arxiv.org/abs/1703.10116v1"
+        ],
+        "page": 13
+      }
+    ],
+    "related": [
+      "https://research.gounder.com/sharp-threshold-widths/"
+    ]
+  },
+  {
+    "title": "Sharp threshold widths and influences in product spaces",
+    "url": "https://research.gounder.com/sharp-threshold-widths/",
+    "field": "Mathematics",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Robin Gounder",
+        "url": "https://research.gounder.com/authors/robin-gounder/",
+        "sameAs": [
+          "https://orcid.org/0009-0008-7755-7081",
+          "https://scholar.google.com/citations?user=jFUaxcwAAAAJ&hl=en"
+        ]
+      },
+      {
+        "@type": "Person",
+        "name": "Samuel Schmidt",
+        "url": "https://research.gounder.com/authors/samuel-schmidt/",
+        "sameAs": [
+          "https://orcid.org/0000-0001-9001-7970"
+        ]
+      }
+    ],
+    "published": "2027-01-02",
+    "updated": "2027-01-02",
+    "doi": "10.5281/zenodo.25902999",
+    "pdf": "https://research.gounder.com/sharp-threshold-widths/sharp-threshold-widths.pdf",
+    "abstract": "We give a sharp asymptotic upper bound on the width of the threshold between any two fixed probability levels for increasing transitive Boolean functions. We compare the event probabilities at two different biases directly. Cyclic examples attain the bound, including the case of exact balance in odd dimensions. The paper addresses Rossignol’s question at bias one half. It also gives bounds at sparse biases, weighted influence inequalities on product spaces, sharp enlargement and variance bounds for transitive sets and functions in Gaussian space, and an example of a cyclic rule with power-law switching times.",
+    "abstractSource": "https://doi.org/10.5281/zenodo.25902999",
+    "plainLanguage": {
+      "question": "How wide can the transition of a symmetric voting rule be?",
+      "answer": "Imagine a vote where everyone has the same chance of voting yes and the rule treats voters symmetrically. As support grows, how far must it rise for the chance of passing to go from 20% to 80%? For a large electorate, the paper gives the widest possible gap and constructs voting rules that approach it."
+    },
+    "method": "Rossignol asked how wide a transition can be when it is centered at one half. The proof compares the two ends of the transition directly. Cyclic voting rules attain the leading bound. Sinha previously proved the sharp squared-influence and variance inequalities on the uniform cube. The present comparison studies how the same rule behaves at two different levels of support.",
+    "references": [
+      {
+        "text": "D. Ahlberg and J. E. Steif, with an appendix by G. Pete, Scaling limits for the threshold window: When does a monotone Boolean function flip its outcome? arXiv:1405.7144.",
+        "links": [
+          "https://arxiv.org/abs/1405.7144"
+        ],
+        "page": 36
+      },
+      {
+        "text": "M. Ben-Or and N. Linial, Collective coin flipping, robust voting schemes and minima of Banzhaf values, 26th IEEE Symposium on Foundations of Computer Science (1985), 408–416.",
+        "links": [],
+        "page": 36
+      },
+      {
+        "text": "D. Cordero-Erausquin and M. Ledoux, Hypercontractive measures, Talagrand's inequality, and influences, arXiv:1105.4533.",
+        "links": [
+          "https://arxiv.org/abs/1105.4533"
+        ],
+        "page": 36
+      },
+      {
+        "text": "D. Dachman-Soled, V. Feldman, L.-Y. Tan, A. Wan and K. Wimmer, Approximate resilience, monotonicity, and the complexity of agnostic learning, arXiv:1405.5268.",
+        "links": [
+          "https://arxiv.org/abs/1405.5268"
+        ],
+        "page": 36
+      },
+      {
+        "text": "L. Dümbgen and V. G. Spokoiny, Multiscale testing of qualitative hypotheses, Ann. Statist. 29 (2001), 124–152.",
+        "links": [
+          "https://doi.org/10.1214/aos/996986504"
+        ],
+        "page": 36
+      },
+      {
+        "text": "E. Friedgut and G. Kalai, Every monotone graph property has a sharp threshold, Proc. Amer. Math. Soc. 124 (1996), 2993–3002.",
+        "links": [],
+        "page": 36
+      },
+      {
+        "text": "R. Gounder and S. Schmidt, A counterexample to the Falik–Samorodnitsky entropy conjecture on the discrete cube, manuscript and supplements.",
+        "links": [
+          "https://github.com/Kohze/sharp-influence-inequality-cube"
+        ],
+        "page": 36
+      },
+      {
+        "text": "R. Gounder and S. Schmidt, Sharp influence constants on finite products and noise stability of small sets, doi:10.5281/zenodo.25845834.",
+        "links": [
+          "https://doi.org/10.5281/zenodo.25845834"
+        ],
+        "page": 36
+      },
+      {
+        "text": "Z. Kabluchko, Extreme-value analysis of standardized Gaussian increments, arXiv:0706.1849.",
+        "links": [
+          "https://arxiv.org/abs/0706.1849"
+        ],
+        "page": 37
+      },
+      {
+        "text": "J. Kahn, G. Kalai and N. Linial, The influence of variables on Boolean functions, 29th IEEE Symposium on Foundations of Computer Science (1988), 68–80.",
+        "links": [
+          "https://doi.org/10.1109/SFCS.1988.21923"
+        ],
+        "page": 37
+      },
+      {
+        "text": "N. Keller, On the influences of variables on Boolean functions in product spaces, arXiv:0905.4216.",
+        "links": [
+          "https://arxiv.org/abs/0905.4216"
+        ],
+        "page": 37
+      },
+      {
+        "text": "N. Keller, E. Mossel and A. Sen, Geometric influences, arXiv:0911.1601.",
+        "links": [
+          "https://arxiv.org/abs/0911.1601"
+        ],
+        "page": 37
+      },
+      {
+        "text": "OpenAI, A sharp threshold bound for monotone graph properties, preprint and proof material.",
+        "links": [
+          "https://github.com/openai/math/tree/main/preprints/A-Sharp-Threshold-Bound-for-Monotone-Graph-Properties-September-25-2026"
+        ],
+        "page": 37
+      },
+      {
+        "text": "R. Rossignol, Threshold for monotone symmetric properties through a logarithmic Sobolev inequality, Ann. Probab. 34 (2006), 1707–1725. Section numbering follows arXiv:math/0511607v2.",
+        "links": [
+          "https://arxiv.org/abs/math/0511607"
+        ],
+        "page": 37
+      },
+      {
+        "text": "R. Rossignol, Arbitrary threshold widths for monotone symmetric properties, arXiv:math/0601116.",
+        "links": [
+          "https://arxiv.org/abs/math/0601116"
+        ],
+        "page": 37
+      },
+      {
+        "text": "M. Shaked and J. G. Shanthikumar, Stochastic Orders, Springer, 2007, doi:10.1007/978-0-387-34675-5.",
+        "links": [
+          "https://doi.org/10.1007/978-0-387-34675-5"
+        ],
+        "page": 37
+      },
+      {
+        "text": "A. Sinha, Sharp squared-influence inequality on the uniform Boolean cube (Lean 4 formalization), doi:10.5281/zenodo.25690331.",
+        "links": [
+          "https://doi.org/10.5281/zenodo.25690331"
+        ],
+        "page": 37
+      }
+    ],
+    "related": [
+      "https://research.gounder.com/juntas-small-edge-excess/"
+    ]
+  },
+  {
     "title": "Extrema of fixed-order martingale entropy",
     "url": "https://research.gounder.com/extrema-fixed-order-entropy/",
     "field": "Mathematics",

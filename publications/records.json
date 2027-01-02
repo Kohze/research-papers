@@ -1,5 +1,39 @@
 [
   {
+    "id": "juntas-small-edge-excess",
+    "title": "Juntas and disjoint cylinders at small edge excess",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2027-01-02",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/juntas-small-edge-excess/",
+    "doi": "10.5281/zenodo.25903008",
+    "keywords": "Boolean functions, junta, edge isoperimetry, disjoint cylinders, product measures, Keller and Lifshitz, martingale differences, decision trees",
+    "links": {
+      "PDF": "https://research.gounder.com/juntas-small-edge-excess/juntas-small-edge-excess.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25903008",
+      "GitHub": "https://github.com/Kohze/juntas-small-edge-excess/releases/tag/v1.0.0"
+    },
+    "pages": "13 pages"
+  },
+  {
+    "id": "sharp-threshold-widths",
+    "title": "Sharp threshold widths and influences in product spaces",
+    "field": "Mathematics",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2027-01-02",
+    "venue": "Zenodo",
+    "url": "https://research.gounder.com/sharp-threshold-widths/",
+    "doi": "10.5281/zenodo.25902999",
+    "keywords": "transitive Boolean functions, sharp threshold, geometric influences, Gaussian concentration, Rossignol, Gumbel distribution, Boolean influences",
+    "links": {
+      "PDF": "https://research.gounder.com/sharp-threshold-widths/sharp-threshold-widths.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25902999",
+      "GitHub": "https://github.com/Kohze/sharp-threshold-widths/releases/tag/v1.0.0"
+    },
+    "pages": "37 pages"
+  },
+  {
     "id": "extrema-fixed-order-entropy",
     "title": "Extrema of fixed-order martingale entropy",
     "field": "Mathematics",
