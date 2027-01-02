@@ -17,6 +17,64 @@
     "pages": "14 pages"
   },
   {
+    "id": "cd4-activation-shared-variation",
+    "title": "Shared variation in gene detection falls less in older adults during naïve CD4+ T cell activation",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2027-01-01",
+    "venue": "Publication",
+    "url": "https://research.gounder.com/cd4-activation-shared-variation/",
+    "doi": "10.5281/zenodo.25896076",
+    "keywords": "Publication 2027-01-01 cd4-activation-shared-variation 10.5281/zenodo.25896076 naïve CD4+ T cells ageing T cell activation single-cell RNA sequencing transcriptional variability gene detection aging naive CD4 T cells Soskic shared variation covariance dispersion RNA detection",
+    "links": {
+      "PDF": "https://research.gounder.com/cd4-activation-shared-variation/cd4-activation-shared-variation.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25896076",
+      "GitHub": "https://github.com/Kohze/cd4-activation-shared-variation/releases/tag/v1.0.0"
+    },
+    "pages": "10 pages",
+    "releaseHistory": [
+      {
+        "date": "2027-01-01",
+        "platform": "GitHub",
+        "url": "https://github.com/Kohze/cd4-activation-shared-variation/releases/tag/v1.0.0"
+      },
+      {
+        "date": "2027-01-02",
+        "platform": "Zenodo",
+        "url": "https://doi.org/10.5281/zenodo.25896076"
+      }
+    ]
+  },
+  {
+    "id": "cd4-activation-rna-age",
+    "title": "Sampling time can reverse the association between age and an RNA score in naïve CD4+ T cells",
+    "field": "Biology",
+    "authors": "Robin Gounder, Samuel Schmidt",
+    "date": "2027-01-01",
+    "venue": "Publication",
+    "url": "https://research.gounder.com/cd4-activation-rna-age/",
+    "doi": "10.5281/zenodo.25896064",
+    "keywords": "Publication 2027-01-01 cd4-activation-rna-age 10.5281/zenodo.25896064 naïve CD4+ T cells ageing T cell activation RNA sequencing gene expression signatures sampling bias aging naive CD4 T cells Soskic sampling time concordance expression score",
+    "links": {
+      "PDF": "https://research.gounder.com/cd4-activation-rna-age/cd4-activation-rna-age.pdf",
+      "DOI": "https://doi.org/10.5281/zenodo.25896064",
+      "GitHub": "https://github.com/Kohze/cd4-activation-rna-age/releases/tag/v1.0.0"
+    },
+    "pages": "14 pages",
+    "releaseHistory": [
+      {
+        "date": "2027-01-01",
+        "platform": "GitHub",
+        "url": "https://github.com/Kohze/cd4-activation-rna-age/releases/tag/v1.0.0"
+      },
+      {
+        "date": "2027-01-02",
+        "platform": "Zenodo",
+        "url": "https://doi.org/10.5281/zenodo.25896064"
+      }
+    ]
+  },
+  {
     "id": "fixed-order-martingale-entropy",
     "title": "Fixed-order martingale entropy on the discrete cube",
     "field": "Mathematics",

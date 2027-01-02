@@ -62,6 +62,422 @@
     ]
   },
   {
+    "title": "Shared variation in gene detection falls less in older adults during naïve CD4+ T cell activation",
+    "url": "https://research.gounder.com/cd4-activation-shared-variation/",
+    "field": "Biology",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Robin Gounder",
+        "url": "https://research.gounder.com/authors/robin-gounder/",
+        "sameAs": [
+          "https://orcid.org/0009-0008-7755-7081",
+          "https://scholar.google.com/citations?user=jFUaxcwAAAAJ&hl=en"
+        ]
+      },
+      {
+        "@type": "Person",
+        "name": "Samuel Schmidt",
+        "url": "https://research.gounder.com/authors/samuel-schmidt/",
+        "sameAs": [
+          "https://orcid.org/0000-0001-9001-7970"
+        ]
+      }
+    ],
+    "published": "2027-01-01",
+    "updated": "2027-01-02",
+    "doi": "10.5281/zenodo.25896076",
+    "pdf": "https://research.gounder.com/cd4-activation-shared-variation/cd4-activation-shared-variation.pdf",
+    "abstract": "Sampling a finite number of RNA molecules can obscure how gene expression varies among cells. We analysed CD4+ T cells sorted as naïve from 86 adults and stimulated for 16 hours, 40 hours or 5 days. From each captured library we calculated the expected variance of gene detection across cells in one draw of 500 molecules and the covariance between two disjoint draws. At 40 hours, variance peaked in 70 donors and covariance reached its lowest sampled value in 68. We balanced library properties using separate molecules and compared covariance at 40 hours with the geometric mean at the other two visits. This ratio increased by 2.42% per decade of age (95% confidence interval 1.10 to 3.75%). For single-draw variance in the same cells, the corresponding change was −0.02% (−0.18 to +0.13%). The covariance ratio showed a weaker, less precise association among donors aged 30–69 years. Evidence for a difference between naïve and memory cells was inconclusive after correction for multiple comparisons. The age slopes differed between the two measures in a post hoc comparison. Three visits cannot distinguish a shift in timing from a change in magnitude.",
+    "abstractSource": "https://zenodo.org/records/25896076/files/SharedVariation.pdf?download=1",
+    "plainLanguage": {
+      "question": "How much of the variation between T cells would appear in a second RNA sample?",
+      "answer": "At 40 hours after stimulation, a single sample showed the most variation in gene detection for 70 of 86 donors. Yet the variation shared by two separate draws from the same cells reached its lowest level in 68 donors. This dip was smaller in older adults on average. Three sampling times cannot tell us whether the response changed in size or timing."
+    },
+    "method": "For each cell, the researchers calculated how often two draws of 500 RNA molecules would detect the same genes without using any molecule twice. They estimated how much variation across cells the two draws would share. For each donor they compared the 40-hour value with the values at 16 hours and day five.",
+    "references": [
+      {
+        "text": "Martinez-Jimenez, C. P. et al. Aging increases cell-to-cell transcriptional variability upon immune stimulation. Science 355, 1433–1436 (2017). 10.1126/science.aah4115.",
+        "page": 9,
+        "links": [
+          "https://doi.org/10.1126/science.aah4115"
+        ]
+      },
+      {
+        "text": "Ibañez-Solé, O., Ascensión, A. M., Araúzo-Bravo, M. J. & Izeta, A. Lack of evidence for increased transcriptional noise in aged tissues. eLife 11, e80380 (2022). 10.7554/elife.80380.",
+        "page": 9,
+        "links": [
+          "https://doi.org/10.7554/elife.80380"
+        ]
+      },
+      {
+        "text": "Taylor, J. et al. Transcriptomic profiles of aging in naïve and memory CD4+ cells from mice. Immun Ageing 14, 15 (2017). 10.1186/s12979-017-0092-5.",
+        "page": 9,
+        "links": [
+          "https://doi.org/10.1186/s12979-017-0092-5"
+        ]
+      },
+      {
+        "text": "Elyahu, Y. et al. Aging promotes reorganization of the CD4 T cell landscape toward extreme regulatory and effector phenotypes. Sci Adv 5, eaaw8330 (2019). 10.1126/sciadv.aaw8330.",
+        "page": 9,
+        "links": [
+          "https://doi.org/10.1126/sciadv.aaw8330"
+        ]
+      },
+      {
+        "text": "Bibby, J. A. et al. Systematic single-cell pathway analysis to characterize early T cell activation. Cell Rep 41, 111697 (2022). 10.1016/j.celrep.2022.111697.",
+        "page": 9,
+        "links": [
+          "https://doi.org/10.1016/j.celrep.2022.111697"
+        ]
+      },
+      {
+        "text": "Rade, M. et al. A time-resolved meta-analysis of consensus gene expression profiles during human T-cell activation. Genome Biol 24, 287 (2023). 10.1186/s13059-023-03120-7.",
+        "page": 9,
+        "links": [
+          "https://doi.org/10.1186/s13059-023-03120-7"
+        ]
+      },
+      {
+        "text": "Soskic, B. et al. Immune disease risk variants regulate gene expression dynamics during CD4+ T cell activation. Nat Genet 54, 817–826 (2022). 10.1038/s41588-022-01066-3.",
+        "page": 9,
+        "links": [
+          "https://doi.org/10.1038/s41588-022-01066-3"
+        ]
+      },
+      {
+        "text": "Gutierrez-Arcelus, M. et al. Allele-specific expression changes dynamically during T cell activation in HLA and other autoimmune loci. Nat Genet 52, 247–253 (2020). 10.1038/s41588-020-0579-4.",
+        "page": 9,
+        "links": [
+          "https://doi.org/10.1038/s41588-020-0579-4"
+        ]
+      },
+      {
+        "text": "Bohacova, P. et al. Multidimensional profiling of human T cells reveals high CD38 expression, marking recent thymic emigrants and age-related naive T cell remodeling. Immunity 57, 2362–2379.e10 (2024). 10.1016/j.immuni.2024.08.019.",
+        "page": 10,
+        "links": [
+          "https://doi.org/10.1016/j.immuni.2024.08.019"
+        ]
+      },
+      {
+        "text": "Sarkar, A. & Stephens, M. Separating measurement and expression models clarifies confusion in single-cell RNA sequencing analysis. Nat Genet 53, 770–777 (2021). 10.1038/s41588-021-00873-4.",
+        "page": 10,
+        "links": [
+          "https://doi.org/10.1038/s41588-021-00873-4"
+        ]
+      },
+      {
+        "text": "Kim, M. C. et al. Method of moments framework for differential expression analysis of single-cell RNA sequencing data. Cell 187, 6393–6410.e16 (2024). 10.1016/j.cell.2024.09.044.",
+        "page": 10,
+        "links": [
+          "https://doi.org/10.1016/j.cell.2024.09.044"
+        ]
+      },
+      {
+        "text": "Ahlmann-Eltze, C. & Huber, W. Comparison of transformations for single-cell RNA-seq data. Nat Methods 20, 665–672 (2023). 10.1038/s41592-023-01814-1.",
+        "page": 10,
+        "links": [
+          "https://doi.org/10.1038/s41592-023-01814-1"
+        ]
+      },
+      {
+        "text": "Goronzy, J. J., Fang, F., Cavanagh, M. M., Qi, Q. & Weyand, C. M. Naive T cell maintenance and function in human aging. J Immunol 194, 4073–4080 (2015). 10.4049/jimmunol.1500046.",
+        "page": 10,
+        "links": [
+          "https://doi.org/10.4049/jimmunol.1500046"
+        ]
+      },
+      {
+        "text": "Cao, W. et al. TRIB2 safeguards naive T cell homeostasis during aging. Cell Rep 42, 112195 (2023). 10.1016/j.celrep.2023.112195.",
+        "page": 10,
+        "links": [
+          "https://doi.org/10.1016/j.celrep.2023.112195"
+        ]
+      },
+      {
+        "text": "Peters, M. J. et al. The transcriptional landscape of age in human peripheral blood. Nat Commun 6, 8570 (2015). 10.1038/ncomms9570.",
+        "page": 10,
+        "links": [
+          "https://doi.org/10.1038/ncomms9570"
+        ]
+      },
+      {
+        "text": "Gong, Q. et al. Multi-omic profiling reveals age-related immune dynamics in healthy adults. Nature 648, 696–706 (2025). 10.1038/s41586-025-09686-5.",
+        "page": 10,
+        "links": [
+          "https://doi.org/10.1038/s41586-025-09686-5"
+        ]
+      },
+      {
+        "text": "Bektas, A. et al. Age-associated alterations in inducible gene transcription in human CD4+ T lymphocytes. Aging (Albany NY) 5, 18–36 (2013). 10.18632/aging.100522.",
+        "page": 10,
+        "links": [
+          "https://doi.org/10.18632/aging.100522"
+        ]
+      },
+      {
+        "text": "Li, G., Ju, J., Weyand, C. M. & Goronzy, J. J. Age-Associated Failure To Adjust Type I IFN Receptor Signaling Thresholds after T Cell Activation. J Immunol 195, 865–874 (2015). 10.4049/jimmunol.1402389.",
+        "page": 10,
+        "links": [
+          "https://doi.org/10.4049/jimmunol.1402389"
+        ]
+      },
+      {
+        "text": "Kim, C. et al. Activation of miR-21-Regulated Pathways in Immune Aging Selects against Signatures Characteristic of Memory T Cells. Cell Rep 25, 2148–2162.e5 (2018). 10.1016/j.celrep.2018.10.074.",
+        "page": 10,
+        "links": [
+          "https://doi.org/10.1016/j.celrep.2018.10.074"
+        ]
+      },
+      {
+        "text": "Zhang, H. et al. Aging-associated HELIOS deficiency in naive CD4+ T cells alters chromatin remodeling and promotes effector cell responses. Nat Immunol 24, 96–109 (2023). 10.1038/s41590-022-01369-x.",
+        "page": 10,
+        "links": [
+          "https://doi.org/10.1038/s41590-022-01369-x"
+        ]
+      },
+      {
+        "text": "Squair, J. W. et al. Confronting false discoveries in single-cell differential expression. Nat Commun 12, 5692 (2021). 10.1038/s41467-021-25960-2.",
+        "page": 10,
+        "links": [
+          "https://doi.org/10.1038/s41467-021-25960-2"
+        ]
+      },
+      {
+        "text": "Zimmerman, K. D., Espeland, M. A. & Langefeld, C. D. A practical solution to pseudoreplication bias in single-cell studies. Nat Commun 12, 738 (2021). 10.1038/s41467-021-21038-1.",
+        "page": 10,
+        "links": [
+          "https://doi.org/10.1038/s41467-021-21038-1"
+        ]
+      }
+    ],
+    "related": [
+      "https://research.gounder.com/cd4-activation-rna-age/"
+    ]
+  },
+  {
+    "title": "Sampling time can reverse the association between age and an RNA score in naïve CD4+ T cells",
+    "url": "https://research.gounder.com/cd4-activation-rna-age/",
+    "field": "Biology",
+    "authors": [
+      {
+        "@type": "Person",
+        "name": "Robin Gounder",
+        "url": "https://research.gounder.com/authors/robin-gounder/",
+        "sameAs": [
+          "https://orcid.org/0009-0008-7755-7081",
+          "https://scholar.google.com/citations?user=jFUaxcwAAAAJ&hl=en"
+        ]
+      },
+      {
+        "@type": "Person",
+        "name": "Samuel Schmidt",
+        "url": "https://research.gounder.com/authors/samuel-schmidt/",
+        "sameAs": [
+          "https://orcid.org/0000-0001-9001-7970"
+        ]
+      }
+    ],
+    "published": "2027-01-01",
+    "updated": "2027-01-02",
+    "doi": "10.5281/zenodo.25896064",
+    "pdf": "https://research.gounder.com/cd4-activation-rna-age/cd4-activation-rna-age.pdf",
+    "abstract": "Age and stimulation both alter gene expression in naïve T cells. We asked how sampling stage affects the association between donor age and a 200-gene RNA score. We analysed 325,807 profiles from 86 adults sampled at four stages. When all donors contributed unstimulated cells, the score rose by 0.170 per decade. In a constructed comparison, donors younger than 50 years contributed stimulated cells and older donors contributed unstimulated cells. The slope remained positive at 16 hours, the only time with a parallel control in this cohort, but reversed at 40 hours and day 5. Across pairs of donors of unequal age, the older donor scored higher in 78.4% of same-stage and 60.0% of different-stage comparisons. Reweighting genes in separate culture batches raised cross-stage concordance to 78.2%, a gain of 18.2 percentage points (95% bootstrap interval 14.6 to 20.6). Subtracting the mean shift at each known stage gave 78.0%. In a separate study, reweighting brought stimulated cells closer to their starting score but further from parallel controls. Preserving age order and isolating a response to stimulation require different comparisons.",
+    "abstractSource": "https://zenodo.org/records/25896064/files/ActivationAge.pdf?download=1",
+    "plainLanguage": {
+      "question": "Can sampling time reverse an apparent link between RNA and age?",
+      "answer": "Yes. When researchers compared cells from the same 86 adults at the same stage, an RNA score tended to be higher in older donors. Choosing day-five samples for younger adults and unstimulated cells for older adults reversed the association. At 16 hours, when both groups had spent the same time in culture, the association stayed positive. The score cannot tell us how fast cells age."
+    },
+    "method": "The researchers calculated a score from 200 genes in cells from each donor at four stages. They changed which sample represented each donor and counted how often the older person in a pair scored higher. They adjusted the score using separate culture batches, then tested it on donors whose batches they had set aside.",
+    "references": [
+      {
+        "text": "Peters, M. J. et al. The transcriptional landscape of age in human peripheral blood. Nat Commun 6, 8570 (2015). 10.1038/ncomms9570.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1038/ncomms9570"
+        ]
+      },
+      {
+        "text": "Gong, Q. et al. Multi-omic profiling reveals age-related immune dynamics in healthy adults. Nature 648, 696–706 (2025). 10.1038/s41586-025-09686-5.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1038/s41586-025-09686-5"
+        ]
+      },
+      {
+        "text": "Zakar-Polyák, E., Csordas, A., Pálovics, R. & Kerepesi, C. Profiling the transcriptomic age of single-cells in humans. Commun Biol 7, 1397 (2024). 10.1038/s42003-024-07094-5.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1038/s42003-024-07094-5"
+        ]
+      },
+      {
+        "text": "Goronzy, J. J., Fang, F., Cavanagh, M. M., Qi, Q. & Weyand, C. M. Naive T cell maintenance and function in human aging. J Immunol 194, 4073–4080 (2015). 10.4049/jimmunol.1500046.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.4049/jimmunol.1500046"
+        ]
+      },
+      {
+        "text": "Bohacova, P. et al. Multidimensional profiling of human T cells reveals high CD38 expression, marking recent thymic emigrants and age-related naive T cell remodeling. Immunity 57, 2362–2379.e10 (2024). 10.1016/j.immuni.2024.08.019.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1016/j.immuni.2024.08.019"
+        ]
+      },
+      {
+        "text": "Cao, W. et al. TRIB2 safeguards naive T cell homeostasis during aging. Cell Rep 42, 112195 (2023). 10.1016/j.celrep.2023.112195.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.1016/j.celrep.2023.112195"
+        ]
+      },
+      {
+        "text": "Bektas, A. et al. Age-associated alterations in inducible gene transcription in human CD4+ T lymphocytes. Aging (Albany NY) 5, 18–36 (2013). 10.18632/aging.100522.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.18632/aging.100522"
+        ]
+      },
+      {
+        "text": "Li, G., Ju, J., Weyand, C. M. & Goronzy, J. J. Age-Associated Failure To Adjust Type I IFN Receptor Signaling Thresholds after T Cell Activation. J Immunol 195, 865–874 (2015). 10.4049/jimmunol.1402389.",
+        "page": 13,
+        "links": [
+          "https://doi.org/10.4049/jimmunol.1402389"
+        ]
+      },
+      {
+        "text": "Kim, C. et al. Activation of miR-21-Regulated Pathways in Immune Aging Selects against Signatures Characteristic of Memory T Cells. Cell Rep 25, 2148–2162.e5 (2018). 10.1016/j.celrep.2018.10.074.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1016/j.celrep.2018.10.074"
+        ]
+      },
+      {
+        "text": "Jonkman, T. H. et al. Functional genomics analysis identifies T and NK cell activation as a driver of epigenetic clock progression. Genome Biol 23, 24 (2022). 10.1186/s13059-021-02585-8.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1186/s13059-021-02585-8"
+        ]
+      },
+      {
+        "text": "Bibby, J. A. et al. Systematic single-cell pathway analysis to characterize early T cell activation. Cell Rep 41, 111697 (2022). 10.1016/j.celrep.2022.111697.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1016/j.celrep.2022.111697"
+        ]
+      },
+      {
+        "text": "Rade, M. et al. A time-resolved meta-analysis of consensus gene expression profiles during human T-cell activation. Genome Biol 24, 287 (2023). 10.1186/s13059-023-03120-7.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1186/s13059-023-03120-7"
+        ]
+      },
+      {
+        "text": "Soskic, B. et al. Immune disease risk variants regulate gene expression dynamics during CD4+ T cell activation. Nat Genet 54, 817–826 (2022). 10.1038/s41588-022-01066-3.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1038/s41588-022-01066-3"
+        ]
+      },
+      {
+        "text": "Zhang, H. et al. Aging-associated HELIOS deficiency in naive CD4+ T cells alters chromatin remodeling and promotes effector cell responses. Nat Immunol 24, 96–109 (2023). 10.1038/s41590-022-01369-x.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1038/s41590-022-01369-x"
+        ]
+      },
+      {
+        "text": "Blake, D., Radens, C. M., Ferretti, M. B., Gazzara, M. R. & Lynch, K. W. Alternative splicing of apoptosis genes promotes human T cell survival. eLife 11, e80953 (2022). 10.7554/elife.80953.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.7554/elife.80953"
+        ]
+      },
+      {
+        "text": "Martínez-Llordella, M. et al. CD28-inducible transcription factor DEC1 is required for efficient autoreactive CD4+ T cell response. J Exp Med 210, 1603–1619 (2013). 10.1084/jem.20122387.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1084/jem.20122387"
+        ]
+      },
+      {
+        "text": "Pahl, M. C. et al. Dynamic chromatin architecture identifies new autoimmune-associated enhancers for IL2 and novel genes regulating CD4+ T cell activation. eLife 13, RP96852 (2024). 10.7554/elife.96852.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.7554/elife.96852"
+        ]
+      },
+      {
+        "text": "Lerrer, S., Tocheva, A. S., Bukhari, S., Adam, K. & Mor, A. PD-1-stimulated T cell subsets are transcriptionally and functionally distinct. iScience 24, 103020 (2021). 10.1016/j.isci.2021.103020.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1016/j.isci.2021.103020"
+        ]
+      },
+      {
+        "text": "Schmidt, A. et al. Time-resolved transcriptome and proteome landscape of human regulatory T cell (Treg) differentiation reveals novel regulators of FOXP3. BMC Biol 16, 47 (2018). 10.1186/s12915-018-0518-3.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1186/s12915-018-0518-3"
+        ]
+      },
+      {
+        "text": "Gutierrez-Arcelus, M. et al. Allele-specific expression changes dynamically during T cell activation in HLA and other autoimmune loci. Nat Genet 52, 247–253 (2020). 10.1038/s41588-020-0579-4.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1038/s41588-020-0579-4"
+        ]
+      },
+      {
+        "text": "Schmiedel, B. J. et al. Impact of Genetic Polymorphisms on Human Immune Cell Gene Expression. Cell 175, 1701–1715.e16 (2018). 10.1016/j.cell.2018.10.022.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1016/j.cell.2018.10.022"
+        ]
+      },
+      {
+        "text": "Squair, J. W. et al. Confronting false discoveries in single-cell differential expression. Nat Commun 12, 5692 (2021). 10.1038/s41467-021-25960-2.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1038/s41467-021-25960-2"
+        ]
+      },
+      {
+        "text": "Zimmerman, K. D., Espeland, M. A. & Langefeld, C. D. A practical solution to pseudoreplication bias in single-cell studies. Nat Commun 12, 738 (2021). 10.1038/s41467-021-21038-1.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1038/s41467-021-21038-1"
+        ]
+      },
+      {
+        "text": "Ahlmann-Eltze, C. & Huber, W. Comparison of transformations for single-cell RNA-seq data. Nat Methods 20, 665–672 (2023). 10.1038/s41592-023-01814-1.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1038/s41592-023-01814-1"
+        ]
+      },
+      {
+        "text": "Risso, D., Ngai, J., Speed, T. P. & Dudoit, S. Normalization of RNA-seq data using factor analysis of control genes or samples. Nat Biotechnol 32, 896–902 (2014). 10.1038/nbt.2931.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1038/nbt.2931"
+        ]
+      },
+      {
+        "text": "Frankish, A. et al. GENCODE: reference annotation for the human and mouse genomes in 2023. Nucleic Acids Res 51, D942–D949 (2023). 10.1093/nar/gkac1071.",
+        "page": 14,
+        "links": [
+          "https://doi.org/10.1093/nar/gkac1071"
+        ]
+      }
+    ],
+    "related": [
+      "https://research.gounder.com/cd4-activation-shared-variation/"
+    ]
+  },
+  {
     "title": "Fixed-order martingale entropy on the discrete cube",
     "url": "https://research.gounder.com/fixed-order-martingale-entropy/",
     "field": "Mathematics",
